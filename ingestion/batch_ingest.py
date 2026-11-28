@@ -875,6 +875,8 @@ class BatchIngestor:
         from ingestion.validation.manifest_gate import GateStatus
         from ingestion.validation.untrusted_guard import UntrustedContentGuard
 
+        blocked_audited_ids: Set[str] = set()
+
         for app in staged_applicants.values():
             # Control 1: Scan for untrusted content & corrupt PDF streams before handoff
             is_safe, guard_findings = UntrustedContentGuard.scan_applicant(app)
@@ -883,13 +885,18 @@ class BatchIngestor:
             if not is_safe:
                 routed.status = GateStatus.ERROR
                 routed.is_valid = False
-                routed.errors.extend(guard_findings)
+                routed.errors = list(dict.fromkeys([*routed.errors, *guard_findings]))
                 app.status = GateStatus.ERROR.value
+                audit_action = (
+                    None
+                    if app.applicant_id in blocked_audited_ids
+                    else "BLOCKED_UNTRUSTED_CONTENT"
+                )
                 if not self.storage.update_applicant_status(
                     app_id=app.applicant_id,
                     status=GateStatus.ERROR.value,
                     documents=[d.to_metadata_dict() for d in app.documents],
-                    audit_action="BLOCKED_UNTRUSTED_CONTENT",
+                    audit_action=audit_action,
                     audit_actor="UntrustedContentGuard",
                     audit_details={
                         "run_id": audit_run_id,
@@ -900,6 +907,7 @@ class BatchIngestor:
                     },
                 ):
                     raise RuntimeError(f"Could not persist quarantine outcome for {app.applicant_id}")
+                blocked_audited_ids.add(app.applicant_id)
             else:
                 app.status = routed.status.value
                 if not self.storage.update_applicant_status(

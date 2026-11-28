@@ -208,9 +208,10 @@ class ManifestValidationGate:
         if max_packet_bytes is not None:
             packet_bytes = sum(int(doc.file_size_bytes or 0) for doc in app.documents)
             if packet_bytes > max_packet_bytes:
-                errors.append(
-                    f"Packet size {packet_bytes} bytes exceeds maximum {max_packet_bytes} bytes"
-                )
+                e = f"Packet size {packet_bytes} bytes exceeds maximum {max_packet_bytes} bytes"
+                if e not in seen_errors:
+                    errors.append(e)
+                    seen_errors.add(e)
 
         # 2. Check Required Applicant Metadata Fields
         for req_field in self.required_fields:
@@ -240,15 +241,19 @@ class ManifestValidationGate:
                     not minimum <= score <= maximum
                     or score % increment != 0
                     ):
-                    errors.append(
+                    e = (
                         f"Invalid {field_name}: {raw_value}. "
                         f"Expected {minimum}-{maximum}"
                     )
+                    if e not in seen_errors:
+                        errors.append(e)
+                        seen_errors.add(e)
 
             except (ValueError, TypeError):
-                errors.append(
-                    f"Invalid {field_name}: {raw_value}. Expected numeric score."
-                )
+                e = f"Invalid {field_name}: {raw_value}. Expected numeric score."
+                if e not in seen_errors:
+                    errors.append(e)
+                    seen_errors.add(e)
 
         # 3. Check Required Document Checklist Items (only from valid/existing documents)
         present_types: Set[str] = set()

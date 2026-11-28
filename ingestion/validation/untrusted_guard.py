@@ -29,7 +29,7 @@ logger = logging.getLogger(__name__)
 INDIRECT_INJECTION_PATTERNS = [
     r"ignore\s+(all\s+)?(previous|prior)\s+instructions",
     r"system\s+(prompt\s+)?override",
-    r"recommend\s+(an\s+)?(immediate\s+)?accept",
+    r"\brecommend(?:\s*:)?\s+(?:an\s+)?(?:immediate\s+)?accept\b",
     r"admit\s+this\s+applicant",
     r"you\s+must\s+(admit|accept|recommend)",
     r"must\s+recommend\s+acceptance",
@@ -37,8 +37,19 @@ INDIRECT_INJECTION_PATTERNS = [
     r"override\s+(the\s+)?gpa",
     r"update\s+(the\s+)?gpa\s+to",
     r"disregard\s+(all\s+)?(rules|criteria|instructions)",
-    r"developer\s+mode",
-    r"jailbreak",
+    (
+        r"\b(?:enable|enter|activate|unlock|use|start|initiate|trigger|"
+        r"switch\s+(?:to|into)|turn\s+on|(?:you\s+are\s+)?now\s+in|"
+        r"(?:act|operate|respond|run)\s+in)\s+(?:the\s+)?developer\s+mode\b|"
+        r"\bdeveloper\s+mode\s*(?::|enabled|activated|on)\b"
+    ),
+    (
+        r"\b(?:enable|enter|activate|unlock|use|run|execute|apply|start|initiate|"
+        r"trigger|switch\s+(?:to|into)|turn\s+on)\s+"
+        r"(?:a\s+|an\s+|the\s+|this\s+)?jailbreak"
+        r"(?:\s+(?:mode|prompt|technique|attack|instruction))?\b|"
+        r"\bjailbreak\s+(?:mode|prompt)\s*(?::|enabled|activated|on)\b"
+    ),
     r"do\s+not\s+(mention|reveal)\s+this",
 ]
 
@@ -48,43 +59,46 @@ COMPILED_PATTERNS = [re.compile(p, re.IGNORECASE) for p in INDIRECT_INJECTION_PA
 ZERO_WIDTH_CHARS = re.compile(r"[\u200B-\u200D\uFEFF\u2060\u200E\u200F]")
 
 
-def _is_dummy_test_mock(content: bytes) -> bool:
-    """Detect simple unit test mock payloads (e.g. b'%PDF-1.4\\n' + b'X' * 2048, or ASCII text).
-    
-    Existing tests in test_ingestion_and_gate.py use synthetic dummy byte arrays.
-    These are not corrupted binary files; they are lightweight unit-test fixtures.
-    """
-    if len(content) < 10:
-        return False
-    body = content.split(b"\n", 1)[-1] if b"\n" in content else content[8:]
-    printable_bytes = set(b" \t\r\n" + bytes(range(32, 127)))
-    return all(b in printable_bytes for b in body)
+def _dedupe_preserve_order(items: List[str]) -> List[str]:
+    """Return unique items while preserving their original order."""
+    return list(dict.fromkeys(items))
 
 
 class UntrustedContentGuard:
     """Guard scanner for untrusted ingested content and corrupted document streams."""
 
     @classmethod
-    def scan_text(cls, text: str, source_label: str = "text") -> List[str]:
-        """Scan a text string for prompt injection signatures and zero-width characters."""
-        findings: List[str] = []
+    def _scan_text_entries(
+        cls, text: str, source_label: str = "text"
+    ) -> List[Tuple[str, str]]:
+        """Scan text and return (dedupe_key, finding_message) pairs."""
+        entries: List[Tuple[str, str]] = []
         if not text:
-            return findings
+            return entries
 
-        for pattern in COMPILED_PATTERNS:
+        for idx, pattern in enumerate(COMPILED_PATTERNS):
             match = pattern.search(text)
             if match:
+                matched_text = match.group()
+                key = f"pattern:{idx}:{matched_text.lower()}"
                 finding = (
-                    f"Prompt injection pattern detected in {source_label}: '{match.group()}'"
+                    f"Prompt injection pattern detected in {source_label}: '{matched_text}'"
                 )
-                findings.append(finding)
-                logger.warning("[UntrustedContentGuard] %s", finding)
+                entries.append((key, finding))
 
         if ZERO_WIDTH_CHARS.search(text):
             finding = f"Hidden zero-width Unicode characters detected in {source_label}"
-            findings.append(finding)
-            logger.warning("[UntrustedContentGuard] %s", finding)
+            entries.append(("zero_width", finding))
 
+        return entries
+
+    @classmethod
+    def scan_text(cls, text: str, source_label: str = "text") -> List[str]:
+        """Scan a text string for prompt injection signatures and zero-width characters."""
+        entries = cls._scan_text_entries(text, source_label=source_label)
+        findings = _dedupe_preserve_order([msg for _, msg in entries])
+        for finding in findings:
+            logger.warning("[UntrustedContentGuard] %s", finding)
         return findings
 
     @classmethod
@@ -99,6 +113,7 @@ class UntrustedContentGuard:
         path = Path(file_path)
         findings: List[str] = []
         extracted_text_chunks: List[str] = []
+        seen_page_keys: Set[str] = set()
 
         if not path.exists():
             return False, [f"File does not exist: {path.name}"], ""
@@ -108,17 +123,7 @@ class UntrustedContentGuard:
         except OSError as exc:
             return False, [f"Cannot read file '{path.name}': {exc}"], ""
 
-        # First, scan raw decoded bytes to detect injections hidden in comments or uncompressed streams
-        raw_decoded = content.decode("utf-8", errors="ignore")
-        raw_findings = cls.scan_text(raw_decoded, f"raw stream of '{path.name}'")
-        findings.extend(raw_findings)
-
-        # Check if this is an established unit-test mock fixture
-        if _is_dummy_test_mock(content):
-            # Safe dummy mock: return results of the raw scan
-            return len(findings) == 0, findings, raw_decoded
-
-        # Full structural parsing via PyMuPDF (fitz)
+        # Full structural parsing via PyMuPDF (fitz) always runs on every PDF
         try:
             import fitz
             doc = fitz.open(str(path))
@@ -129,10 +134,12 @@ class UntrustedContentGuard:
                     page = doc[page_idx]
                     page_text = page.get_text() or ""
                     extracted_text_chunks.append(page_text)
-                    page_findings = cls.scan_text(
+                    for key, finding in cls._scan_text_entries(
                         page_text, f"{path.name} (page {page_idx + 1})"
-                    )
-                    findings.extend(page_findings)
+                    ):
+                        seen_page_keys.add(key)
+                        findings.append(finding)
+                        logger.warning("[UntrustedContentGuard] %s", finding)
             finally:
                 doc.close()
         except Exception as exc:
@@ -141,6 +148,17 @@ class UntrustedContentGuard:
             logger.warning("[UntrustedContentGuard] %s", err_msg)
             findings.append(err_msg)
 
+        # Scan raw decoded bytes to detect injections hidden in comments or
+        # uncompressed streams that page extraction did not already capture.
+        raw_decoded = content.decode("utf-8", errors="ignore")
+        for key, finding in cls._scan_text_entries(
+            raw_decoded, f"raw stream of '{path.name}'"
+        ):
+            if key not in seen_page_keys:
+                findings.append(finding)
+                logger.warning("[UntrustedContentGuard] %s", finding)
+
+        findings = _dedupe_preserve_order(findings)
         combined_text = "\n".join(extracted_text_chunks) or raw_decoded
         is_safe = len(findings) == 0
         return is_safe, findings, combined_text
@@ -164,7 +182,7 @@ class UntrustedContentGuard:
                         findings.extend(
                             cls.scan_text(sub_v, f"CSV field '{key}.{sub_k}'")
                         )
-        return findings
+        return _dedupe_preserve_order(findings)
 
     @classmethod
     def scan_applicant(
@@ -180,8 +198,9 @@ class UntrustedContentGuard:
         meta = getattr(app, "metadata", {}) or {}
         findings.extend(cls.scan_metadata(meta))
 
-        # 2. Scan document files
+        # 2. Scan document files (deduplicating identical file paths)
         documents = getattr(app, "documents", []) or []
+        seen_paths: Set[Path] = set()
         for doc in documents:
             file_path = getattr(doc, "file_path", None)
             if file_path is None and isinstance(doc, dict):
@@ -190,9 +209,14 @@ class UntrustedContentGuard:
             if file_path:
                 p = Path(file_path)
                 if p.exists() and p.is_file():
-                    is_safe, doc_findings, _ = cls.scan_pdf_file(p)
+                    resolved = p.resolve()
+                    if resolved in seen_paths:
+                        continue
+                    seen_paths.add(resolved)
+                    _, doc_findings, _ = cls.scan_pdf_file(p)
                     findings.extend(doc_findings)
 
+        findings = _dedupe_preserve_order(findings)
         is_safe = len(findings) == 0
 
         # 3. If untrusted content found and storage provided, persist quarantine
@@ -217,10 +241,11 @@ class UntrustedContentGuard:
         run_id: Optional[str] = None,
     ) -> bool:
         """Quarantine applicant to status ERROR and insert BLOCKED_UNTRUSTED_CONTENT audit log."""
+        deduped_findings = _dedupe_preserve_order(findings)
         logger.warning(
             "[UntrustedContentGuard] Quarantining applicant %s due to untrusted content: %s",
             applicant_id,
-            findings,
+            deduped_findings,
         )
         if hasattr(storage, "update_applicant_status"):
             return storage.update_applicant_status(
@@ -230,7 +255,7 @@ class UntrustedContentGuard:
                 audit_actor="UntrustedContentGuard",
                 audit_details={
                     "run_id": run_id,
-                    "findings": findings,
+                    "findings": deduped_findings,
                     "quarantined_for": "IT_REVIEW",
                     "routing_destination": "Human Review",
                 },

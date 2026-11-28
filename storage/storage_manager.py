@@ -501,16 +501,32 @@ class StorageManager:
                         flag_modified(app, "documents")
                     app.updated_at = datetime.now(timezone.utc)
                     if audit_action:
-                        session.add(AuditLog(
-                            applicant_id=app.app_id,
-                            action=audit_action,
-                            actor=audit_actor,
-                            details={
-                                **(audit_details or {}),
-                                "previous_status": previous_status,
-                                "status": status,
-                            },
-                        ))
+                        should_insert_audit = True
+                        if audit_action == "BLOCKED_UNTRUSTED_CONTENT":
+                            run_id = (audit_details or {}).get("run_id")
+                            if run_id is not None:
+                                existing_blocked = session.execute(
+                                    select(AuditLog).where(
+                                        AuditLog.applicant_id == app.app_id,
+                                        AuditLog.action == "BLOCKED_UNTRUSTED_CONTENT",
+                                    )
+                                ).scalars().all()
+                                if any(
+                                    (entry.details or {}).get("run_id") == run_id
+                                    for entry in existing_blocked
+                                ):
+                                    should_insert_audit = False
+                        if should_insert_audit:
+                            session.add(AuditLog(
+                                applicant_id=app.app_id,
+                                action=audit_action,
+                                actor=audit_actor,
+                                details={
+                                    **(audit_details or {}),
+                                    "previous_status": previous_status,
+                                    "status": status,
+                                },
+                            ))
                     session.commit()
                     return True
             except Exception as e:
