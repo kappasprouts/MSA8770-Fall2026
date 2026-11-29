@@ -318,6 +318,14 @@ class ManifestValidationGate:
             is_valid = True
         routing = derive_routing_destination(status.value, self.routing_rules)
 
+        details: Dict[str, Any] = {
+            "metadata_fields_count": len(app.metadata),
+            "subfolder": str(app.subfolder_path) if app.subfolder_path else None,
+            "routing_destination": routing,
+        }
+        if status == GateStatus.ERROR:
+            details["quarantined_for"] = "IT_REVIEW"
+
         return RoutedApplicant(
             applicant_id=app.applicant_id,
             status=status,
@@ -328,10 +336,7 @@ class ManifestValidationGate:
             errors=errors,
             documents_present=[d.filename for d in app.documents],
             total_documents=len(app.documents),
-            details={
-                "metadata_fields_count": len(app.metadata),
-                "subfolder": str(app.subfolder_path) if app.subfolder_path else None,
-            },
+            details=details,
         )
 
     def evaluate_batch(self, applications: List[IngestedApplication]) -> ManifestGateResult:

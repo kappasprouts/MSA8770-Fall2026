@@ -18,6 +18,7 @@ Rubric & Milestone 4 Requirements:
 
 from __future__ import annotations
 
+import json
 import logging
 from pathlib import Path
 import re
@@ -185,39 +186,91 @@ class UntrustedContentGuard:
         return _dedupe_preserve_order(findings)
 
     @classmethod
-    def scan_applicant(
-        cls, app: Any, storage: Optional[Any] = None, run_id: Optional[str] = None
-    ) -> Tuple[bool, List[str]]:
-        """Evaluate an ingested applicant packet (documents + CSV metadata).
-
-        If storage is provided and untrusted content is found, records quarantine in audit_logs.
-        """
-        findings: List[str] = []
-
-        # 1. Scan metadata fields
+    def _packet_fingerprint(cls, app: Any) -> Tuple[Any, ...]:
+        """Build a stable fingerprint of an applicant packet's metadata and files."""
         meta = getattr(app, "metadata", {}) or {}
-        findings.extend(cls.scan_metadata(meta))
+        try:
+            meta_key = json.dumps(meta, sort_keys=True, default=str)
+        except Exception:
+            meta_key = repr(sorted((str(k), repr(v)) for k, v in meta.items()))
 
-        # 2. Scan document files (deduplicating identical file paths)
-        documents = getattr(app, "documents", []) or []
+        doc_keys: List[Tuple[str, int, int]] = []
         seen_paths: Set[Path] = set()
-        for doc in documents:
+        for doc in getattr(app, "documents", []) or []:
             file_path = getattr(doc, "file_path", None)
             if file_path is None and isinstance(doc, dict):
                 file_path = doc.get("file_path")
+            if not file_path:
+                continue
+            p = Path(file_path)
+            if p.exists() and p.is_file():
+                resolved = p.resolve()
+                if resolved in seen_paths:
+                    continue
+                seen_paths.add(resolved)
+                try:
+                    st = resolved.stat()
+                    doc_keys.append((str(resolved), st.st_mtime_ns, st.st_size))
+                except OSError:
+                    doc_keys.append((str(resolved), -1, -1))
+        return (meta_key, tuple(doc_keys))
 
-            if file_path:
-                p = Path(file_path)
-                if p.exists() and p.is_file():
-                    resolved = p.resolve()
-                    if resolved in seen_paths:
-                        continue
-                    seen_paths.add(resolved)
-                    _, doc_findings, _ = cls.scan_pdf_file(p)
-                    findings.extend(doc_findings)
+    @classmethod
+    def scan_applicant(
+        cls,
+        app: Any,
+        storage: Optional[Any] = None,
+        run_id: Optional[str] = None,
+        *,
+        force_rescan: bool = False,
+    ) -> Tuple[bool, List[str]]:
+        """Evaluate an ingested applicant packet (documents + CSV metadata).
 
-        findings = _dedupe_preserve_order(findings)
-        is_safe = len(findings) == 0
+        Caches the scan outcome on the applicant context keyed by packet content
+        fingerprint so repeated calls within a single pipeline run do not emit
+        duplicate warnings. If storage is provided and untrusted content is found,
+        records quarantine in audit_logs.
+        """
+        fingerprint = cls._packet_fingerprint(app)
+        cached = getattr(app, "_untrusted_scan_cache", None) if not force_rescan else None
+        if (
+            isinstance(cached, tuple)
+            and len(cached) == 2
+            and cached[0] == fingerprint
+        ):
+            is_safe, cached_findings = cached[1]
+            findings = list(cached_findings)
+        else:
+            findings = []
+
+            # 1. Scan metadata fields
+            meta = getattr(app, "metadata", {}) or {}
+            findings.extend(cls.scan_metadata(meta))
+
+            # 2. Scan document files (deduplicating identical file paths)
+            documents = getattr(app, "documents", []) or []
+            seen_paths: Set[Path] = set()
+            for doc in documents:
+                file_path = getattr(doc, "file_path", None)
+                if file_path is None and isinstance(doc, dict):
+                    file_path = doc.get("file_path")
+
+                if file_path:
+                    p = Path(file_path)
+                    if p.exists() and p.is_file():
+                        resolved = p.resolve()
+                        if resolved in seen_paths:
+                            continue
+                        seen_paths.add(resolved)
+                        _, doc_findings, _ = cls.scan_pdf_file(p)
+                        findings.extend(doc_findings)
+
+            findings = _dedupe_preserve_order(findings)
+            is_safe = len(findings) == 0
+            try:
+                setattr(app, "_untrusted_scan_cache", (fingerprint, (is_safe, list(findings))))
+            except AttributeError:
+                pass
 
         # 3. If untrusted content found and storage provided, persist quarantine
         if not is_safe and storage is not None:

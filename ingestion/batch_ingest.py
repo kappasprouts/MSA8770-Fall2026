@@ -215,6 +215,7 @@ class IngestedApplication:
     trust_boundary_errors: List[str] = field(default_factory=list)
     status: str = "PENDING"
     ingested_at: datetime = field(default_factory=lambda: datetime.now(timezone.utc))
+    _untrusted_scan_cache: Optional[Any] = field(default=None, init=False, repr=False, compare=False)
 
     @property
     def routing_destination(self) -> str:
@@ -428,6 +429,7 @@ class BatchIngestor:
     @staticmethod
     def _attach_document(app: IngestedApplication, document: IngestedDocument) -> None:
         """Replace a previously ingested object at the same storage key."""
+        app._untrusted_scan_cache = None
         for index, existing in enumerate(app.documents):
             if existing.minio_key == document.minio_key:
                 app.documents[index] = document
@@ -902,6 +904,8 @@ class BatchIngestor:
                         "run_id": audit_run_id,
                         "findings": guard_findings,
                         "errors": list(routed.errors),
+                        "quarantined_for": "IT_REVIEW",
+                        "routing_destination": routed.routing_destination,
                         "total_documents": routed.total_documents,
                         "ready_for_review": False,
                     },

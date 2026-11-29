@@ -26,6 +26,7 @@ try:
 except ImportError:
     MINIO_SDK_AVAILABLE = False
 
+from policy import derive_routing_destination
 from storage.database import Base
 from storage.date_utils import parse_date_of_birth
 from storage.models import (
@@ -517,15 +518,22 @@ class StorageManager:
                                 ):
                                     should_insert_audit = False
                         if should_insert_audit:
+                            details_payload = {
+                                **(audit_details or {}),
+                                "previous_status": previous_status,
+                                "status": status,
+                            }
+                            if audit_action == "BLOCKED_UNTRUSTED_CONTENT":
+                                details_payload.setdefault("quarantined_for", "IT_REVIEW")
+                                details_payload.setdefault(
+                                    "routing_destination",
+                                    derive_routing_destination(status),
+                                )
                             session.add(AuditLog(
                                 applicant_id=app.app_id,
                                 action=audit_action,
                                 actor=audit_actor,
-                                details={
-                                    **(audit_details or {}),
-                                    "previous_status": previous_status,
-                                    "status": status,
-                                },
+                                details=details_payload,
                             ))
                     session.commit()
                     return True
@@ -562,11 +570,18 @@ class StorageManager:
             return False
         session: Session = self.SessionLocal()
         try:
+            details_payload = dict(details or {})
+            if action == "BLOCKED_UNTRUSTED_CONTENT":
+                details_payload.setdefault("quarantined_for", "IT_REVIEW")
+                details_payload.setdefault(
+                    "routing_destination",
+                    derive_routing_destination(details_payload.get("status", "ERROR")),
+                )
             log_entry = AuditLog(
                 applicant_id=applicant_id,
                 action=action,
                 actor=actor,
-                details=details or {},
+                details=details_payload,
             )
             session.add(log_entry)
             session.commit()
