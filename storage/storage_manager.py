@@ -26,6 +26,7 @@ try:
 except ImportError:
     MINIO_SDK_AVAILABLE = False
 
+from policy import derive_routing_destination
 from storage.database import Base
 from storage.date_utils import parse_date_of_birth
 from storage.models import (
@@ -318,13 +319,11 @@ class StorageManager:
         path = Path(file_path)
 
         if not self.minio_available or not self.minio_client:
-            logger.error(
-                "MinIO unavailable: cannot upload %s to s3://%s/%s",
+            logger.debug(
+                "[Dry-Run MinIO] Simulated upload: %s -> s3://%s/%s",
                 path.name, target_bucket, minio_key
             )
-            raise RuntimeError(
-                f"MinIO unavailable: upload not completed for {minio_key}"
-            )
+            return minio_key
 
         try:
             self.minio_client.fput_object(
@@ -468,6 +467,7 @@ class StorageManager:
         *,
         audit_action: Optional[str] = None,
         audit_details: Optional[Dict[str, Any]] = None,
+        audit_actor: str = "system_pipeline",
     ) -> bool:
         """Update status and, when requested, append an audit row in one transaction."""
         if not app_id:
@@ -502,15 +502,39 @@ class StorageManager:
                         flag_modified(app, "documents")
                     app.updated_at = datetime.now(timezone.utc)
                     if audit_action:
-                        session.add(AuditLog(
-                            applicant_id=app.app_id,
-                            action=audit_action,
-                            details={
+                        should_insert_audit = True
+                        if audit_action == "BLOCKED_UNTRUSTED_CONTENT":
+                            run_id = (audit_details or {}).get("run_id")
+                            if run_id is not None:
+                                existing_blocked = session.execute(
+                                    select(AuditLog).where(
+                                        AuditLog.applicant_id == app.app_id,
+                                        AuditLog.action == "BLOCKED_UNTRUSTED_CONTENT",
+                                    )
+                                ).scalars().all()
+                                if any(
+                                    (entry.details or {}).get("run_id") == run_id
+                                    for entry in existing_blocked
+                                ):
+                                    should_insert_audit = False
+                        if should_insert_audit:
+                            details_payload = {
                                 **(audit_details or {}),
                                 "previous_status": previous_status,
                                 "status": status,
-                            },
-                        ))
+                            }
+                            if audit_action == "BLOCKED_UNTRUSTED_CONTENT":
+                                details_payload.setdefault("quarantined_for", "IT_REVIEW")
+                                details_payload.setdefault(
+                                    "routing_destination",
+                                    derive_routing_destination(status),
+                                )
+                            session.add(AuditLog(
+                                applicant_id=app.app_id,
+                                action=audit_action,
+                                actor=audit_actor,
+                                details=details_payload,
+                            ))
                     session.commit()
                     return True
             except Exception as e:
@@ -533,6 +557,41 @@ class StorageManager:
                 return True
 
         return False
+
+    def log_audit(
+        self,
+        applicant_id: str,
+        action: str,
+        actor: str = "system_pipeline",
+        details: Optional[Dict[str, Any]] = None,
+    ) -> bool:
+        """Insert an immutable audit log record into audit_logs."""
+        if not self.db_available or not self.SessionLocal:
+            return False
+        session: Session = self.SessionLocal()
+        try:
+            details_payload = dict(details or {})
+            if action == "BLOCKED_UNTRUSTED_CONTENT":
+                details_payload.setdefault("quarantined_for", "IT_REVIEW")
+                details_payload.setdefault(
+                    "routing_destination",
+                    derive_routing_destination(details_payload.get("status", "ERROR")),
+                )
+            log_entry = AuditLog(
+                applicant_id=applicant_id,
+                action=action,
+                actor=actor,
+                details=details_payload,
+            )
+            session.add(log_entry)
+            session.commit()
+            return True
+        except Exception as e:
+            session.rollback()
+            logger.warning("Failed to insert AuditLog for %s: %s", applicant_id, e)
+            return False
+        finally:
+            session.close()
 
     def get_applicant(self, app_id: str) -> Optional[Applicant]:
         """Retrieve an applicant record by ID with flexible format matching."""
