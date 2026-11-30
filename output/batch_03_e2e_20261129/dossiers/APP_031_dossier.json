@@ -1,0 +1,558 @@
+{
+  "run": {
+    "app_id": "APP_031",
+    "documents_sent": {
+      "CommonApp.pdf": [
+        1,
+        2
+      ],
+      "letter_rec1.pdf": [
+        1
+      ],
+      "letter_rec2.pdf": [
+        1
+      ],
+      "supplement.pdf": [
+        1
+      ],
+      "transcript.pdf": [
+        1,
+        2
+      ]
+    },
+    "documents_withheld": {},
+    "policies_retrieved": [
+      {
+        "policy_id": "POL-001",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.662,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-003",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.674,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-006",
+        "title": "Standardized Testing Distributions",
+        "similarity": 0.726,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-007",
+        "title": "The Academic Index (AI) Formula",
+        "similarity": 0.652,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-009",
+        "title": "Extracurricular Impact Tiers",
+        "similarity": 0.608,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-012",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.624,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-013",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.658,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-014",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.609,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-015",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.575,
+        "query": "holistic academic review institutional contribution"
+      }
+    ],
+    "attempts": 5,
+    "runtime_seconds": 334.9,
+    "validation": {
+      "passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "load_problems": [],
+      "calls": [
+        {
+          "section": "academic",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 5071,
+            "output_tokens": 944,
+            "seconds": 93.3
+          },
+          "errors": [
+            "output: quote \"Unweighted GPA 3.85\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Weighted GPA 4.25\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Rank 22/510\" is not on CommonApp.pdf page 1."
+          ]
+        },
+        {
+          "section": "academic",
+          "attempt": 2,
+          "usage": {
+            "prompt_tokens": 5203,
+            "output_tokens": 981,
+            "seconds": 87.3
+          },
+          "errors": [
+            "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided."
+          ]
+        },
+        {
+          "section": "engagement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2803,
+            "output_tokens": 447,
+            "seconds": 31.8
+          },
+          "errors": []
+        },
+        {
+          "section": "recommendation",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2612,
+            "output_tokens": 1040,
+            "seconds": 77.0
+          },
+          "errors": []
+        },
+        {
+          "section": "supplement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 1469,
+            "output_tokens": 662,
+            "seconds": 43.2
+          },
+          "errors": []
+        }
+      ]
+    },
+    "run_status": "AI_VALIDATION_FAILED",
+    "failed_output": {
+      "completed_sections": {
+        "engagement": {
+          "activities": [
+            {
+              "activity": "Community food bank volunteer",
+              "role_and_description": "Community food bank volunteer",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            },
+            {
+              "activity": "Concert band musician",
+              "role_and_description": "Concert band musician",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            },
+            {
+              "activity": "Environmental club volunteer",
+              "role_and_description": "Environmental club volunteer",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            },
+            {
+              "activity": "Track and field athlete",
+              "role_and_description": "Track and field athlete",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            }
+          ],
+          "awards": [
+            "Student journalism recognition"
+          ],
+          "summary": "The applicant is involved in four activities: Community food bank volunteer, Concert band musician, Environmental club volunteer, and Track and field athlete. The applicant also received the award 'Student journalism recognition'.",
+          "leadership_service_employment": "",
+          "themes": [],
+          "assessment": "The applicant has documented involvement in community service, music, environmentalism, and athletics, along with one award for journalism recognition.",
+          "notes": [],
+          "evidence": [
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Community food bank volunteer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Concert band musician",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Environmental club volunteer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Track and field athlete",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Student journalism recognition",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "recommendation": {
+          "recommenders": [
+            {
+              "name": "Emerson James",
+              "role": "School counselor",
+              "document": "letter_rec1.pdf",
+              "relationship": "as school counselor",
+              "key_observations": [
+                "The academic record reports an unweighted GPA of 3.85 and a weighted GPA of 4.25, with class rank reported as 22/510.",
+                "The applicant has identified Chemical engineering as an intended area of study.",
+                "Sydney has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+                "Reported recognitions include Student journalism recognition.",
+                "I recommend Sydney Carter for thoughtful consideration.",
+                "I believe an environment with constructive feedback and challenging questions would support continued growth."
+              ]
+            },
+            {
+              "name": "Alex Bennett",
+              "role": "Academic teacher",
+              "document": "letter_rec2.pdf",
+              "relationship": "as academic teacher",
+              "key_observations": [
+                "In a classroom discussion about evidence, Sydney offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+                "The student is still developing concision, but treats feedback as something to use.",
+                "The stated interest in Chemical engineering offers a direction for further exploration.",
+                "I recommend Sydney Carter for thoughtful consideration.",
+                "I believe an environment with constructive feedback and challenging questions would support continued growth."
+              ]
+            }
+          ],
+          "summary": "Both recommenders state they are pleased to recommend Sydney Carter for undergraduate consideration. They both note Sydney\u2019s interest in Chemical engineering and recommend an environment with constructive feedback and challenging questions. The school counselor highlights Sydney\u2019s academic record (GPA 3.85 unweighted, 4.25 weighted, class rank 22/510) and extracurricular activities, while the academic teacher describes Sydney\u2019s classroom behavior, including willingness to revise arguments and treat feedback constructively.",
+          "common_themes": [
+            "Interest in Chemical engineering",
+            "Willingness to revise arguments and accept feedback",
+            "Value of constructive feedback and challenging questions",
+            "Recommendation for thoughtful consideration"
+          ],
+          "strengths_identified": [
+            "Academic performance (GPA 3.85 unweighted, 4.25 weighted, class rank 22/510)",
+            "Curiosity about connecting academic interests with teamwork",
+            "Willingness to revise arguments in response to feedback",
+            "Ability to present solutions step by step and respond to questions",
+            "Treats feedback as something to use",
+            "Interest in Chemical engineering as a direction for further exploration"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The academic record reports an unweighted GPA of 3.85 and a weighted GPA of 4.25, with class rank reported as 22/510.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The applicant has identified Chemical engineering as an intended area of study.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "Sydney has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "Reported recognitions include Student journalism recognition.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "I recommend Sydney Carter for thoughtful consideration.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "In a classroom discussion about evidence, Sydney offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The student is still developing concision, but treats feedback as something to use.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The stated interest in Chemical engineering offers a direction for further exploration.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I recommend Sydney Carter for thoughtful consideration.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth.",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "supplement": {
+          "responses": [
+            {
+              "prompt": "Academic interests",
+              "summary": "The applicant is interested in chemical engineering for its scientific approach to reliable systems and aims to improve systems while considering constraints. They want to develop analytical methods and communicate reasoning clearly, seeking to connect classroom learning with collaborative projects."
+            },
+            {
+              "prompt": "Activities and engagement",
+              "summary": "The applicant is involved in community food bank volunteering, playing in a concert band, volunteering for an environmental club, and participating in track and field athletics."
+            },
+            {
+              "prompt": "Recognition",
+              "summary": "The applicant received student journalism recognition."
+            },
+            {
+              "prompt": "Additional applicant context",
+              "summary": "The applicant is first-generation, with one parent who did not finish middle school."
+            },
+            {
+              "prompt": "Community contribution",
+              "summary": "The applicant would contribute by listening carefully, participating consistently, and helping groups identify next steps. They hope to learn from classmates with different interests and experiences."
+            }
+          ],
+          "summary": "The applicant is pursuing chemical engineering, motivated by scientific problem-solving and system improvement. They are engaged in diverse extracurricular activities, have received journalism recognition, are first-generation, and aim to contribute to community learning through active participation and openness to diverse perspectives.",
+          "major_themes": [
+            "Interest in chemical engineering and desire to improve systems",
+            "Engagement in community and extracurricular activities",
+            "Recognition in student journalism",
+            "First-generation status with educational background context",
+            "Commitment to collaborative learning and community contribution"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Chemical engineering interests me because it brings scientific understanding to processes that must work reliably.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "My intended major is Chemical engineering.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Community food bank volunteer, Concert band musician, Environmental club volunteer, Track and field athlete",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Student journalism recognition",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "First-gen, one parent did not finish middle school",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        }
+      },
+      "failed_sections": {
+        "academic": {
+          "errors": [
+            "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided."
+          ],
+          "output": {
+            "document_facts": {
+              "unweighted_gpa": 3.85,
+              "weighted_gpa": 4.25,
+              "class_rank": "22/510",
+              "sat_superscore": null,
+              "act_superscore": 34,
+              "intended_major": "Chemical engineering",
+              "high_school": "Raleigh High School",
+              "expected_graduation": "2026"
+            },
+            "ap_courses_on_transcript": [
+              {
+                "course": "AP French Language",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Environmental Science",
+                "grade_level": "10",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP Psychology",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Macroeconomics",
+                "grade_level": "10",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP Seminar",
+                "grade_level": "10",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP Physics 1",
+                "grade_level": "10",
+                "final_grade": "A-"
+              },
+              {
+                "course": "AP Computer Science Principles",
+                "grade_level": "11",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Comparative Government",
+                "grade_level": "11",
+                "final_grade": "A"
+              }
+            ],
+            "ap_exam_scores": [],
+            "summary": "The applicant has a strong academic record with an unweighted GPA of 3.85 and a weighted GPA of 4.25. They are ranked 22nd out of 510 students. Their ACT score is 34, and their SAT score is not reported. They are enrolled in 8 AP courses, including AP French Language, AP Environmental Science, AP Psychology, AP Macroeconomics, AP Seminar, AP Physics 1, AP Computer Science Principles, and AP Comparative Government. Their transcript shows consistent high grades across core and AP courses, with grades ranging from A to B+.",
+            "course_rigor": "The applicant is enrolled in 8 AP courses, indicating a high level of academic rigor. The courses include AP French Language, AP Environmental Science, AP Psychology, AP Macroeconomics, AP Seminar, AP Physics 1, AP Computer Science Principles, and AP Comparative Government.",
+            "performance_patterns": "The applicant has consistently performed well, with grades ranging from A to B+ across all courses. The grades are distributed across grades 9 through 12, with no failing grades. The applicant's performance is strong in both core and AP courses.",
+            "strengths": [
+              "Strong academic performance with a weighted GPA of 4.25.",
+              "High class rank (22/510).",
+              "High ACT score (34).",
+              "Enrollment in 8 AP courses, indicating high academic rigor."
+            ],
+            "concerns": [],
+            "notes": [],
+            "evidence": [
+              {
+                "document": "Raleigh High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Unweighted GPA 3.85"
+              },
+              {
+                "document": "Raleigh High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Weighted GPA 4.25"
+              },
+              {
+                "document": "Raleigh High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Rank 22/510"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Superscored ACT Score 34"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Intended Major Chemical engineering"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Name of HS Raleigh High School"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Admission Year 2026"
+              },
+              {
+                "document": "Raleigh High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP course count: 8"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "applicant_dossier": null
+}

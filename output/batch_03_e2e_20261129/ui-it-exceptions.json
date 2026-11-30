@@ -1,0 +1,94 @@
+{
+  "exceptions": [
+    {
+      "id": "applicant-APP_026-ingestion",
+      "applicantId": "APP_026",
+      "applicantName": "Riley Davis",
+      "intendedMajor": "CS",
+      "status": "ERROR",
+      "category": "Unreadable or Invalid Document",
+      "severity": "HIGH",
+      "source": "INGESTION",
+      "summary": "Invalid PDF magic bytes b'Synth' in 'transcript.pdf' (expected b'%PDF-')",
+      "findings": [
+        "Invalid PDF magic bytes b'Synth' in 'transcript.pdf' (expected b'%PDF-')",
+        "Corrupt or unreadable PDF stream in 'transcript.pdf': Failed to open file 'D:\\\\Users\\\\miwi\\\\git\\\\MSA8770-Fall2026\\\\tmp\\\\batch03-negative-ld99y1mi\\\\APP_026\\\\transcript.pdf' as type pdf.",
+        "Invalid MIME type 'application/octet-stream' for document 'transcript.pdf'",
+        "transcript.pdf: Invalid PDF magic bytes b'Synth' in 'transcript.pdf' (expected b'%PDF-')"
+      ],
+      "affectedDocuments": [
+        "transcript.pdf"
+      ],
+      "updatedAt": "2026-11-30T01:12:01.877Z",
+      "hasDossier": false,
+      "auditHistory": [
+        {
+          "action": "BLOCKED_UNTRUSTED_CONTENT",
+          "actor": "UntrustedContentGuard",
+          "details": {
+            "errors": [
+              "Invalid PDF magic bytes b'Synth' in 'transcript.pdf' (expected b'%PDF-')",
+              "Corrupt or unreadable PDF stream in 'transcript.pdf': Failed to open file 'D:\\\\Users\\\\miwi\\\\git\\\\MSA8770-Fall2026\\\\tmp\\\\batch03-negative-ld99y1mi\\\\APP_026\\\\transcript.pdf' as type pdf.",
+              "Invalid MIME type 'application/octet-stream' for document 'transcript.pdf'"
+            ],
+            "run_id": "20261130T011200950280Z_31ffa52c",
+            "status": "ERROR",
+            "findings": [
+              "Corrupt or unreadable PDF stream in 'transcript.pdf': Failed to open file 'D:\\\\Users\\\\miwi\\\\git\\\\MSA8770-Fall2026\\\\tmp\\\\batch03-negative-ld99y1mi\\\\APP_026\\\\transcript.pdf' as type pdf."
+            ],
+            "previous_status": "ERROR",
+            "quarantined_for": "IT_REVIEW",
+            "total_documents": 5,
+            "ready_for_review": false,
+            "routing_destination": "Human Review"
+          },
+          "createdAt": "2026-11-30T01:12:01.877968+00:00"
+        },
+        {
+          "action": "BLOCKED_UNTRUSTED_CONTENT",
+          "actor": "UntrustedContentGuard",
+          "details": {
+            "errors": [
+              "Invalid PDF magic bytes b'Synth' in 'transcript.pdf' (expected b'%PDF-')",
+              "Corrupt or unreadable PDF stream in 'transcript.pdf': Failed to open file 'D:\\\\Users\\\\miwi\\\\git\\\\MSA8770-Fall2026\\\\tmp\\\\batch03-negative-ld99y1mi\\\\APP_026\\\\transcript.pdf' as type pdf.",
+              "Invalid MIME type 'application/octet-stream' for document 'transcript.pdf'"
+            ],
+            "run_id": "20261130T011156697530Z_d7342a60",
+            "status": "ERROR",
+            "findings": [
+              "Corrupt or unreadable PDF stream in 'transcript.pdf': Failed to open file 'D:\\\\Users\\\\miwi\\\\git\\\\MSA8770-Fall2026\\\\tmp\\\\batch03-negative-ld99y1mi\\\\APP_026\\\\transcript.pdf' as type pdf."
+            ],
+            "previous_status": "PENDING",
+            "quarantined_for": "IT_REVIEW",
+            "total_documents": 5,
+            "ready_for_review": false,
+            "routing_destination": "Human Review"
+          },
+          "createdAt": "2026-11-30T01:11:58.327378+00:00"
+        }
+      ]
+    },
+    {
+      "id": "orphan-4a3cb738-650f-434b-9a36-b2d3a9079803",
+      "applicantId": "APP_098",
+      "applicantName": "Possible match: APP_098",
+      "intendedMajor": null,
+      "status": "ORPHAN_DOCUMENT",
+      "category": "Orphan Document",
+      "severity": "MEDIUM",
+      "source": "ORPHAN_INTAKE",
+      "summary": "transcript.pdf could not be matched to an applicant record.",
+      "findings": [
+        "The file is retained in MinIO and recorded in PostgreSQL until a matching application is available.",
+        "Storage key: orphans/b9597f0bcb11fa0abe7c155e75ece0dc14a7d1380fe9756ac656c5dbad913b2a/APP_098/transcript.pdf",
+        "SHA-256: b9597f0bcb11fa0abe7c155e75ece0dc14a7d1380fe9756ac656c5dbad913b2a"
+      ],
+      "affectedDocuments": [
+        "transcript.pdf"
+      ],
+      "updatedAt": "2026-11-30T01:11:57.809Z",
+      "hasDossier": false,
+      "auditHistory": []
+    }
+  ]
+}

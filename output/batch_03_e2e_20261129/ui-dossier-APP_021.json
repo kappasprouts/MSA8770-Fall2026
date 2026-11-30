@@ -1,0 +1,1764 @@
+{
+  "data": {
+    "run": {
+      "id": "1",
+      "created_at": "2026-11-30T01:13:10.838Z",
+      "app_id": "APP_021",
+      "run_status": "DOSSIER_READY",
+      "attempts": 6,
+      "runtime_seconds": 462.8,
+      "documents_sent": {
+        "CommonApp.pdf": [
+          1,
+          2
+        ],
+        "supplement.pdf": [
+          1
+        ],
+        "transcript.pdf": [
+          1
+        ],
+        "letter_rec1.pdf": [
+          1
+        ],
+        "letter_rec2.pdf": [
+          1
+        ]
+      },
+      "documents_withheld": {},
+      "policies_retrieved": [
+        {
+          "query": "academic rigor AP IB dual enrollment GPA class rank",
+          "title": "Academic Rigor & Contextual GPA Evaluation",
+          "policy_id": "POL-001",
+          "similarity": 0.662
+        },
+        {
+          "query": "standardized testing SAT ACT test optional academic index",
+          "title": "Academic Rigor & Contextual GPA Evaluation",
+          "policy_id": "POL-003",
+          "similarity": 0.674
+        },
+        {
+          "query": "standardized testing SAT ACT test optional academic index",
+          "title": "Standardized Testing Distributions",
+          "policy_id": "POL-006",
+          "similarity": 0.726
+        },
+        {
+          "query": "standardized testing SAT ACT test optional academic index",
+          "title": "The Academic Index (AI) Formula",
+          "policy_id": "POL-007",
+          "similarity": 0.652
+        },
+        {
+          "query": "extracurricular activities awards leadership intellectual curiosity",
+          "title": "Extracurricular Impact Tiers",
+          "policy_id": "POL-009",
+          "similarity": 0.608
+        },
+        {
+          "query": "extracurricular activities awards leadership intellectual curiosity",
+          "title": "Intellectual Curiosity & Institutional Contribution",
+          "policy_id": "POL-012",
+          "similarity": 0.624
+        },
+        {
+          "query": "extracurricular activities awards leadership intellectual curiosity",
+          "title": "Intellectual Curiosity & Institutional Contribution",
+          "policy_id": "POL-013",
+          "similarity": 0.658
+        },
+        {
+          "query": "academic rigor AP IB dual enrollment GPA class rank",
+          "title": "Recommendation Weight & Letters of Evaluation",
+          "policy_id": "POL-014",
+          "similarity": 0.609
+        },
+        {
+          "query": "holistic academic review institutional contribution",
+          "title": "Recommendation Weight & Letters of Evaluation",
+          "policy_id": "POL-015",
+          "similarity": 0.575
+        }
+      ],
+      "validation": {
+        "calls": [
+          {
+            "usage": {
+              "seconds": 80.4,
+              "output_tokens": 714,
+              "prompt_tokens": 3958
+            },
+            "errors": [],
+            "attempt": 1,
+            "section": "academic"
+          },
+          {
+            "usage": {
+              "seconds": 52.6,
+              "output_tokens": 736,
+              "prompt_tokens": 2803
+            },
+            "errors": [],
+            "attempt": 1,
+            "section": "engagement"
+          },
+          {
+            "usage": {
+              "seconds": 74.5,
+              "output_tokens": 1014,
+              "prompt_tokens": 2612
+            },
+            "errors": [],
+            "attempt": 1,
+            "section": "recommendation"
+          },
+          {
+            "usage": {
+              "seconds": 46.6,
+              "output_tokens": 702,
+              "prompt_tokens": 1469
+            },
+            "errors": [],
+            "attempt": 1,
+            "section": "supplement"
+          },
+          {
+            "usage": {
+              "seconds": 105.1,
+              "output_tokens": 990,
+              "prompt_tokens": 6750
+            },
+            "errors": [],
+            "attempt": 1,
+            "section": "policy"
+          },
+          {
+            "usage": {
+              "seconds": 102.6,
+              "output_tokens": 921,
+              "prompt_tokens": 7039
+            },
+            "errors": [],
+            "attempt": 1,
+            "section": "synthesis"
+          }
+        ],
+        "passed": true,
+        "load_problems": [],
+        "failed_sections": {}
+      },
+      "failed_output": {}
+    },
+    "applicant_dossier": {
+      "app_id": "APP_021",
+      "applicant_demographics": {
+        "region": "Southeast",
+        "country": "USA",
+        "last_name": "Bautista",
+        "first_name": "Elena",
+        "name_of_hs": "Raleigh High School",
+        "admission_term": "F",
+        "admission_year": 2026,
+        "intended_major": "Aerospace Engineering"
+      },
+      "academic_profile": {
+        "summary": "The applicant has a weighted GPA of 100 and an unweighted GPA of 98, ranked 1/180. Their superscored SAT is 1510. They are enrolled in three AP courses: AP Environmental Science (B+), AP Human Geography (A-), and AP Art History (A).",
+        "concerns": [],
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "Unweighted GPA 98",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "Weighted GPA 100",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "Rank 1/180",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "Superscored SAT Score 1510",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "AP Environmental Science B+",
+            "document": "transcript.pdf",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "page": 1,
+            "quote": "AP Human Geography A-",
+            "document": "transcript.pdf",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "page": 1,
+            "quote": "AP Art History A",
+            "document": "transcript.pdf",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "page": 2,
+            "quote": "AP Environmental Science, AP Human Geography, AP Art History",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ],
+        "strengths": [
+          "High academic achievement with a weighted GPA of 100 and an unweighted GPA of 98.",
+          "Strong performance in AP courses, with grades ranging from A to B+."
+        ],
+        "course_rigor": "The applicant is taking three AP courses in their junior year, including AP Environmental Science, AP Human Geography, and AP Art History. Their grades in these courses are B+, A-, and A, respectively.",
+        "ap_exam_scores": [],
+        "document_facts": {
+          "class_rank": "1/180",
+          "high_school": "Raleigh High School",
+          "weighted_gpa": 100,
+          "act_superscore": null,
+          "intended_major": "Aerospace Engineering",
+          "sat_superscore": 1510,
+          "unweighted_gpa": 98,
+          "expected_graduation": "2026"
+        },
+        "performance_patterns": "The applicant's grades show consistent performance, with mostly A and B+ grades across all courses. Their performance in AP courses is strong, with two A grades and one B+ grade.",
+        "ap_courses_on_transcript": [
+          {
+            "course": "AP Environmental Science",
+            "final_grade": "B+",
+            "grade_level": "10"
+          },
+          {
+            "course": "AP Human Geography",
+            "final_grade": "A-",
+            "grade_level": "10"
+          },
+          {
+            "course": "AP Art History",
+            "final_grade": "A",
+            "grade_level": "10"
+          }
+        ]
+      },
+      "engagement_profile": {
+        "awards": [
+          "District art competition finalist",
+          "Regional debate tournament finalist",
+          "School mathematics award",
+          "School academic honor roll"
+        ],
+        "themes": [],
+        "summary": "The applicant is involved in multiple extracurricular activities including varsity soccer, school newspaper, robotics, environmental club, animal shelter volunteering, and chess. They have received several awards including being a finalist in district art and regional debate, winning a school mathematics award, and being on the school academic honor roll.",
+        "evidence": [
+          {
+            "page": 2,
+            "quote": "Varsity soccer player",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "School newspaper editor",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "Robotics club member",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "Environmental club volunteer",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "Animal shelter volunteer",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "Chess club member",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "District art competition finalist",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "Regional debate tournament finalist",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "School mathematics award",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 2,
+            "quote": "School academic honor roll",
+            "document": "CommonApp.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ],
+        "activities": [
+          {
+            "years": "Not specified",
+            "activity": "Varsity soccer player",
+            "hours_per_week": "Not specified",
+            "role_and_description": "Varsity soccer player"
+          },
+          {
+            "years": "Not specified",
+            "activity": "School newspaper editor",
+            "hours_per_week": "Not specified",
+            "role_and_description": "School newspaper editor"
+          },
+          {
+            "years": "Not specified",
+            "activity": "Robotics club member",
+            "hours_per_week": "Not specified",
+            "role_and_description": "Robotics club member"
+          },
+          {
+            "years": "Not specified",
+            "activity": "Environmental club volunteer",
+            "hours_per_week": "Not specified",
+            "role_and_description": "Environmental club volunteer"
+          },
+          {
+            "years": "Not specified",
+            "activity": "Animal shelter volunteer",
+            "hours_per_week": "Not specified",
+            "role_and_description": "Animal shelter volunteer"
+          },
+          {
+            "years": "Not specified",
+            "activity": "Chess club member",
+            "hours_per_week": "Not specified",
+            "role_and_description": "Chess club member"
+          }
+        ],
+        "assessment": "The applicant demonstrates a broad range of extracurricular engagement across sports, journalism, STEM, service, and academics. Their awards indicate strong performance in specific areas such as art, debate, and mathematics.",
+        "leadership_service_employment": ""
+      },
+      "recommendation_profile": {
+        "summary": "Both recommenders state they are pleased to recommend Elena Bautista for undergraduate consideration. They both highlight her academic performance, interest in Aerospace Engineering, and positive traits such as openness to feedback and curiosity. The counselor notes her class rank and recognitions, while the teacher provides classroom examples of her critical thinking and collaboration skills. Both conclude by recommending thoughtful consideration and stating that an environment with constructive feedback would support her growth.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "The academic record reports an unweighted GPA of 98 and a weighted GPA of 100, with class rank reported as 1/180.",
+            "document": "letter_rec1.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "The applicant has identified Aerospace Engineering as an intended area of study.",
+            "document": "letter_rec1.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "Reported recognitions include District art competition finalist, Regional debate tournament finalist, School mathematics award, School academic honor roll.",
+            "document": "letter_rec1.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "In advising conversations, Elena has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+            "document": "letter_rec1.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Elena offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+            "document": "letter_rec2.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "The student is still developing concision, but treats feedback as something to use.",
+            "document": "letter_rec2.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "The stated interest in Aerospace Engineering offers a direction for further exploration.",
+            "document": "letter_rec2.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "I recommend Elena Bautista for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+            "document": "letter_rec1.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "I recommend Elena Bautista for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+            "document": "letter_rec2.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ],
+        "recommenders": [
+          {
+            "name": "Avery Carter",
+            "role": "School counselor",
+            "document": "letter_rec1.pdf",
+            "relationship": "write in my capacity as school counselor",
+            "key_observations": [
+              "The academic record reports an unweighted GPA of 98 and a weighted GPA of 100, with class rank reported as 1/180.",
+              "The applicant has identified Aerospace Engineering as an intended area of study.",
+              "In advising conversations, Elena has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+              "Reported recognitions include District art competition finalist, Regional debate tournament finalist, School mathematics award, School academic honor roll.",
+              "I recommend Elena Bautista for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth."
+            ]
+          },
+          {
+            "name": "Alex Bennett",
+            "role": "Academic teacher",
+            "document": "letter_rec2.pdf",
+            "relationship": "write in my capacity as academic teacher",
+            "key_observations": [
+              "In a classroom discussion about evidence, Elena offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+              "The student is still developing concision, but treats feedback as something to use.",
+              "The stated interest in Aerospace Engineering offers a direction for further exploration.",
+              "I recommend Elena Bautista for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth."
+            ]
+          }
+        ],
+        "common_themes": [
+          "Academic excellence (GPA, class rank, recognitions)",
+          "Interest in Aerospace Engineering",
+          "Openness to feedback and revision",
+          "Curiosity and collaboration",
+          "Recommendation for thoughtful consideration"
+        ],
+        "strengths_identified": [
+          "High academic achievement (unweighted GPA of 98, weighted GPA of 100, class rank 1/180)",
+          "Strong extracurricular involvement (Varsity soccer, newspaper, robotics, volunteering)",
+          "Critical thinking and adaptability (reconsidering arguments, responding to feedback)",
+          "Clear communication and collaboration skills",
+          "Interest in a specific field (Aerospace Engineering)"
+        ]
+      },
+      "supplemental_essay_profile": {
+        "summary": "The applicant is pursuing aerospace engineering, motivated by the need to balance competing design factors. They are engaged in diverse extracurricular activities and have received academic and competitive recognitions. As a First-Gen and DACA student, they aim to contribute to community learning and collaboration.",
+        "evidence": [
+          {
+            "page": 1,
+            "quote": "Aerospace engineering interests me because a successful design must balance competing needs.",
+            "document": "supplement.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "My intended major is Aerospace Engineering.",
+            "document": "supplement.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+            "document": "supplement.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "Varsity soccer player, School newspaper editor, Robotics club member, Environmental club volunteer, Animal shelter volunteer, Chess club member",
+            "document": "supplement.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "District art competition finalist, Regional debate tournament finalist, School mathematics award, School academic honor roll",
+            "document": "supplement.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "First-Gen, DACA",
+            "document": "supplement.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+            "document": "supplement.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "page": 1,
+            "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+            "document": "supplement.pdf",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ],
+        "responses": [
+          {
+            "prompt": "Academic interests",
+            "summary": "The applicant is interested in aerospace engineering because successful designs must balance competing needs. They aim to understand how changes in weight, shape, or material affect systems and want to develop analytical methods and clear communication skills through collaborative projects."
+          },
+          {
+            "prompt": "Activities and engagement",
+            "summary": "The applicant is involved in varsity soccer, school newspaper editing, robotics club, environmental club volunteering, animal shelter volunteering, and chess club."
+          },
+          {
+            "prompt": "Recognition",
+            "summary": "The applicant has been a finalist in a district art competition and regional debate tournament, received a school mathematics award, and was on the school academic honor roll."
+          },
+          {
+            "prompt": "Additional applicant context",
+            "summary": "The applicant identifies as First-Gen and DACA."
+          },
+          {
+            "prompt": "Community contribution",
+            "summary": "The applicant plans to contribute by listening carefully, participating consistently, and helping groups identify next steps. They hope to learn from classmates with different interests and experiences."
+          }
+        ],
+        "major_themes": [
+          "Interest in aerospace engineering and desire to develop analytical and communication skills",
+          "Active involvement in multiple extracurricular activities",
+          "Academic recognition and honors",
+          "First-Gen and DACA status",
+          "Commitment to community contribution and learning from diverse peers"
+        ]
+      },
+      "strengths": [
+        {
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Weighted GPA 100",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Unweighted GPA 98",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Rank 1/180",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "strength": "High academic achievement with a weighted GPA of 100 and an unweighted GPA of 98, ranked 1/180."
+        },
+        {
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Varsity soccer player",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "School newspaper editor",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Robotics club member",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Animal shelter volunteer",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "strength": "Strong extracurricular engagement across sports, journalism, STEM, and service."
+        },
+        {
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "In a classroom discussion about evidence, Elena offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+              "document": "letter_rec2.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "The student is still developing concision, but treats feedback as something to use.",
+              "document": "letter_rec2.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "strength": "Demonstrated critical thinking and openness to feedback in academic settings."
+        },
+        {
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "Aerospace engineering interests me because a successful design must balance competing needs.",
+              "document": "supplement.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+              "document": "supplement.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "strength": "Clear interest in Aerospace Engineering with motivation to develop analytical and communication skills."
+        },
+        {
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "District art competition finalist",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Regional debate tournament finalist",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "School mathematics award",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "strength": "Recognized for academic and competitive achievements including district art, regional debate, and school mathematics award."
+        },
+        {
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+              "document": "supplement.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+              "document": "supplement.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "strength": "Commitment to collaborative learning and community contribution."
+        }
+      ],
+      "review_notes": [],
+      "policy_assessment": [
+        {
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Weighted GPA 100",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Unweighted GPA 98",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Rank 1/180",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "AP Environmental Science, AP Human Geography, AP Art History",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "AP Environmental Science B+",
+              "document": "transcript.pdf",
+              "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+            },
+            {
+              "page": 1,
+              "quote": "AP Human Geography A-",
+              "document": "transcript.pdf",
+              "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+            },
+            {
+              "page": 1,
+              "quote": "AP Art History A",
+              "document": "transcript.pdf",
+              "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+            }
+          ],
+          "findings": "The applicant demonstrates high academic achievement with a weighted GPA of 100, unweighted GPA of 98, and class rank of 1/180. They are enrolled in three AP courses with grades ranging from A to B+.",
+          "alignment": "aligned",
+          "criterion": "Academic achievement and rigor",
+          "policy_id": "POL-001",
+          "evidence_ids": [
+            "E002",
+            "E001",
+            "E003",
+            "E008",
+            "E005",
+            "E006",
+            "E007"
+          ]
+        },
+        {
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Superscored SAT Score 1510",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "findings": "The applicant has a superscored SAT of 1510, which meets the requirement for evaluating this policy.",
+          "alignment": "aligned",
+          "criterion": "Standardized test performance",
+          "policy_id": "POL-003",
+          "evidence_ids": [
+            "E004"
+          ]
+        },
+        {
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "Varsity soccer player",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "School newspaper editor",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Robotics club member",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Environmental club volunteer",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Animal shelter volunteer",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Chess club member",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "District art competition finalist",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Regional debate tournament finalist",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "School mathematics award",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "School academic honor roll",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "findings": "The applicant is involved in multiple extracurricular activities including varsity soccer, school newspaper, robotics, environmental club, animal shelter volunteering, and chess. They have received awards indicating strong performance in specific areas.",
+          "alignment": "aligned",
+          "criterion": "Extracurricular engagement and leadership",
+          "policy_id": "POL-006",
+          "evidence_ids": [
+            "E009",
+            "E010",
+            "E011",
+            "E012",
+            "E013",
+            "E014",
+            "E015",
+            "E016",
+            "E017",
+            "E018"
+          ]
+        },
+        {
+          "evidence": [
+            {
+              "page": 2,
+              "quote": "School academic honor roll",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "District art competition finalist",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "Regional debate tournament finalist",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 2,
+              "quote": "School mathematics award",
+              "document": "CommonApp.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "findings": "The applicant has received academic honors including being on the school academic honor roll and has been recognized as a finalist in district art and regional debate, and received a school mathematics award.",
+          "alignment": "aligned",
+          "criterion": "Academic honors and recognitions",
+          "policy_id": "POL-007",
+          "evidence_ids": [
+            "E018",
+            "E015",
+            "E016",
+            "E017"
+          ]
+        },
+        {
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The applicant has identified Aerospace Engineering as an intended area of study.",
+              "document": "letter_rec1.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "Aerospace engineering interests me because a successful design must balance competing needs.",
+              "document": "supplement.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "My intended major is Aerospace Engineering.",
+              "document": "supplement.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+              "document": "supplement.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "findings": "The applicant has clearly identified Aerospace Engineering as their intended major and explains their motivation to understand how design factors affect systems and to develop analytical and communication skills.",
+          "alignment": "aligned",
+          "criterion": "Interest in a specific field of study",
+          "policy_id": "POL-009",
+          "evidence_ids": [
+            "E020",
+            "E028",
+            "E029",
+            "E030"
+          ]
+        },
+        {
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "In a classroom discussion about evidence, Elena offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+              "document": "letter_rec2.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "In advising conversations, Elena has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+              "document": "letter_rec1.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "The student is still developing concision, but treats feedback as something to use.",
+              "document": "letter_rec2.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "The stated interest in Aerospace Engineering offers a direction for further exploration.",
+              "document": "letter_rec2.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "findings": "The applicant demonstrates critical thinking by reconsidering arguments in classroom discussions and treating feedback constructively. They also show curiosity about connecting academic interests with collaboration.",
+          "alignment": "aligned",
+          "criterion": "Critical thinking and intellectual curiosity",
+          "policy_id": "POL-012",
+          "evidence_ids": [
+            "E023",
+            "E022",
+            "E024",
+            "E025"
+          ]
+        },
+        {
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+              "document": "supplement.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+              "document": "supplement.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "findings": "The applicant plans to contribute by listening carefully, participating consistently, and helping groups identify next steps. They express a desire to learn from classmates with different interests and experiences.",
+          "alignment": "aligned",
+          "criterion": "Commitment to community and collaborative learning",
+          "policy_id": "POL-013",
+          "evidence_ids": [
+            "E034",
+            "E035"
+          ]
+        },
+        {
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "First-Gen, DACA",
+              "document": "supplement.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "findings": "The applicant identifies as First-Gen and DACA, indicating a background that contributes to diversity and inclusion.",
+          "alignment": "aligned",
+          "criterion": "Diversity and inclusion",
+          "policy_id": "POL-014",
+          "evidence_ids": [
+            "E033"
+          ]
+        },
+        {
+          "evidence": [
+            {
+              "page": 1,
+              "quote": "The academic record reports an unweighted GPA of 98 and a weighted GPA of 100, with class rank reported as 1/180.",
+              "document": "letter_rec1.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "The applicant has identified Aerospace Engineering as an intended area of study.",
+              "document": "letter_rec1.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "Reported recognitions include District art competition finalist, Regional debate tournament finalist, School mathematics award, School academic honor roll.",
+              "document": "letter_rec1.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "In advising conversations, Elena has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+              "document": "letter_rec1.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "In a classroom discussion about evidence, Elena offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+              "document": "letter_rec2.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "The student is still developing concision, but treats feedback as something to use.",
+              "document": "letter_rec2.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "The stated interest in Aerospace Engineering offers a direction for further exploration.",
+              "document": "letter_rec2.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "I recommend Elena Bautista for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+              "document": "letter_rec1.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "page": 1,
+              "quote": "I recommend Elena Bautista for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+              "document": "letter_rec2.pdf",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ],
+          "findings": "Both recommenders state they are pleased to recommend the applicant and highlight her academic performance, interest in Aerospace Engineering, openness to feedback, and curiosity. They both recommend thoughtful consideration.",
+          "alignment": "aligned",
+          "criterion": "Recommendation support",
+          "policy_id": "POL-015",
+          "evidence_ids": [
+            "E019",
+            "E020",
+            "E021",
+            "E022",
+            "E023",
+            "E024",
+            "E025",
+            "E026",
+            "E027"
+          ]
+        }
+      ],
+      "holistic_assessment": "The applicant demonstrates high academic achievement with a weighted GPA of 100, unweighted GPA of 98, and class rank of 1/180. They are engaged in diverse extracurricular activities including varsity soccer, school newspaper, robotics, and volunteering. Their critical thinking is evident through classroom behavior and receptiveness to feedback. They have a clear interest in Aerospace Engineering, motivated by the need to balance competing design factors and develop analytical and communication skills. The applicant has received academic and competitive recognitions and expresses a commitment to collaborative learning and community contribution. Both recommenders support their academic performance, curiosity, and openness to feedback, recommending thoughtful consideration.",
+      "evidence_map": [
+        {
+          "page": 2,
+          "quote": "Unweighted GPA 98",
+          "section": "academic_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Weighted GPA 100",
+          "section": "academic_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Rank 1/180",
+          "section": "academic_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Superscored SAT Score 1510",
+          "section": "academic_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "AP Environmental Science B+",
+          "section": "academic_profile",
+          "document": "transcript.pdf",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "page": 1,
+          "quote": "AP Human Geography A-",
+          "section": "academic_profile",
+          "document": "transcript.pdf",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "page": 1,
+          "quote": "AP Art History A",
+          "section": "academic_profile",
+          "document": "transcript.pdf",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "page": 2,
+          "quote": "AP Environmental Science, AP Human Geography, AP Art History",
+          "section": "academic_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Varsity soccer player",
+          "section": "engagement_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "School newspaper editor",
+          "section": "engagement_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Robotics club member",
+          "section": "engagement_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Environmental club volunteer",
+          "section": "engagement_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Animal shelter volunteer",
+          "section": "engagement_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Chess club member",
+          "section": "engagement_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "District art competition finalist",
+          "section": "engagement_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Regional debate tournament finalist",
+          "section": "engagement_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "School mathematics award",
+          "section": "engagement_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "School academic honor roll",
+          "section": "engagement_profile",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The academic record reports an unweighted GPA of 98 and a weighted GPA of 100, with class rank reported as 1/180.",
+          "section": "recommendation_profile",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The applicant has identified Aerospace Engineering as an intended area of study.",
+          "section": "recommendation_profile",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "Reported recognitions include District art competition finalist, Regional debate tournament finalist, School mathematics award, School academic honor roll.",
+          "section": "recommendation_profile",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "In advising conversations, Elena has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+          "section": "recommendation_profile",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "In a classroom discussion about evidence, Elena offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+          "section": "recommendation_profile",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The student is still developing concision, but treats feedback as something to use.",
+          "section": "recommendation_profile",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The stated interest in Aerospace Engineering offers a direction for further exploration.",
+          "section": "recommendation_profile",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I recommend Elena Bautista for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+          "section": "recommendation_profile",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I recommend Elena Bautista for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+          "section": "recommendation_profile",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "Aerospace engineering interests me because a successful design must balance competing needs.",
+          "section": "supplemental_essay_profile",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "My intended major is Aerospace Engineering.",
+          "section": "supplemental_essay_profile",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+          "section": "supplemental_essay_profile",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "Varsity soccer player, School newspaper editor, Robotics club member, Environmental club volunteer, Animal shelter volunteer, Chess club member",
+          "section": "supplemental_essay_profile",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "District art competition finalist, Regional debate tournament finalist, School mathematics award, School academic honor roll",
+          "section": "supplemental_essay_profile",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "First-Gen, DACA",
+          "section": "supplemental_essay_profile",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+          "section": "supplemental_essay_profile",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+          "section": "supplemental_essay_profile",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Weighted GPA 100",
+          "section": "strengths",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Unweighted GPA 98",
+          "section": "strengths",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Rank 1/180",
+          "section": "strengths",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Varsity soccer player",
+          "section": "strengths",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "School newspaper editor",
+          "section": "strengths",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Robotics club member",
+          "section": "strengths",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Animal shelter volunteer",
+          "section": "strengths",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "In a classroom discussion about evidence, Elena offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+          "section": "strengths",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The student is still developing concision, but treats feedback as something to use.",
+          "section": "strengths",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "Aerospace engineering interests me because a successful design must balance competing needs.",
+          "section": "strengths",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+          "section": "strengths",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "District art competition finalist",
+          "section": "strengths",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Regional debate tournament finalist",
+          "section": "strengths",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "School mathematics award",
+          "section": "strengths",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+          "section": "strengths",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+          "section": "strengths",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Weighted GPA 100",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Unweighted GPA 98",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Rank 1/180",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "AP Environmental Science, AP Human Geography, AP Art History",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "AP Environmental Science B+",
+          "section": "policy_assessment",
+          "document": "transcript.pdf",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "page": 1,
+          "quote": "AP Human Geography A-",
+          "section": "policy_assessment",
+          "document": "transcript.pdf",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "page": 1,
+          "quote": "AP Art History A",
+          "section": "policy_assessment",
+          "document": "transcript.pdf",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "page": 2,
+          "quote": "Superscored SAT Score 1510",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Varsity soccer player",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "School newspaper editor",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Robotics club member",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Environmental club volunteer",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Animal shelter volunteer",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Chess club member",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "District art competition finalist",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Regional debate tournament finalist",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "School mathematics award",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "School academic honor roll",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "School academic honor roll",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "District art competition finalist",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "Regional debate tournament finalist",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 2,
+          "quote": "School mathematics award",
+          "section": "policy_assessment",
+          "document": "CommonApp.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The applicant has identified Aerospace Engineering as an intended area of study.",
+          "section": "policy_assessment",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "Aerospace engineering interests me because a successful design must balance competing needs.",
+          "section": "policy_assessment",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "My intended major is Aerospace Engineering.",
+          "section": "policy_assessment",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+          "section": "policy_assessment",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "In a classroom discussion about evidence, Elena offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+          "section": "policy_assessment",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "In advising conversations, Elena has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+          "section": "policy_assessment",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The student is still developing concision, but treats feedback as something to use.",
+          "section": "policy_assessment",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The stated interest in Aerospace Engineering offers a direction for further exploration.",
+          "section": "policy_assessment",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+          "section": "policy_assessment",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+          "section": "policy_assessment",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "First-Gen, DACA",
+          "section": "policy_assessment",
+          "document": "supplement.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The academic record reports an unweighted GPA of 98 and a weighted GPA of 100, with class rank reported as 1/180.",
+          "section": "policy_assessment",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The applicant has identified Aerospace Engineering as an intended area of study.",
+          "section": "policy_assessment",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "Reported recognitions include District art competition finalist, Regional debate tournament finalist, School mathematics award, School academic honor roll.",
+          "section": "policy_assessment",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "In advising conversations, Elena has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+          "section": "policy_assessment",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "In a classroom discussion about evidence, Elena offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+          "section": "policy_assessment",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The student is still developing concision, but treats feedback as something to use.",
+          "section": "policy_assessment",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "The stated interest in Aerospace Engineering offers a direction for further exploration.",
+          "section": "policy_assessment",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I recommend Elena Bautista for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+          "section": "policy_assessment",
+          "document": "letter_rec1.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "page": 1,
+          "quote": "I recommend Elena Bautista for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+          "section": "policy_assessment",
+          "document": "letter_rec2.pdf",
+          "verification_status": "TEXT_VERIFIED"
+        }
+      ],
+      "generated_at": "2026-11-30T01:13:10.838Z",
+      "updated_at": "2026-11-30T01:13:10.838Z"
+    }
+  },
+  "documents": [
+    {
+      "file": "CommonApp.pdf",
+      "label": "CommonApp",
+      "pages": [
+        1,
+        2
+      ],
+      "access": "sent"
+    },
+    {
+      "file": "letter_rec1.pdf",
+      "label": "Letter Rec1",
+      "pages": [
+        1
+      ],
+      "access": "sent"
+    },
+    {
+      "file": "letter_rec2.pdf",
+      "label": "Letter Rec2",
+      "pages": [
+        1
+      ],
+      "access": "sent"
+    },
+    {
+      "file": "supplement.pdf",
+      "label": "Supplement",
+      "pages": [
+        1
+      ],
+      "access": "sent"
+    },
+    {
+      "file": "transcript.pdf",
+      "label": "Transcript",
+      "pages": [
+        1
+      ],
+      "access": "sent"
+    }
+  ]
+}

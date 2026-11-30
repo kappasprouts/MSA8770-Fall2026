@@ -1,0 +1,21 @@
+[
+  {
+    "name": "it signed in",
+    "destination": "/error-queue"
+  },
+  {
+    "name": "Actual model validation failure visible to IT without a published dossier",
+    "appId": "APP_022",
+    "status": "AI_VALIDATION_FAILED",
+    "severity": "HIGH"
+  },
+  {
+    "name": "IT user loaded the exception list and opened a technical incident"
+  },
+  {
+    "name": "IT user denied dossier workspace"
+  },
+  {
+    "name": "Browser scenario completed"
+  }
+]

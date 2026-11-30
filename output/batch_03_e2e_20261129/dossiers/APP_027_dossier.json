@@ -1,0 +1,611 @@
+{
+  "run": {
+    "app_id": "APP_027",
+    "documents_sent": {
+      "CommonApp.pdf": [
+        1,
+        2
+      ],
+      "letter_rec1.pdf": [
+        1
+      ],
+      "letter_rec2.pdf": [
+        1
+      ],
+      "supplement.pdf": [
+        1
+      ],
+      "transcript.pdf": [
+        1
+      ]
+    },
+    "documents_withheld": {},
+    "policies_retrieved": [
+      {
+        "policy_id": "POL-001",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.662,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-003",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.674,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-006",
+        "title": "Standardized Testing Distributions",
+        "similarity": 0.726,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-007",
+        "title": "The Academic Index (AI) Formula",
+        "similarity": 0.652,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-009",
+        "title": "Extracurricular Impact Tiers",
+        "similarity": 0.608,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-012",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.624,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-013",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.658,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-014",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.609,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-015",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.575,
+        "query": "holistic academic review institutional contribution"
+      }
+    ],
+    "attempts": 5,
+    "runtime_seconds": 339.0,
+    "validation": {
+      "passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "load_problems": [],
+      "calls": [
+        {
+          "section": "academic",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 3958,
+            "output_tokens": 858,
+            "seconds": 76.6
+          },
+          "errors": [
+            "output: quote \"Unweighted GPA 4\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Weighted GPA 4.48\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Rank 29/362\" is not on CommonApp.pdf page 1."
+          ]
+        },
+        {
+          "section": "academic",
+          "attempt": 2,
+          "usage": {
+            "prompt_tokens": 4087,
+            "output_tokens": 931,
+            "seconds": 76.4
+          },
+          "errors": [
+            "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided."
+          ]
+        },
+        {
+          "section": "engagement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2803,
+            "output_tokens": 714,
+            "seconds": 50.9
+          },
+          "errors": []
+        },
+        {
+          "section": "recommendation",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2612,
+            "output_tokens": 1196,
+            "seconds": 87.0
+          },
+          "errors": []
+        },
+        {
+          "section": "supplement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 1469,
+            "output_tokens": 700,
+            "seconds": 45.9
+          },
+          "errors": []
+        }
+      ]
+    },
+    "run_status": "AI_VALIDATION_FAILED",
+    "failed_output": {
+      "completed_sections": {
+        "engagement": {
+          "activities": [
+            {
+              "activity": "Drama club performer",
+              "role_and_description": "Drama club performer",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Community garden volunteer",
+              "role_and_description": "Community garden volunteer",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Student council representative",
+              "role_and_description": "Student council representative",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "School newspaper editor",
+              "role_and_description": "School newspaper editor",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Yearbook photographer",
+              "role_and_description": "Yearbook photographer",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Chess club member",
+              "role_and_description": "Chess club member",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            }
+          ],
+          "awards": [
+            "Robotics competition team award",
+            "School leadership award",
+            "Regional debate tournament finalist",
+            "Regional science fair finalist"
+          ],
+          "summary": "The applicant is involved in multiple extracurricular activities including drama, community service, student government, journalism, photography, and chess. They have received several awards including a robotics team award, a school leadership award, and finalist honors in regional debate and science fairs.",
+          "leadership_service_employment": "",
+          "themes": [],
+          "assessment": "The applicant demonstrates engagement in a variety of extracurricular activities and has received recognition for their efforts in science, debate, and leadership.",
+          "notes": [],
+          "evidence": [
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Drama club performer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Community garden volunteer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Student council representative",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "School newspaper editor",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Yearbook photographer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Chess club member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Robotics competition team award",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "School leadership award",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Regional debate tournament finalist",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Regional science fair finalist",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "recommendation": {
+          "recommenders": [
+            {
+              "name": "Parker Ellis",
+              "role": "School counselor",
+              "document": "letter_rec1.pdf",
+              "relationship": "wrote in capacity as school counselor",
+              "key_observations": [
+                "The academic record reports an unweighted GPA of 4 and a weighted GPA of 4.48",
+                "class rank reported as 29/362",
+                "participation in Drama club performer, Community garden volunteer, Student council representative, School newspaper editor, Yearbook photographer, Chess club member",
+                "Reported recognitions include Robotics competition team award, School leadership award, Regional debate tournament finalist, Regional science fair finalist",
+                "Avery has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+                "I recommend Avery Morgan for thoughtful consideration",
+                "I believe an environment with constructive feedback and challenging questions would support continued growth"
+              ]
+            },
+            {
+              "name": "Jamie Chen",
+              "role": "Academic teacher",
+              "document": "letter_rec2.pdf",
+              "relationship": "wrote in capacity as academic teacher",
+              "key_observations": [
+                "In a classroom discussion about evidence, Avery offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+                "The student is still developing concision, but treats feedback as something to use",
+                "The stated interest in Finance offers a direction for further exploration",
+                "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+                "I recommend Avery Morgan for thoughtful consideration",
+                "I believe an environment with constructive feedback and challenging questions would support continued growth"
+              ]
+            }
+          ],
+          "summary": "Both recommenders state they are pleased to recommend Avery Morgan for undergraduate consideration. They both note the applicant\u2019s interest in Finance and recommend an environment with constructive feedback and challenging questions. The school counselor highlights the applicant\u2019s academic record (GPA 4.48, class rank 29/362) and extracurricular activities and recognitions. The academic teacher describes the applicant\u2019s willingness to revise arguments and ability to respond to feedback, and encourages coursework that demands careful reasoning and collaboration.",
+          "common_themes": [
+            "Recommendation for thoughtful consideration",
+            "Interest in Finance",
+            "Willingness to revise arguments and accept feedback",
+            "Value of constructive feedback and challenging questions",
+            "Academic performance and extracurricular involvement"
+          ],
+          "strengths_identified": [
+            "Academic performance (GPA 4.48, class rank 29/362)",
+            "Curiosity about connecting academic interests with working alongside others",
+            "Willingness to revise arguments when presented with counter-evidence",
+            "Ability to treat feedback as something to use",
+            "Interest in Finance",
+            "Participation in multiple extracurricular activities",
+            "Recognitions in Robotics, leadership, debate, and science fair"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The academic record reports an unweighted GPA of 4 and a weighted GPA of 4.48",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "class rank reported as 29/362",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "participation in Drama club performer, Community garden volunteer, Student council representative, School newspaper editor, Yearbook photographer, Chess club member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "Reported recognitions include Robotics competition team award, School leadership award, Regional debate tournament finalist, Regional science fair finalist",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "Avery has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "I recommend Avery Morgan for thoughtful consideration",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "In a classroom discussion about evidence, Avery offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The student is still developing concision, but treats feedback as something to use",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The stated interest in Finance offers a direction for further exploration",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I recommend Avery Morgan for thoughtful consideration",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "supplement": {
+          "responses": [
+            {
+              "prompt": "Academic interests",
+              "summary": "The applicant is interested in Finance because it connects choices across time and people. They want to learn how to examine uncertainty and communicate assumptions behind calculations. Their intended major is Finance, and they aim to develop stronger analytical methods and communicate reasoning clearly, seeking opportunities to connect classroom learning with collaborative projects."
+            },
+            {
+              "prompt": "Activities and engagement",
+              "summary": "The applicant is involved in multiple extracurricular activities including Drama club, Community garden volunteering, Student council, School newspaper, Yearbook photography, and Chess club."
+            },
+            {
+              "prompt": "Recognition",
+              "summary": "The applicant has received awards and recognitions including Robotics competition team award, School leadership award, Regional debate tournament finalist, and Regional science fair finalist."
+            },
+            {
+              "prompt": "Additional applicant context",
+              "summary": "This section is marked as 'Not reported'."
+            },
+            {
+              "prompt": "Community contribution",
+              "summary": "The applicant states they would contribute by listening carefully, participating consistently, and helping a group identify the next useful step. They hope to learn from classmates with different interests and experiences."
+            }
+          ],
+          "summary": "The applicant is pursuing a major in Finance, motivated by an interest in examining uncertainty and communicating assumptions. They are actively engaged in various school activities and have received several recognitions. They express a desire to contribute to community discussions and learn from diverse perspectives.",
+          "major_themes": [
+            "Interest in Finance and analytical skills",
+            "Extracurricular involvement",
+            "Recognition for achievements",
+            "Desire to contribute and learn from others"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Finance interests me because choices are connected across time and across people.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "My intended major is Finance.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Robotics competition team award, School leadership award, Regional debate tournament finalist, Regional science fair finalist",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Drama club performer, Community garden volunteer, Student council representative, School newspaper editor, Yearbook photographer, Chess club member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I would welcome opportunities to connect classroom learning with collaborative projects.",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        }
+      },
+      "failed_sections": {
+        "academic": {
+          "errors": [
+            "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided."
+          ],
+          "output": {
+            "document_facts": {
+              "unweighted_gpa": 4,
+              "weighted_gpa": 4.48,
+              "class_rank": "29/362",
+              "sat_superscore": null,
+              "act_superscore": 35,
+              "intended_major": "Finance",
+              "high_school": "Columbus High School",
+              "expected_graduation": "2026"
+            },
+            "ap_courses_on_transcript": [
+              {
+                "course": "AP Psychology",
+                "grade_level": "10",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP US Government and Politics",
+                "grade_level": "10",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP English Literature",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP European History",
+                "grade_level": "10",
+                "final_grade": "A-"
+              },
+              {
+                "course": "AP Calculus AB",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Chemistry",
+                "grade_level": "10",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP Microeconomics",
+                "grade_level": "11",
+                "final_grade": "B+"
+              }
+            ],
+            "ap_exam_scores": [],
+            "summary": "The applicant has a strong academic record with an unweighted GPA of 4 and a weighted GPA of 4.48. They are ranked 29th out of 362 students. Their ACT score is 35. The applicant is taking 7 AP courses, including AP Psychology, AP US Government and Politics, AP English Literature, AP European History, AP Calculus AB, AP Chemistry, and AP Microeconomics. Their grades in these AP courses are mostly B+ and A, with one A-.",
+            "course_rigor": "The applicant is enrolled in 7 AP courses, indicating a high level of academic rigor. The courses include a mix of social sciences, humanities, and sciences. The grades in these courses are generally strong, with most grades being B+ or A.",
+            "performance_patterns": "The applicant's performance is consistent across grades. In grades 9-10, they received mostly A and B+ grades. In grade 11, they received mostly A and B+ grades. The applicant's performance in AP courses is strong, with most grades being B+ or A.",
+            "strengths": [
+              "Strong academic performance with a weighted GPA of 4.48.",
+              "High level of academic rigor with 7 AP courses.",
+              "Strong performance in AP courses with mostly B+ and A grades."
+            ],
+            "concerns": [],
+            "notes": [],
+            "evidence": [
+              {
+                "document": "Columbus High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Unweighted GPA 4"
+              },
+              {
+                "document": "Columbus High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Weighted GPA 4.48"
+              },
+              {
+                "document": "Columbus High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Rank 29/362"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Superscored ACT Score 35"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Intended Major Finance"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Name of HS Columbus High School"
+              },
+              {
+                "document": "Columbus High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP course count: 7"
+              },
+              {
+                "document": "Columbus High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP Psychology B+ 1.0"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "applicant_dossier": null
+}

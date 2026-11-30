@@ -1,0 +1,19 @@
+[
+  {
+    "name": "it signed in",
+    "destination": "/error-queue"
+  },
+  {
+    "name": "Only damaged and orphan documents appeared in IT; priority, category and refresh worked",
+    "count": 2
+  },
+  {
+    "name": "IT user loaded the exception list and opened a technical incident"
+  },
+  {
+    "name": "IT user denied dossier workspace"
+  },
+  {
+    "name": "Browser scenario completed"
+  }
+]

@@ -1,0 +1,623 @@
+{
+  "run": {
+    "app_id": "APP_033",
+    "documents_sent": {
+      "CommonApp.pdf": [
+        1,
+        2,
+        3
+      ],
+      "letter_rec1.pdf": [
+        1
+      ],
+      "letter_rec2.pdf": [
+        1
+      ],
+      "supplement.pdf": [
+        1
+      ],
+      "transcript.pdf": [
+        1,
+        2
+      ]
+    },
+    "documents_withheld": {},
+    "policies_retrieved": [
+      {
+        "policy_id": "POL-001",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.662,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-003",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.674,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-006",
+        "title": "Standardized Testing Distributions",
+        "similarity": 0.726,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-007",
+        "title": "The Academic Index (AI) Formula",
+        "similarity": 0.652,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-009",
+        "title": "Extracurricular Impact Tiers",
+        "similarity": 0.608,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-012",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.624,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-013",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.658,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-014",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.609,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-015",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.575,
+        "query": "holistic academic review institutional contribution"
+      }
+    ],
+    "attempts": 5,
+    "runtime_seconds": 419.6,
+    "validation": {
+      "passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: quote \"Unweighted GPA 3.76\" is not on CommonApp.pdf page 1.",
+          "output: quote \"Weighted GPA 5.01\" is not on CommonApp.pdf page 1.",
+          "output: quote \"Rank 33/336\" is not on CommonApp.pdf page 1."
+        ]
+      },
+      "load_problems": [],
+      "calls": [
+        {
+          "section": "academic",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 6184,
+            "output_tokens": 1133,
+            "seconds": 123.7
+          },
+          "errors": [
+            "output: quote \"Unweighted GPA 3.76\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Weighted GPA 5.01\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Rank 33/336\" is not on CommonApp.pdf page 1."
+          ]
+        },
+        {
+          "section": "academic",
+          "attempt": 2,
+          "usage": {
+            "prompt_tokens": 6316,
+            "output_tokens": 1189,
+            "seconds": 119.9
+          },
+          "errors": [
+            "output: quote \"Unweighted GPA 3.76\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Weighted GPA 5.01\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Rank 33/336\" is not on CommonApp.pdf page 1."
+          ]
+        },
+        {
+          "section": "engagement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 3916,
+            "output_tokens": 876,
+            "seconds": 69.3
+          },
+          "errors": []
+        },
+        {
+          "section": "recommendation",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2612,
+            "output_tokens": 851,
+            "seconds": 62.0
+          },
+          "errors": []
+        },
+        {
+          "section": "supplement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 1469,
+            "output_tokens": 641,
+            "seconds": 42.4
+          },
+          "errors": []
+        }
+      ]
+    },
+    "run_status": "AI_VALIDATION_FAILED",
+    "failed_output": {
+      "completed_sections": {
+        "engagement": {
+          "activities": [
+            {
+              "activity": "School newspaper editor",
+              "role_and_description": "School newspaper editor",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            },
+            {
+              "activity": "Community food bank volunteer",
+              "role_and_description": "Community food bank volunteer",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            },
+            {
+              "activity": "Student council representative",
+              "role_and_description": "Student council representative",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            },
+            {
+              "activity": "Debate team member",
+              "role_and_description": "Debate team member",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            },
+            {
+              "activity": "Animal shelter volunteer",
+              "role_and_description": "Animal shelter volunteer",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            },
+            {
+              "activity": "Drama club performer",
+              "role_and_description": "Drama club performer",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            },
+            {
+              "activity": "Coding club member",
+              "role_and_description": "Coding club member",
+              "years": "Not reported",
+              "hours_per_week": "Not reported"
+            }
+          ],
+          "awards": [
+            "School academic honor roll",
+            "District art competition finalist",
+            "Community service recognition",
+            "Regional debate tournament finalist",
+            "School music achievement award"
+          ],
+          "summary": "The applicant is involved in multiple activities including being a school newspaper editor, volunteering at a community food bank, serving as a student council representative, participating in debate, volunteering at an animal shelter, performing in drama, and being a member of the coding club. The applicant has received several awards including school academic honor roll, district art competition finalist, community service recognition, regional debate tournament finalist, and school music achievement award.",
+          "leadership_service_employment": "",
+          "themes": [],
+          "assessment": "The applicant demonstrates a broad range of extracurricular involvement, including leadership roles in student government and clubs, as well as service-oriented activities. The applicant has also received multiple academic and artistic awards, indicating recognition for their efforts in various areas.",
+          "notes": [],
+          "evidence": [
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "School newspaper editor",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Community food bank volunteer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Student council representative",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Debate team member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Animal shelter volunteer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Drama club performer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Coding club member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "School academic honor roll",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "District art competition finalist",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Community service recognition",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Regional debate tournament finalist",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "School music achievement award",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "recommendation": {
+          "recommenders": [
+            {
+              "name": "Blair Moore",
+              "role": "School counselor",
+              "document": "letter_rec1.pdf",
+              "relationship": "writes in capacity as school counselor",
+              "key_observations": [
+                "The academic record reports an unweighted GPA of 3.76 and a weighted GPA of 5.01",
+                "The applicant has identified Computer Science as an intended area of study",
+                "Parker has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+                "Reported recognitions include School academic honor roll, District art competition finalist, Community service recognition, Regional debate tournament finalist, School music achievement award"
+              ]
+            },
+            {
+              "name": "Morgan Ellis",
+              "role": "Academic teacher",
+              "document": "letter_rec2.pdf",
+              "relationship": "writes in capacity as academic teacher",
+              "key_observations": [
+                "Parker offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+                "The student is still developing concision, but treats feedback as something to use",
+                "The stated interest in Computer Science offers a direction for further exploration",
+                "I would encourage coursework that demands careful reasoning, clear communication, and collaboration"
+              ]
+            }
+          ],
+          "summary": "Both recommenders state they are pleased to recommend Parker Stone for undergraduate consideration. They both note Parker\u2019s interest in Computer Science and value their ability to revise arguments and learn from feedback. The counselor highlights Parker\u2019s academic record and recognitions, while the teacher provides classroom examples of Parker\u2019s intellectual engagement and growth.",
+          "common_themes": [
+            "Interest in Computer Science",
+            "Willingness to revise arguments and accept feedback",
+            "Curiosity and intellectual engagement",
+            "Value of constructive feedback and challenging questions"
+          ],
+          "strengths_identified": [
+            "Strong academic record (unweighted GPA 3.76, weighted GPA 5.01)",
+            "High class rank (33/336)",
+            "Participation in multiple extracurricular activities",
+            "Recognition in academic, art, service, and debate competitions",
+            "Ability to revise arguments in response to peer feedback",
+            "Treats feedback as something to use",
+            "Interest in coursework demanding reasoning, communication, and collaboration"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The academic record reports an unweighted GPA of 3.76 and a weighted GPA of 5.01",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The applicant has identified Computer Science as an intended area of study",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "Reported recognitions include School academic honor roll",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "Parker has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "Parker offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The student is still developing concision, but treats feedback as something to use",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The stated interest in Computer Science offers a direction for further exploration",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "supplement": {
+          "responses": [
+            {
+              "prompt": "Academic interests",
+              "summary": "The applicant intends to major in Computer Science and wants to study it with responsibility, emphasizing systems that are understandable and correctable. They aim to develop analytical methods and communicate reasoning clearly, seeking to connect classroom learning with collaborative projects."
+            },
+            {
+              "prompt": "Activities and engagement",
+              "summary": "The applicant is involved in multiple activities including school newspaper, community food bank, student council, debate team, animal shelter, drama club, and coding club."
+            },
+            {
+              "prompt": "Recognition",
+              "summary": "The applicant has received recognition including academic honor roll, art competition finalist, community service recognition, debate tournament finalist, and music achievement award."
+            },
+            {
+              "prompt": "Additional applicant context",
+              "summary": "Not reported."
+            },
+            {
+              "prompt": "Community contribution",
+              "summary": "The applicant plans to contribute by listening carefully, participating consistently, and helping groups identify next steps. They hope to learn from classmates with different interests and experiences."
+            }
+          ],
+          "summary": "The applicant intends to major in Computer Science and values responsible, understandable systems. They are actively engaged in various school and community activities and have received multiple recognitions. They aim to contribute to community and learning by listening, participating, and collaborating with diverse peers.",
+          "major_themes": [
+            "Intention to major in Computer Science",
+            "Desire for responsible and understandable systems",
+            "Engagement in diverse extracurricular activities",
+            "Recognition for academic and artistic achievements",
+            "Commitment to community contribution and collaborative learning"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I want to study computer science with that responsibility in mind.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "My intended major is Computer Science.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "School newspaper editor, Community food bank volunteer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "School academic honor roll, District art competition finalist",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I would contribute by listening carefully, participating consistently",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Regional debate tournament finalist, School music achievement award",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Coding club member",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        }
+      },
+      "failed_sections": {
+        "academic": {
+          "errors": [
+            "output: quote \"Unweighted GPA 3.76\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Weighted GPA 5.01\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Rank 33/336\" is not on CommonApp.pdf page 1."
+          ],
+          "output": {
+            "document_facts": {
+              "unweighted_gpa": 3.76,
+              "weighted_gpa": 5.01,
+              "class_rank": "33/336",
+              "sat_superscore": 1500,
+              "act_superscore": null,
+              "intended_major": "Computer Science",
+              "high_school": "Portland High School",
+              "expected_graduation": "2026"
+            },
+            "ap_courses_on_transcript": [
+              {
+                "course": "AP Computer Science Principles",
+                "grade_level": "10",
+                "final_grade": "A-"
+              },
+              {
+                "course": "AP Calculus AB",
+                "grade_level": "10",
+                "final_grade": "A-"
+              },
+              {
+                "course": "AP Statistics",
+                "grade_level": "10",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP Physics C Electricity and Magnetism",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Biology",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Macroeconomics",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Art History",
+                "grade_level": "11",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP Seminar",
+                "grade_level": "11",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP Chemistry",
+                "grade_level": "11",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP English Literature",
+                "grade_level": "11",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Environmental Science",
+                "grade_level": "11",
+                "final_grade": "A-"
+              },
+              {
+                "course": "AP Psychology",
+                "grade_level": "11",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Physics 1",
+                "grade_level": "12",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP French Language",
+                "grade_level": "12",
+                "final_grade": "A-"
+              }
+            ],
+            "ap_exam_scores": [],
+            "summary": "The applicant has a weighted GPA of 5.01 and an unweighted GPA of 3.76, ranked 33rd out of 336 students. They have taken 14 AP courses, including AP Computer Science Principles, AP Calculus AB, AP Statistics, AP Physics C, AP Biology, AP Macroeconomics, AP Art History, AP Seminar, AP Chemistry, AP English Literature, AP Environmental Science, AP Psychology, AP Physics 1, and AP French Language. Their superscored SAT is 1500, and ACT scores are not reported. The transcript confirms these AP courses and grades, showing consistent performance with mostly A- and A grades.",
+            "course_rigor": "The applicant has taken a rigorous academic schedule, including 14 AP courses across multiple subjects, demonstrating a strong commitment to challenging coursework. The transcript shows a consistent pattern of high achievement, with grades ranging from A- to A across all AP courses.",
+            "performance_patterns": "The applicant's performance is consistent and strong across all courses. In grades 9-10, they earned mostly B+ and A- grades in core subjects. In grades 11-12, they earned mostly A grades in AP courses, indicating a significant improvement and mastery of advanced material.",
+            "strengths": [
+              "High academic achievement with a weighted GPA of 5.01.",
+              "Strong performance in advanced coursework with 14 AP courses.",
+              "Consistent high grades across all AP courses, mostly A's.",
+              "Strong standardized test performance with a superscored SAT of 1500."
+            ],
+            "concerns": [],
+            "notes": [],
+            "evidence": [
+              {
+                "document": "CommonApp.pdf",
+                "page": 1,
+                "quote": "Unweighted GPA 3.76"
+              },
+              {
+                "document": "CommonApp.pdf",
+                "page": 1,
+                "quote": "Weighted GPA 5.01"
+              },
+              {
+                "document": "CommonApp.pdf",
+                "page": 1,
+                "quote": "Rank 33/336"
+              },
+              {
+                "document": "CommonApp.pdf",
+                "page": 2,
+                "quote": "Superscored SAT Score 1500",
+                "verification_status": "TEXT_VERIFIED"
+              },
+              {
+                "document": "transcript.pdf",
+                "page": 1,
+                "quote": "Unweighted GPA 3.76",
+                "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+              },
+              {
+                "document": "transcript.pdf",
+                "page": 1,
+                "quote": "Weighted GPA 5.01",
+                "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+              },
+              {
+                "document": "transcript.pdf",
+                "page": 1,
+                "quote": "Rank 33/336",
+                "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+              },
+              {
+                "document": "transcript.pdf",
+                "page": 1,
+                "quote": "AP Computer Science Principles A-",
+                "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "applicant_dossier": null
+}

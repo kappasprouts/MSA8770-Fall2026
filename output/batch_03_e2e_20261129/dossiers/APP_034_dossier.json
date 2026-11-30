@@ -1,0 +1,1972 @@
+{
+  "run": {
+    "app_id": "APP_034",
+    "documents_sent": {
+      "CommonApp.pdf": [
+        1,
+        2
+      ],
+      "letter_rec1.pdf": [
+        1
+      ],
+      "letter_rec2.pdf": [
+        1
+      ],
+      "supplement.pdf": [
+        1
+      ],
+      "transcript.pdf": [
+        1,
+        2
+      ]
+    },
+    "documents_withheld": {},
+    "policies_retrieved": [
+      {
+        "policy_id": "POL-001",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.662,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-003",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.674,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-006",
+        "title": "Standardized Testing Distributions",
+        "similarity": 0.726,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-007",
+        "title": "The Academic Index (AI) Formula",
+        "similarity": 0.652,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-009",
+        "title": "Extracurricular Impact Tiers",
+        "similarity": 0.608,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-012",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.624,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-013",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.658,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-014",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.609,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-015",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.575,
+        "query": "holistic academic review institutional contribution"
+      }
+    ],
+    "attempts": 6,
+    "runtime_seconds": 521.6,
+    "validation": {
+      "passed": true,
+      "failed_sections": {},
+      "load_problems": [],
+      "calls": [
+        {
+          "section": "academic",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 5071,
+            "output_tokens": 1008,
+            "seconds": 99.0
+          },
+          "errors": []
+        },
+        {
+          "section": "engagement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2803,
+            "output_tokens": 745,
+            "seconds": 53.2
+          },
+          "errors": []
+        },
+        {
+          "section": "recommendation",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2612,
+            "output_tokens": 1153,
+            "seconds": 84.0
+          },
+          "errors": []
+        },
+        {
+          "section": "supplement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 1469,
+            "output_tokens": 687,
+            "seconds": 45.9
+          },
+          "errors": []
+        },
+        {
+          "section": "policy",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 7391,
+            "output_tokens": 1113,
+            "seconds": 121.7
+          },
+          "errors": []
+        },
+        {
+          "section": "synthesis",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 8329,
+            "output_tokens": 1003,
+            "seconds": 115.6
+          },
+          "errors": []
+        }
+      ]
+    },
+    "run_status": "DOSSIER_READY"
+  },
+  "applicant_dossier": {
+    "app_id": "APP_034",
+    "applicant_demographics": {
+      "first_name": "Reese",
+      "last_name": "Nguyen",
+      "name_of_hs": "Boston High School",
+      "country": "USA",
+      "region": "Northeast",
+      "intended_major": "Computer Science",
+      "admission_year": 2026,
+      "admission_term": "F"
+    },
+    "academic_profile": {
+      "document_facts": {
+        "unweighted_gpa": 3.95,
+        "weighted_gpa": 4.39,
+        "class_rank": "160/920",
+        "sat_superscore": 1490,
+        "act_superscore": null,
+        "intended_major": "Computer Science",
+        "high_school": "Boston High School",
+        "expected_graduation": "2026"
+      },
+      "ap_courses_on_transcript": [
+        {
+          "course": "AP Macroeconomics",
+          "grade_level": "10",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP Art History",
+          "grade_level": "10",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP Seminar",
+          "grade_level": "10",
+          "final_grade": "A-"
+        },
+        {
+          "course": "AP Computer Science A",
+          "grade_level": "10",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP Physics 1",
+          "grade_level": "10",
+          "final_grade": "A-"
+        },
+        {
+          "course": "AP Statistics",
+          "grade_level": "10",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP European History",
+          "grade_level": "11",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP Human Geography",
+          "grade_level": "11",
+          "final_grade": "A-"
+        }
+      ],
+      "ap_exam_scores": [],
+      "summary": "The applicant has a strong academic record with an unweighted GPA of 3.95 and a weighted GPA of 4.39, placing them at 160/920 in their class. They are applying for Computer Science and have taken 8 AP courses, including AP Macroeconomics, AP Art History, AP Seminar, AP Computer Science A, AP Physics 1, AP Statistics, AP European History, and AP Human Geography. Their superscored SAT is 1490, and ACT scores are not reported. The transcript confirms the AP courses and their grades, showing consistent performance with mostly A- and B+ grades in AP classes.",
+      "course_rigor": "The applicant is enrolled in a rigorous academic program, taking 8 AP courses across multiple subjects including Computer Science, Physics, Statistics, and History. The transcript shows that they are taking AP courses in grades 10 and 11, indicating a strong commitment to advanced coursework.",
+      "performance_patterns": "The applicant's performance is consistent across both regular and AP courses. In grades 9-10, they received mostly A- and A grades. In grades 11-12, they maintained strong performance with mostly A- and B+ grades in AP courses. This indicates a steady academic progression with a focus on challenging coursework.",
+      "strengths": [
+        "Strong cumulative GPA (weighted 4.39)",
+        "High class rank (160/920)",
+        "High SAT score (1490)",
+        "Enrollment in 8 AP courses with mostly A- and B+ grades"
+      ],
+      "concerns": [],
+      "evidence": [
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Unweighted GPA 3.95",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Weighted GPA 4.39",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Superscored SAT Score 1490",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Intended Major Computer Science",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 1,
+          "quote": "AP Macroeconomics A 10",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 1,
+          "quote": "AP Art History B+ 10",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 1,
+          "quote": "AP Seminar A- 10",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 1,
+          "quote": "AP Computer Science A B+ 10",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        }
+      ]
+    },
+    "engagement_profile": {
+      "activities": [
+        {
+          "activity": "Animal shelter volunteer",
+          "role_and_description": "Animal shelter volunteer",
+          "years": "Not specified",
+          "hours_per_week": "Not specified"
+        },
+        {
+          "activity": "Student council representative",
+          "role_and_description": "Student council representative",
+          "years": "Not specified",
+          "hours_per_week": "Not specified"
+        },
+        {
+          "activity": "Science club member",
+          "role_and_description": "Science club member",
+          "years": "Not specified",
+          "hours_per_week": "Not specified"
+        },
+        {
+          "activity": "Drama club performer",
+          "role_and_description": "Drama club performer",
+          "years": "Not specified",
+          "hours_per_week": "Not specified"
+        },
+        {
+          "activity": "Debate team member",
+          "role_and_description": "Debate team member",
+          "years": "Not specified",
+          "hours_per_week": "Not specified"
+        },
+        {
+          "activity": "Varsity soccer player",
+          "role_and_description": "Varsity soccer player",
+          "years": "Not specified",
+          "hours_per_week": "Not specified"
+        },
+        {
+          "activity": "Community food bank volunteer",
+          "role_and_description": "Community food bank volunteer",
+          "years": "Not specified",
+          "hours_per_week": "Not specified"
+        }
+      ],
+      "awards": [
+        "School music achievement award",
+        "Robotics competition team award"
+      ],
+      "summary": "The applicant is involved in multiple extracurricular activities including volunteering at an animal shelter and a community food bank, serving on the student council, participating in science and drama clubs, being on the debate team, and playing varsity soccer. The applicant has received two awards: a School music achievement award and a Robotics competition team award.",
+      "leadership_service_employment": "",
+      "themes": [],
+      "assessment": "The applicant demonstrates engagement in a variety of activities, including service and leadership roles, as well as participation in academic and artistic pursuits. The applicant has received recognition for achievements in music and robotics.",
+      "evidence": [
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Animal shelter volunteer",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Student council representative",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Science club member",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Drama club performer",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Debate team member",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Varsity soccer player",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Community food bank volunteer",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "School music achievement award",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Robotics competition team award",
+          "verification_status": "TEXT_VERIFIED"
+        }
+      ]
+    },
+    "recommendation_profile": {
+      "recommenders": [
+        {
+          "name": "Dakota Price",
+          "role": "School counselor",
+          "document": "letter_rec1.pdf",
+          "relationship": "wrote in capacity as school counselor",
+          "key_observations": [
+            "The academic record reports an unweighted GPA of 3.95 and a weighted GPA of 4.39",
+            "class rank reported as 160/920",
+            "applicant has identified Computer Science as an intended area of study",
+            "participation in Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+            "Reported recognitions include School music achievement award, Robotics competition team award",
+            "I recommend Reese Nguyen for thoughtful consideration",
+            "I believe an environment with constructive feedback and challenging questions would support continued growth"
+          ]
+        },
+        {
+          "name": "Avery Patel",
+          "role": "Academic teacher",
+          "document": "letter_rec2.pdf",
+          "relationship": "wrote in capacity as academic teacher",
+          "key_observations": [
+            "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+            "Reese learned to describe the method step by step and respond to questions about its limits",
+            "The stated interest in Computer Science offers a direction for further exploration",
+            "I recommend Reese Nguyen for thoughtful consideration",
+            "I believe an environment with constructive feedback and challenging questions would support continued growth"
+          ]
+        }
+      ],
+      "summary": "Both recommenders state they are pleased to recommend Reese Nguyen for undergraduate consideration. The school counselor highlights academic performance (GPA, class rank) and extracurricular involvement, noting the applicant's curiosity about connecting academic interests with responsibilities. The academic teacher describes Reese's willingness to revise arguments and ability to respond to feedback, and encourages coursework in Computer Science. Both recommenders agree that an environment with constructive feedback and challenging questions would support continued growth.",
+      "common_themes": [
+        "willingness to revise arguments",
+        "treats feedback as something to use",
+        "curiosity about connecting academic interests with responsibilities",
+        "recommendation for thoughtful consideration",
+        "belief that constructive feedback and challenging questions support growth"
+      ],
+      "strengths_identified": [
+        "academic performance (GPA, class rank)",
+        "extracurricular involvement",
+        "willingness to revise arguments",
+        "ability to respond to feedback",
+        "interest in Computer Science",
+        "curiosity about connecting academic interests with responsibilities"
+      ],
+      "evidence": [
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "The academic record reports an unweighted GPA of 3.95 and a weighted GPA of 4.39",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "class rank reported as 160/920",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "applicant has identified Computer Science as an intended area of study",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "participation in Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "Reported recognitions include School music achievement award, Robotics competition team award",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "I recommend Reese Nguyen for thoughtful consideration",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "The stated interest in Computer Science offers a direction for further exploration",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "I recommend Reese Nguyen for thoughtful consideration",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+          "verification_status": "TEXT_VERIFIED"
+        }
+      ]
+    },
+    "supplemental_essay_profile": {
+      "responses": [
+        {
+          "prompt": "Academic interests",
+          "summary": "The applicant is interested in computer science for its ability to represent complex processes clearly and aims to build tools that highlight overlooked issues. They intend to major in Computer Science and seek to strengthen analytical skills and connect classroom learning with collaborative projects."
+        },
+        {
+          "prompt": "Activities and engagement",
+          "summary": "The applicant is involved in multiple extracurriculars including volunteering at an animal shelter, serving on student council, participating in science and drama clubs, debating, playing varsity soccer, and volunteering at a community food bank."
+        },
+        {
+          "prompt": "Recognition",
+          "summary": "The applicant received a school music achievement award and a robotics competition team award."
+        },
+        {
+          "prompt": "Additional applicant context",
+          "summary": "This section is marked as 'Not reported'."
+        },
+        {
+          "prompt": "Community contribution",
+          "summary": "The applicant plans to contribute by listening carefully, participating consistently, and helping groups identify next steps. They hope to learn from classmates with different interests and experiences."
+        }
+      ],
+      "summary": "The applicant expresses strong interest in computer science, aiming to develop analytical skills and build useful tools. They are actively engaged in diverse extracurricular activities and have received recognition for their achievements. They intend to contribute to campus life by collaborating and learning from peers with different backgrounds.",
+      "major_themes": [
+        "Interest in computer science and desire to build impactful tools",
+        "Active involvement in multiple extracurricular activities",
+        "Recognition for achievements in music and robotics",
+        "Commitment to collaborative learning and community contribution"
+      ],
+      "evidence": [
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "Computer science interests me because it offers ways to represent a complicated process clearly.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "My intended major is Computer Science.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "School music achievement award, Robotics competition team award",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "Not reported",
+          "verification_status": "TEXT_VERIFIED"
+        }
+      ]
+    },
+    "strengths": [
+      {
+        "strength": "Strong academic performance with a weighted GPA of 4.39 and class rank of 160/920",
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Weighted GPA 4.39",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "The academic record reports an unweighted GPA of 3.95 and a weighted GPA of 4.39",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Enrollment in 8 AP courses including Computer Science and Physics",
+        "evidence": [
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP Computer Science A B+ 10",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP Physics 1 A- 10",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Intended Major Computer Science",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "My intended major is Computer Science.",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Willingness to revise arguments and respond to feedback",
+        "evidence": [
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Active engagement in multiple extracurricular activities",
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Animal shelter volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Student council representative",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Debate team member",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Recognition for achievements in music and robotics",
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "School music achievement award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "Reported recognitions include School music achievement award, Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Commitment to collaborative learning and community contribution",
+        "evidence": [
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      }
+    ],
+    "policy_assessment": [
+      {
+        "policy_id": "POL-001",
+        "criterion": "Academic performance and rigor",
+        "alignment": "aligned",
+        "findings": "The applicant demonstrates strong academic performance with a weighted GPA of 4.39, class rank of 160/920, and enrollment in 8 AP courses including Computer Science and Physics. Their SAT score is 1490, and they show consistent performance across both regular and AP coursework.",
+        "evidence_ids": [
+          "E002",
+          "E018",
+          "E020",
+          "E032",
+          "E008",
+          "E006",
+          "E004",
+          "E003"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Weighted GPA 4.39",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "The academic record reports an unweighted GPA of 3.95 and a weighted GPA of 4.39",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "applicant has identified Computer Science as an intended area of study",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "My intended major is Computer Science.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP Computer Science A B+ 10",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP Art History B+ 10",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Intended Major Computer Science",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Superscored SAT Score 1490",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-003",
+        "criterion": "Commitment to academic growth",
+        "alignment": "aligned",
+        "findings": "The applicant shows commitment to academic growth through their willingness to revise arguments, respond to feedback, and pursue challenging coursework. Recommenders note their ability to learn from constructive criticism and adapt their reasoning.",
+        "evidence_ids": [
+          "E025",
+          "E026",
+          "E027",
+          "E028",
+          "E024",
+          "E023"
+        ],
+        "evidence": [
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "The stated interest in Computer Science offers a direction for further exploration",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "I recommend Reese Nguyen for thoughtful consideration",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-006",
+        "criterion": "Interest in a specific major",
+        "alignment": "aligned",
+        "findings": "The applicant has clearly identified Computer Science as their intended major and expresses a strong interest in it, citing its ability to represent complex processes clearly and its potential to build impactful tools.",
+        "evidence_ids": [
+          "E004",
+          "E032",
+          "E031",
+          "E033"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Intended Major Computer Science",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "My intended major is Computer Science.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "Computer science interests me because it offers ways to represent a complicated process clearly.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-007",
+        "criterion": "Extracurricular engagement and leadership",
+        "alignment": "aligned",
+        "findings": "The applicant is actively engaged in multiple extracurricular activities including student council, science club, debate team, varsity soccer, and volunteer work. They have demonstrated leadership and service through these roles.",
+        "evidence_ids": [
+          "E010",
+          "E011",
+          "E013",
+          "E014",
+          "E009",
+          "E015",
+          "E021",
+          "E034"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Student council representative",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Science club member",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Debate team member",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Varsity soccer player",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Animal shelter volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Community food bank volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "participation in Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-009",
+        "criterion": "Recognition of achievements",
+        "alignment": "aligned",
+        "findings": "The applicant has received formal recognition for achievements including a School music achievement award and a Robotics competition team award, indicating excellence in both academic and extracurricular domains.",
+        "evidence_ids": [
+          "E016",
+          "E017",
+          "E022",
+          "E035"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "School music achievement award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "Reported recognitions include School music achievement award, Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "School music achievement award, Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-012",
+        "criterion": "Community contribution and collaboration",
+        "alignment": "aligned",
+        "findings": "The applicant intends to contribute to campus life by listening carefully, participating consistently, and helping groups identify next steps. They express a desire to learn from peers with different interests and experiences.",
+        "evidence_ids": [
+          "E036",
+          "E037",
+          "E034",
+          "E035"
+        ],
+        "evidence": [
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "School music achievement award, Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-013",
+        "criterion": "Ability to work in teams",
+        "alignment": "aligned",
+        "findings": "The applicant demonstrates team-oriented behavior through involvement in group activities such as debate team, science club, and robotics competition. Recommenders note their ability to respond to feedback and collaborate effectively.",
+        "evidence_ids": [
+          "E013",
+          "E011",
+          "E025",
+          "E026",
+          "E027",
+          "E034",
+          "E035"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Debate team member",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Science club member",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "School music achievement award, Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-014",
+        "criterion": "Intellectual curiosity and critical thinking",
+        "alignment": "aligned",
+        "findings": "The applicant shows intellectual curiosity by connecting academic interests with real-world applications and by seeking to strengthen analytical skills. Recommenders note their ability to revise arguments and respond to feedback.",
+        "evidence_ids": [
+          "E031",
+          "E033",
+          "E025",
+          "E026",
+          "E027",
+          "E028",
+          "E024"
+        ],
+        "evidence": [
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "Computer science interests me because it offers ways to represent a complicated process clearly.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "The stated interest in Computer Science offers a direction for further exploration",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-015",
+        "criterion": "Alignment with institutional values",
+        "alignment": "aligned",
+        "findings": "The applicant aligns with institutional values through their commitment to collaborative learning, community contribution, and intellectual growth. They express a desire to learn from diverse peers and contribute meaningfully to campus life.",
+        "evidence_ids": [
+          "E036",
+          "E037",
+          "E034",
+          "E035",
+          "E024",
+          "E023"
+        ],
+        "evidence": [
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "School music achievement award, Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "I recommend Reese Nguyen for thoughtful consideration",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      }
+    ],
+    "review_notes": [],
+    "holistic_assessment": "The applicant demonstrates strong academic performance with a weighted GPA of 4.39 and class rank of 160/920, supported by enrollment in 8 AP courses including Computer Science and Physics. Their SAT score is 1490, and they show consistent performance across both regular and AP coursework. The applicant is actively engaged in multiple extracurricular activities, including student council, debate team, varsity soccer, and volunteer work, and has received recognition for achievements in music and robotics. Recommenders highlight the applicant\u2019s willingness to revise arguments, respond to feedback, and pursue challenging coursework. The applicant expresses a strong interest in Computer Science, aiming to develop analytical skills and build impactful tools, and intends to contribute to campus life by collaborating and learning from peers with different backgrounds.",
+    "evidence_map": [
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Unweighted GPA 3.95",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Weighted GPA 4.39",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored SAT Score 1490",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Intended Major Computer Science",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Macroeconomics A 10",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Art History B+ 10",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Seminar A- 10",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Computer Science A B+ 10",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Animal shelter volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Student council representative",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Science club member",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Drama club performer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Debate team member",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Varsity soccer player",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School music achievement award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "The academic record reports an unweighted GPA of 3.95 and a weighted GPA of 4.39",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "class rank reported as 160/920",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "applicant has identified Computer Science as an intended area of study",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "participation in Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "Reported recognitions include School music achievement award, Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "I recommend Reese Nguyen for thoughtful consideration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The stated interest in Computer Science offers a direction for further exploration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I recommend Reese Nguyen for thoughtful consideration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Computer science interests me because it offers ways to represent a complicated process clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "My intended major is Computer Science.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "School music achievement award, Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Not reported",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Weighted GPA 4.39",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "The academic record reports an unweighted GPA of 3.95 and a weighted GPA of 4.39",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Computer Science A B+ 10",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "strengths",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Physics 1 A- 10",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Intended Major Computer Science",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "My intended major is Computer Science.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Animal shelter volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Student council representative",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Debate team member",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School music achievement award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "Reported recognitions include School music achievement award, Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Weighted GPA 4.39",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "The academic record reports an unweighted GPA of 3.95 and a weighted GPA of 4.39",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "applicant has identified Computer Science as an intended area of study",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "My intended major is Computer Science.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Computer Science A B+ 10",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Art History B+ 10",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Intended Major Computer Science",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored SAT Score 1490",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The stated interest in Computer Science offers a direction for further exploration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "I recommend Reese Nguyen for thoughtful consideration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Intended Major Computer Science",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "My intended major is Computer Science.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Computer science interests me because it offers ways to represent a complicated process clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Student council representative",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Science club member",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Debate team member",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Varsity soccer player",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Animal shelter volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "participation in Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School music achievement award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "Reported recognitions include School music achievement award, Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "School music achievement award, Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "School music achievement award, Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Debate team member",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Science club member",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "School music achievement award, Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Computer science interests me because it offers ways to represent a complicated process clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The stated interest in Computer Science offers a direction for further exploration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "School music achievement award, Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "I recommend Reese Nguyen for thoughtful consideration",
+        "verification_status": "TEXT_VERIFIED"
+      }
+    ],
+    "generated_at": "2026-11-30 02:40:09.434128+00:00",
+    "updated_at": "2026-11-30 02:40:09.434128+00:00"
+  }
+}

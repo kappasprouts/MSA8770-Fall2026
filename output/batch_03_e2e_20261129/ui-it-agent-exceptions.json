@@ -1,0 +1,62 @@
+{
+  "exceptions": [
+    {
+      "id": "applicant-APP_022-summarizer",
+      "applicantId": "APP_022",
+      "applicantName": "Ezra Thompson",
+      "intendedMajor": "Biomedical Engineering",
+      "status": "AI_VALIDATION_FAILED",
+      "category": "AI Validation Failure",
+      "severity": "HIGH",
+      "source": "SUMMARIZER",
+      "summary": "Academic: output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.",
+      "findings": [
+        "Academic: output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.",
+        "Academic: output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.",
+        "Academic: output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.",
+        "Academic: output: cites Common Application.pdf page 2, which was not provided.",
+        "Academic: output: cites Common Application.pdf page 2, which was not provided.",
+        "Academic: output: cites Common Application.pdf page 2, which was not provided.",
+        "Academic: output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.",
+        "Academic: output: cites Madison High School Academic Transcript.pdf page 1, which was not provided."
+      ],
+      "affectedDocuments": [],
+      "updatedAt": "2026-11-30T01:18:41.851Z",
+      "hasDossier": false,
+      "auditHistory": [
+        {
+          "action": "MANIFEST_EVALUATED",
+          "actor": "system_pipeline",
+          "details": {
+            "errors": [],
+            "run_id": "20261130T010331706573Z_03cf4170",
+            "status": "READY_FOR_REVIEW",
+            "error_count": 0,
+            "missing_fields": [],
+            "previous_status": "READY_FOR_REVIEW",
+            "total_documents": 5,
+            "ready_for_review": true,
+            "missing_documents": []
+          },
+          "createdAt": "2026-11-30T01:05:43.786728+00:00"
+        },
+        {
+          "action": "MANIFEST_EVALUATED",
+          "actor": "system_pipeline",
+          "details": {
+            "errors": [],
+            "run_id": "20261130T010453187665Z_aad6c057",
+            "status": "READY_FOR_REVIEW",
+            "error_count": 0,
+            "missing_fields": [],
+            "previous_status": "PENDING",
+            "total_documents": 5,
+            "ready_for_review": true,
+            "missing_documents": []
+          },
+          "createdAt": "2026-11-30T01:04:55.031898+00:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+MinIO endpoint 127.0.0.1:1 is not reachable. Operating in dry-run local mode for raw document archival.
+Traceback (most recent call last):
+  File "D:\Apps\Python\runtimes\pythoncore-3.14-64\Lib\shutil.py", line 701, in _rmtree_unsafe
+    os.unlink(fullname)
+    ~~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\Users\\miwi\\git\\MSA8770-Fall2026\\tmp\\batch03-report-error-dsdj3t5i\\data.db'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\probe_ingestion.py", line 143, in <module>
+    report_error()
+    ~~~~~~~~~~~~^^
+  File "D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\probe_ingestion.py", line 119, in report_error
+    with tempfile.TemporaryDirectory(dir=ROOT / "tmp", prefix="batch03-report-error-") as working:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Apps\Python\runtimes\pythoncore-3.14-64\Lib\tempfile.py", line 971, in __exit__
+    self.cleanup()
+    ~~~~~~~~~~~~^^
+  File "D:\Apps\Python\runtimes\pythoncore-3.14-64\Lib\tempfile.py", line 975, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Apps\Python\runtimes\pythoncore-3.14-64\Lib\tempfile.py", line 955, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "D:\Apps\Python\runtimes\pythoncore-3.14-64\Lib\shutil.py", line 852, in rmtree
+    _rmtree_impl(path, dir_fd, onexc)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Apps\Python\runtimes\pythoncore-3.14-64\Lib\shutil.py", line 705, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Apps\Python\runtimes\pythoncore-3.14-64\Lib\tempfile.py", line 930, in onexc
+    _os.unlink(path)
+    ~~~~~~~~~~^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: 'D:\\Users\\miwi\\git\\MSA8770-Fall2026\\tmp\\batch03-report-error-dsdj3t5i\\data.db'

@@ -1,0 +1,57 @@
+locator.check: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByRole('radio', { name: /recommend waitlist/i })
+    - locator resolved to <input type="radio" value="WAITLIST" name="recommendation-APP_021"/>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <span class="afnj0W_optionIcon">…</span> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <span class="afnj0W_optionIcon">…</span> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <span class="afnj0W_optionIcon">…</span> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+    at review (D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\probe_browser.cjs:135:69)
+    at async D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\probe_browser.cjs:234:5 {
+  log: [
+    "  - waiting for getByRole('radio', { name: /recommend waitlist/i })",
+    '    - locator resolved to <input type="radio" value="WAITLIST" name="recommendation-APP_021"/>',
+    '  - attempting click action',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - <span class="afnj0W_optionIcon">…</span> intercepts pointer events',
+    '    - retrying click action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - <span class="afnj0W_optionIcon">…</span> intercepts pointer events',
+    '    - retrying click action',
+    '      - waiting 100ms',
+    '    57 × waiting for element to be visible, enabled and stable',
+    '       - element is visible, enabled and stable',
+    '       - scrolling into view if needed',
+    '       - done scrolling',
+    '       - <span class="afnj0W_optionIcon">…</span> intercepts pointer events',
+    '     - retrying click action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}

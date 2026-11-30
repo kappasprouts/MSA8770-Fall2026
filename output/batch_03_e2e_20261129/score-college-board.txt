@@ -1,0 +1,21 @@
+
+================================================================================
+RIVERVIEW ADMISSIONS: DELTA TEST SCORE INGESTION SUMMARY
+================================================================================
+Source               : COLLEGE_BOARD
+Input File           : D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-score-58uenoyx\college_board.csv
+Executed At          : 2026-11-30T01:11:54.961599+00:00
+--------------------------------------------------------------------------------
+Total Records Read   : 1
+Matched Applications : 1 (Linked to applicant records)
+Orphan Records       : 0 (Archived to OrphanTestScore)
+Promoted to READY    : 0 (Previously incomplete or awaiting materials)
+--------------------------------------------------------------------------------
+Matched Applicant IDs : APP_021
+Orphan Identifiers    : None
+Newly Promoted Applicants : None
+Ready IDs Changed         : ['APP_021']
+Affected IDs File         : D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\affected_ids_score_college-board_college_board_20261130T011154960954Z_0886ecaf.json
+Production Handoff Ready  : True
+================================================================================
+

@@ -1,0 +1,48 @@
+▲ Next.js 16.4.3 (Turbopack)
+- Environments: .env.local
+✓ Running next.config.ts took 41ms
+
+  Creating an optimized production build ...
+✓ Compiled successfully in 604ms
+  Running TypeScript ...
+⚠ Your version of Next.js is affected by a known security vulnerability. This command is continuing after the upgrade reminder.
+Reference: https://registry.npmjs.org/-/npm/v1/security/advisories/bulk
+  Finished TypeScript in 2.1s ...
+  Collecting page data using 15 workers ...
+  Generating static pages using 15 workers (0/13) ...
+  Generating static pages using 15 workers (3/13) 
+  Generating static pages using 15 workers (6/13) 
+  Generating static pages using 15 workers (9/13) 
+✓ Generating static pages using 15 workers (13/13) in 345ms
+  Finalizing page optimization ...
+
+Route (app)
+┌ ƒ /
+├ ƒ /_not-found
+├ ƒ /access-denied
+├ ƒ /api/applicants
+├ ƒ /api/applicants/[id]/final-decision
+├ ƒ /api/applicants/[id]/recommendation
+├ ƒ /api/applicants/final-decision-queue
+├ ƒ /api/applicants/review-queue
+├ ƒ /api/auth/login
+├ ƒ /api/auth/logout
+├ ƒ /api/chat
+├ ƒ /api/documents
+├ ƒ /api/dossier
+├ ƒ /api/exceptions
+├ ƒ /api/ingestion/batch-status
+├ ƒ /api/statistics
+├ ƒ /applicant-review
+├ ƒ /error-queue
+├ ƒ /error-queue/[id]
+├ ƒ /final-decisions
+├ ƒ /login
+├ ƒ /review-queue
+└ ƒ /statistics
+
+
+ƒ Proxy (Middleware)
+
+ƒ  (Dynamic)  server-rendered on demand
+

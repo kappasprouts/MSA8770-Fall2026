@@ -1,0 +1,783 @@
+{
+  "app_id": "APP_035",
+  "citations": [
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.86",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1550",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Mathematics, Physics",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "Weighted GPA 4.86",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Macroeconomics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 2,
+      "quote": "AP French Language A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 2,
+      "quote": "AP Statistics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Animal shelter volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Science club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Debate team member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Environmental club volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Yearbook photographer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Drama club performer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Student council representative",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Coding club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Youth orchestra musician",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The academic record reports an unweighted GPA of 4 and a weighted GPA of 4.86",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "In advising conversations, Rowan has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Reported recognitions include School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I recommend Rowan Scott for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Rowan offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The student is still developing concision, but treats feedback as something to use",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I recommend Rowan Scott for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Mathematics and physics interest me because they demand both imagination and discipline.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Mathematics, Physics.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Animal shelter volunteer, Science club member, Debate team member, Robotics club member, Environmental club volunteer, Yearbook photographer, Drama club performer, Student council representative, Coding club member, Youth orchestra musician",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Technically a first-gen college student",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.86",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1550",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Mathematics, Physics",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Macroeconomics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "strengths",
+      "document": "transcript.pdf",
+      "page": 2,
+      "quote": "AP French Language A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "strengths",
+      "document": "transcript.pdf",
+      "page": 2,
+      "quote": "AP Statistics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Rowan offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The student is still developing concision, but treats feedback as something to use",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Science club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Debate team member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Yearbook photographer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Student council representative",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.86",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Mathematics, Physics",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Macroeconomics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 2,
+      "quote": "AP French Language A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 2,
+      "quote": "AP Statistics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1550",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Mathematics, Physics",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Mathematics, Physics.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Mathematics and physics interest me because they demand both imagination and discipline.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Science club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Debate team member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Environmental club volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Yearbook photographer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Drama club performer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Student council representative",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Coding club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Youth orchestra musician",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Animal shelter volunteer, Science club member, Debate team member, Robotics club member, Environmental club volunteer, Yearbook photographer, Drama club performer, Student council representative, Coding club member, Youth orchestra musician",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Reported recognitions include School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "In advising conversations, Rowan has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Rowan offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The student is still developing concision, but treats feedback as something to use",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Technically a first-gen college student",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Macroeconomics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 2,
+      "quote": "AP French Language A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 2,
+      "quote": "AP Statistics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Mathematics, Physics",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    }
+  ],
+  "gpa_source_snippets": [
+    {
+      "file": "CommonApp.pdf",
+      "page": 2,
+      "source": "Unweighted GPA 4"
+    },
+    {
+      "file": "CommonApp.pdf",
+      "page": 2,
+      "source": "Weighted GPA 4.86"
+    }
+  ],
+  "dossier_academic_facts": {
+    "unweighted_gpa": 4,
+    "weighted_gpa": 4.86,
+    "class_rank": "12/889",
+    "sat_superscore": 1550,
+    "act_superscore": null,
+    "intended_major": "Mathematics, Physics",
+    "high_school": "Austin High School",
+    "expected_graduation": "2026"
+  }
+}

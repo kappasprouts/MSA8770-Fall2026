@@ -1,0 +1,50 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+
+================================================================================
+[1mRIVERVIEW ADMISSIONS: INGESTION & COMPLETENESS GATE SUMMARY[0m
+================================================================================
+Batch Directory : data\batches\batch_03
+Timestamp       : 2026-11-30 01:22:17 UTC
+--------------------------------------------------------------------------------
+[1mTotal Processed :[0m 20
+[32m[1mValid           :[0m 20  (Application packet complete -> READY_FOR_REVIEW)
+[33m[1mAwaiting Materials:[0m 0  (Missing required documents -> Applicant Packet Update)
+[33m[1mIncomplete      :[0m 0  (Missing required fields -> Applicant Packet Update)
+[31m[1mError           :[0m 0  (Corrupted/Magic Bytes/Size -> Human Review)
+--------------------------------------------------------------------------------
+Applicant ID   | Status             | Routing Target            | Docs   | Action Details                          
+---------------+--------------------+---------------------------+--------+-----------------------------------------
+APP_021        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_022        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_023        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_024        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_025        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_026        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_027        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_028        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_029        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_030        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_031        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_032        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_033        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_034        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_035        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_036        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_037        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_038        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_039        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+APP_040        | [32mREADY_FOR_REVIEW[0m   | READY_FOR_REVIEW          | 5      | Complete - Ready for handoff            
+--------------------------------------------------------------------------------
+[1mAffected IDs (READY_FOR_REVIEW):[0m [36m['APP_021', 'APP_022', 'APP_023', 'APP_024', 'APP_025', 'APP_026', 'APP_027', 'APP_028', 'APP_029', 'APP_030', 'APP_031', 'APP_032', 'APP_033', 'APP_034', 'APP_035', 'APP_036', 'APP_037', 'APP_038', 'APP_039', 'APP_040'][0m
+[1mExported Affected IDs File     :[0m D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\affected_ids_root_compose.json
+================================================================================
+
+Audit log successfully written to: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\root-compose-ingestion-report.txt
+
+================================================================================
+[HARD STOP] Ingestion and completeness check is complete.
+[HARD STOP] Audit report generated at: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\root-compose-ingestion-report.txt
+[HARD STOP] Affected IDs (20) exported to: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\affected_ids_root_compose.json
+[HARD STOP] Pipeline execution halted prior to the summarizing agent.
+================================================================================
+

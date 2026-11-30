@@ -1,0 +1,18 @@
+{
+  "checkpoint_counts": {
+    "COMPLETED": 11,
+    "ESCALATED": 9
+  },
+  "db_applicant_statuses": {
+    "DOSSIER_READY": 11,
+    "AI_VALIDATION_FAILED": 9
+  },
+  "db_run_statuses": {
+    "DOSSIER_READY": 11,
+    "AI_VALIDATION_FAILED": 9
+  },
+  "persisted_dossiers": 11,
+  "replay_unchanged_checkpoints": true,
+  "replay_unchanged_database": true,
+  "checkpoint_and_db_dossiers_agree": true
+}

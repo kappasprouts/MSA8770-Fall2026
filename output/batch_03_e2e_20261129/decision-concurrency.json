@@ -1,0 +1,32 @@
+{
+  "app": "APP_023",
+  "results": [
+    {
+      "submitted": "ACCEPT",
+      "status": 200,
+      "response": {
+        "success": true,
+        "appId": "APP_023",
+        "final_decision": "ACCEPT"
+      }
+    },
+    {
+      "submitted": "DECLINE",
+      "status": 409,
+      "response": {
+        "error": "Applicant is not eligible, not found, or already has a final decision."
+      }
+    }
+  ],
+  "counts_before": {
+    "awaiting": 2,
+    "recorded": 1,
+    "total": 20
+  },
+  "counts_after": {
+    "awaiting": 1,
+    "recorded": 2,
+    "total": 20
+  },
+  "remains_pending": false
+}

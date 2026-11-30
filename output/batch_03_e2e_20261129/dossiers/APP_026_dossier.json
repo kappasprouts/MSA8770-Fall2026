@@ -1,0 +1,547 @@
+{
+  "run": {
+    "app_id": "APP_026",
+    "documents_sent": {
+      "CommonApp.pdf": [
+        1,
+        2
+      ],
+      "letter_rec1.pdf": [
+        1
+      ],
+      "letter_rec2.pdf": [
+        1
+      ],
+      "supplement.pdf": [
+        1
+      ],
+      "transcript.pdf": [
+        1
+      ]
+    },
+    "documents_withheld": {},
+    "policies_retrieved": [
+      {
+        "policy_id": "POL-001",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.662,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-003",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.674,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-006",
+        "title": "Standardized Testing Distributions",
+        "similarity": 0.726,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-007",
+        "title": "The Academic Index (AI) Formula",
+        "similarity": 0.652,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-009",
+        "title": "Extracurricular Impact Tiers",
+        "similarity": 0.608,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-012",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.624,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-013",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.658,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-014",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.609,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-015",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.575,
+        "query": "holistic academic review institutional contribution"
+      }
+    ],
+    "attempts": 5,
+    "runtime_seconds": 301.5,
+    "validation": {
+      "passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "load_problems": [],
+      "calls": [
+        {
+          "section": "academic",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 3958,
+            "output_tokens": 857,
+            "seconds": 76.4
+          },
+          "errors": [
+            "output: quote \"Unweighted GPA 3.96\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Weighted GPA 4.5\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Rank 22/325\" is not on CommonApp.pdf page 1."
+          ]
+        },
+        {
+          "section": "academic",
+          "attempt": 2,
+          "usage": {
+            "prompt_tokens": 4089,
+            "output_tokens": 858,
+            "seconds": 69.5
+          },
+          "errors": [
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided."
+          ]
+        },
+        {
+          "section": "engagement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2803,
+            "output_tokens": 689,
+            "seconds": 48.9
+          },
+          "errors": []
+        },
+        {
+          "section": "recommendation",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2612,
+            "output_tokens": 895,
+            "seconds": 65.3
+          },
+          "errors": []
+        },
+        {
+          "section": "supplement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 1469,
+            "output_tokens": 587,
+            "seconds": 39.3
+          },
+          "errors": []
+        }
+      ]
+    },
+    "run_status": "AI_VALIDATION_FAILED",
+    "failed_output": {
+      "completed_sections": {
+        "engagement": {
+          "activities": [
+            {
+              "activity": "Library volunteer",
+              "role_and_description": "Library volunteer",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Debate team member",
+              "role_and_description": "Debate team member",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Yearbook photographer",
+              "role_and_description": "Yearbook photographer",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Student council representative",
+              "role_and_description": "Student council representative",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Peer math tutor",
+              "role_and_description": "Peer math tutor",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Coding club member",
+              "role_and_description": "Coding club member",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Science club member",
+              "role_and_description": "Science club member",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            }
+          ],
+          "awards": [
+            "School academic honor roll",
+            "Regional debate tournament finalist"
+          ],
+          "summary": "The applicant is involved in multiple extracurricular activities including library volunteering, debate, yearbook photography, student council, tutoring, coding, and science clubs. They have received awards for academic honor and debate competition.",
+          "leadership_service_employment": "",
+          "themes": [],
+          "assessment": "The applicant demonstrates active participation in a variety of school-based activities and has received academic and competitive recognition.",
+          "notes": [],
+          "evidence": [
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Library volunteer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Debate team member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Yearbook photographer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Student council representative",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Peer math tutor",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Coding club member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Science club member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "School academic honor roll",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Regional debate tournament finalist",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "recommendation": {
+          "recommenders": [
+            {
+              "name": "Drew Brooks",
+              "role": "School counselor",
+              "document": "letter_rec1.pdf",
+              "relationship": "write in my capacity as school counselor",
+              "key_observations": [
+                "The academic record reports an unweighted GPA of 3.96 and a weighted GPA of 4.5, with class rank reported as 22/325.",
+                "The applicant has identified CS as an intended area of study.",
+                "Reported recognitions include School academic honor roll, Regional debate tournament finalist.",
+                "In advising conversations, Riley has shown curiosity about connecting academic interests with the responsibilities of working alongside others."
+              ]
+            },
+            {
+              "name": "Alex Bennett",
+              "role": "Academic teacher",
+              "document": "letter_rec2.pdf",
+              "relationship": "write in my capacity as academic teacher",
+              "key_observations": [
+                "In a classroom discussion about evidence, Riley offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+                "Riley learned to describe the method step by step and respond to questions about its limits.",
+                "The stated interest in CS offers a direction for further exploration.",
+                "I value this combination of persistence and openness in students entering college."
+              ]
+            }
+          ],
+          "summary": "Both recommenders state they are pleased to recommend Riley Davis for undergraduate consideration. They both note the applicant\u2019s interest in Computer Science and describe strengths in academic performance and intellectual curiosity. The counselor highlights the applicant\u2019s GPA, class rank, and extracurricular involvement, while the teacher provides examples of the applicant\u2019s critical thinking and openness to feedback.",
+          "common_themes": [
+            "Interest in Computer Science as an intended area of study",
+            "Strong academic performance (GPA and class rank)",
+            "Curiosity and openness to feedback",
+            "Willingness to revise arguments and improve responses",
+            "Value of constructive feedback and challenging questions for growth"
+          ],
+          "strengths_identified": [
+            "High academic achievement (GPA 3.96 unweighted, 4.5 weighted)",
+            "Strong class rank (22/325)",
+            "Leadership and involvement in multiple extracurricular activities",
+            "Critical thinking and intellectual flexibility",
+            "Persistence and openness to feedback",
+            "Ability to revise arguments and improve responses",
+            "Interest in collaborative and reasoning-based coursework"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The academic record reports an unweighted GPA of 3.96 and a weighted GPA of 4.5, with class rank reported as 22/325.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The applicant has identified CS as an intended area of study.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "Reported recognitions include School academic honor roll, Regional debate tournament finalist.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "In advising conversations, Riley has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "In a classroom discussion about evidence, Riley offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "Riley learned to describe the method step by step and respond to questions about its limits.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The stated interest in CS offers a direction for further exploration.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I value this combination of persistence and openness in students entering college.",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "supplement": {
+          "responses": [
+            {
+              "prompt": "Academic interests",
+              "summary": "The applicant is interested in computer science because useful systems must handle how people describe problems. They want to connect technical methods with clearer questions and develop stronger analytical methods while communicating reasoning clearly. They welcome opportunities to connect classroom learning with collaborative projects."
+            },
+            {
+              "prompt": "Activities and engagement",
+              "summary": "The applicant is involved in multiple activities including library volunteer, debate team member, yearbook photographer, student council representative, peer math tutor, coding club member, and science club member."
+            },
+            {
+              "prompt": "Recognition",
+              "summary": "The applicant was on the school academic honor roll and was a finalist in a regional debate tournament."
+            },
+            {
+              "prompt": "Additional applicant context",
+              "summary": "Not reported."
+            },
+            {
+              "prompt": "Community contribution",
+              "summary": "The applicant would contribute by listening carefully, participating consistently, and helping a group identify the next useful step. They hope to learn from classmates whose interests and experiences differ from their own."
+            }
+          ],
+          "summary": "The applicant is interested in computer science and aims to connect technical methods with clearer questions. They are actively engaged in various extracurricular activities and have received academic and debate recognition. They intend to contribute to community by listening, participating, and learning from diverse peers.",
+          "major_themes": [
+            "Interest in computer science and connecting technical methods with clearer questions",
+            "Active involvement in extracurricular activities",
+            "Academic recognition and debate achievement",
+            "Desire to contribute to community through listening and learning from diverse peers"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Computer science interests me because useful systems must handle the way people actually describe problems.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "My intended major is CS. I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Library volunteer, Debate team member, Yearbook photographer, Student council representative, Peer math tutor, Coding club member, Science club member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "School academic honor roll, Regional debate tournament finalist",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        }
+      },
+      "failed_sections": {
+        "academic": {
+          "errors": [
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided."
+          ],
+          "output": {
+            "document_facts": {
+              "unweighted_gpa": 3.96,
+              "weighted_gpa": 4.5,
+              "class_rank": "22/325",
+              "sat_superscore": 1510,
+              "act_superscore": null,
+              "intended_major": "CS",
+              "high_school": "Denver High School",
+              "expected_graduation": "2026"
+            },
+            "ap_courses_on_transcript": [
+              {
+                "course": "AP English Language",
+                "grade_level": "10",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP Physics 1",
+                "grade_level": "10",
+                "final_grade": "A-"
+              },
+              {
+                "course": "AP European History",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Macroeconomics",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Physics C Electricity and Magnetism",
+                "grade_level": "10",
+                "final_grade": "A"
+              }
+            ],
+            "ap_exam_scores": [],
+            "summary": "The applicant has a strong academic record with an unweighted GPA of 3.96 and a weighted GPA of 4.5. They are ranked 22nd out of 325 students. Their superscored SAT is 1510. They are enrolled in five AP courses, all of which they passed with grades ranging from A to B+. Their transcript shows consistent high performance across core subjects and AP courses.",
+            "course_rigor": "The applicant is enrolled in five AP courses, including AP English Language, AP Physics 1, AP European History, AP Macroeconomics, and AP Physics C Electricity and Magnetism. All AP courses were completed with grades ranging from A to B+.",
+            "performance_patterns": "The applicant's performance is consistently strong across all grade levels. In grades 9-12, they received grades ranging from A to B+. Their performance in AP courses is particularly strong, with all courses earning grades of A or B+.",
+            "strengths": [
+              "Strong cumulative GPA (weighted 4.5, unweighted 3.96)",
+              "High class rank (22/325)",
+              "High SAT score (1510)",
+              "Strong performance in AP courses (all A or B+)"
+            ],
+            "concerns": [],
+            "notes": [],
+            "evidence": [
+              {
+                "document": "Denver High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Unweighted GPA 3.96"
+              },
+              {
+                "document": "Denver High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Weighted GPA 4.5"
+              },
+              {
+                "document": "Denver High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Rank 22/325"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Superscored SAT Score 1510"
+              },
+              {
+                "document": "Denver High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP course count: 5"
+              },
+              {
+                "document": "Denver High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP English Language, B+"
+              },
+              {
+                "document": "Denver High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP Physics 1, A-"
+              },
+              {
+                "document": "Denver High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP European History, A"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "applicant_dossier": null
+}

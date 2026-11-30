@@ -1,0 +1,39 @@
+[
+  {
+    "name": "officer signed in",
+    "destination": "/review-queue"
+  },
+  {
+    "name": "dean signed in",
+    "destination": "/final-decisions"
+  },
+  {
+    "name": "Decision recorded and removed from the pending queue; duplicate decision and recommendation changes refused",
+    "app": "APP_021",
+    "totals": {
+      "awaiting": 0,
+      "recorded": 1,
+      "total": 20
+    },
+    "locked": {
+      "appId": "APP_021",
+      "applicationStatus": "DOSSIER_READY",
+      "finalDecision": "WAITLIST",
+      "recommendation": "ACCEPT",
+      "note": null,
+      "recommendedAt": "2026-11-30T01:15:50.520Z"
+    }
+  },
+  {
+    "name": "Browser Q&A response",
+    "app": "APP_021",
+    "question": "What is the unweighted GPA? Cite the source document and page, and say if the dossier does not establish it.",
+    "status": 200,
+    "answer": {
+      "reply": "The unweighted GPA is 98.\n\nCitation:  \n- CommonApp.pdf, p.2: \"Unweighted GPA 98\"  \n- transcript.pdf, p.1: \"Unweighted GPA 98\" (implied by context and consistency with other documents)  \n- letter_rec1.pdf, p.1: \"The academic record reports an unweighted GPA of 98...\"  \n\nThe dossier clearly establishes this value."
+    }
+  },
+  {
+    "name": "Browser scenario completed"
+  }
+]

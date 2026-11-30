@@ -1,0 +1,2 @@
+[('user_id', 'NO', None), ('full_name', 'NO', None), ('email', 'NO', None), ('role', 'NO', None), ('is_active', 'NO', None), ('created_at', 'NO', None), ('password', 'YES', None), ('password_hash', 'YES', None)]
+Applied test-database server defaults for is_active and created_at.

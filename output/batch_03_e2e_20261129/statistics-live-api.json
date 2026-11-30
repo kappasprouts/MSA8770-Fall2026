@@ -1,0 +1,2775 @@
+[
+  {
+    "query": "",
+    "status": 200,
+    "expected": 200,
+    "body": {
+      "generatedAt": "2026-11-30T01:18:51.375Z",
+      "filters": {
+        "year": "",
+        "term": "",
+        "major": "",
+        "decision": ""
+      },
+      "totalRecords": 20,
+      "total": 20,
+      "options": {
+        "years": [
+          {
+            "value": "2026",
+            "label": "2026"
+          }
+        ],
+        "terms": [
+          {
+            "value": "F",
+            "label": "Fall"
+          }
+        ],
+        "majors": [
+          {
+            "value": "Aerospace Engineering",
+            "label": "Aerospace Engineering"
+          },
+          {
+            "value": "Applied Math",
+            "label": "Applied Math"
+          },
+          {
+            "value": "Architecture",
+            "label": "Architecture"
+          },
+          {
+            "value": "Biochem",
+            "label": "Biochem"
+          },
+          {
+            "value": "Biochemistry, Chemistry",
+            "label": "Biochemistry, Chemistry"
+          },
+          {
+            "value": "Biology, Biochemistry",
+            "label": "Biology, Biochemistry"
+          },
+          {
+            "value": "Biomedical Engineering",
+            "label": "Biomedical Engineering"
+          },
+          {
+            "value": "Business, Economics, Computer Science",
+            "label": "Business, Economics, Computer Science"
+          },
+          {
+            "value": "Chemical engineering",
+            "label": "Chemical engineering"
+          },
+          {
+            "value": "Chemistry",
+            "label": "Chemistry"
+          },
+          {
+            "value": "Computer Engineering, Computer Science",
+            "label": "Computer Engineering, Computer Science"
+          },
+          {
+            "value": "Computer Science",
+            "label": "Computer Science"
+          },
+          {
+            "value": "Creative Writing",
+            "label": "Creative Writing"
+          },
+          {
+            "value": "CS",
+            "label": "CS"
+          },
+          {
+            "value": "Econ",
+            "label": "Econ"
+          },
+          {
+            "value": "Finance",
+            "label": "Finance"
+          },
+          {
+            "value": "Mathematics, Physics",
+            "label": "Mathematics, Physics"
+          },
+          {
+            "value": "Statistics",
+            "label": "Statistics"
+          }
+        ]
+      },
+      "complete": 20,
+      "recorded": 1,
+      "accepted": 0,
+      "withoutDecision": 19,
+      "testSubmitters": 20,
+      "decisions": [
+        {
+          "label": "Accepted",
+          "count": 0
+        },
+        {
+          "label": "Declined",
+          "count": 0
+        },
+        {
+          "label": "Waitlisted",
+          "count": 1
+        },
+        {
+          "label": "No decision recorded",
+          "count": 19
+        },
+        {
+          "label": "Other recorded decision",
+          "count": 0
+        }
+      ],
+      "completeness": [
+        {
+          "label": "Complete packets",
+          "count": 20
+        },
+        {
+          "label": "Awaiting documents",
+          "count": 0
+        },
+        {
+          "label": "Missing required fields",
+          "count": 0
+        },
+        {
+          "label": "Needs attention",
+          "count": 0
+        },
+        {
+          "label": "Not evaluated / unknown",
+          "count": 0
+        }
+      ],
+      "missingDocuments": [],
+      "missingDetailsCount": 0,
+      "academics": [
+        {
+          "key": "gpa",
+          "label": "Unweighted GPA",
+          "count": 16,
+          "missing": 4,
+          "mean": 3.9243749999999995,
+          "median": 3.975,
+          "q1": 3.9299999999999997,
+          "q3": 4,
+          "histogram": [
+            {
+              "label": "< 2.0",
+              "count": 0
+            },
+            {
+              "label": "2.0–2.49",
+              "count": 0
+            },
+            {
+              "label": "2.5–2.99",
+              "count": 0
+            },
+            {
+              "label": "3.0–3.49",
+              "count": 0
+            },
+            {
+              "label": "3.5–4.0",
+              "count": 16
+            }
+          ]
+        },
+        {
+          "key": "sat",
+          "label": "SAT",
+          "count": 17,
+          "missing": 3,
+          "mean": 1523.5294117647059,
+          "median": 1520,
+          "q1": 1500,
+          "q3": 1550,
+          "histogram": [
+            {
+              "label": "400–799",
+              "count": 0
+            },
+            {
+              "label": "800–999",
+              "count": 0
+            },
+            {
+              "label": "1000–1199",
+              "count": 0
+            },
+            {
+              "label": "1200–1399",
+              "count": 0
+            },
+            {
+              "label": "1400–1600",
+              "count": 17
+            }
+          ]
+        },
+        {
+          "key": "act",
+          "label": "ACT",
+          "count": 5,
+          "missing": 15,
+          "mean": 34.4,
+          "median": 34,
+          "q1": 34,
+          "q3": 35,
+          "histogram": [
+            {
+              "label": "1–15",
+              "count": 0
+            },
+            {
+              "label": "16–20",
+              "count": 0
+            },
+            {
+              "label": "21–25",
+              "count": 0
+            },
+            {
+              "label": "26–30",
+              "count": 0
+            },
+            {
+              "label": "31–36",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "key": "ap",
+          "label": "AP courses",
+          "count": 20,
+          "missing": 0,
+          "mean": 7.85,
+          "median": 8,
+          "q1": 4.5,
+          "q3": 11,
+          "histogram": [
+            {
+              "label": "0",
+              "count": 0
+            },
+            {
+              "label": "1–3",
+              "count": 5
+            },
+            {
+              "label": "4–6",
+              "count": 2
+            },
+            {
+              "label": "7–9",
+              "count": 5
+            },
+            {
+              "label": "10+",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "key": "ib",
+          "label": "IB courses",
+          "count": 2,
+          "missing": 18,
+          "mean": 5.5,
+          "median": 5.5,
+          "q1": 4.75,
+          "q3": 6.25,
+          "histogram": [
+            {
+              "label": "0",
+              "count": 0
+            },
+            {
+              "label": "1–3",
+              "count": 0
+            },
+            {
+              "label": "4–6",
+              "count": 1
+            },
+            {
+              "label": "7–9",
+              "count": 1
+            },
+            {
+              "label": "10+",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "weighted",
+          "label": "Weighted GPA",
+          "count": 20,
+          "missing": 0,
+          "mean": 18.8034,
+          "median": 4.515000000000001,
+          "q1": 4.36,
+          "q3": 4.8975,
+          "histogram": []
+        }
+      ],
+      "coverage": [
+        {
+          "label": "Unweighted GPA",
+          "count": 16
+        },
+        {
+          "label": "SAT",
+          "count": 17
+        },
+        {
+          "label": "ACT",
+          "count": 5
+        },
+        {
+          "label": "AP courses",
+          "count": 20
+        },
+        {
+          "label": "IB courses",
+          "count": 2
+        },
+        {
+          "label": "Weighted GPA",
+          "count": 20
+        },
+        {
+          "label": "Gender",
+          "count": 20
+        },
+        {
+          "label": "Ethnicity",
+          "count": 20
+        },
+        {
+          "label": "Country",
+          "count": 20
+        },
+        {
+          "label": "Region",
+          "count": 20
+        }
+      ],
+      "programs": [
+        {
+          "label": "Computer Science",
+          "count": 2
+        },
+        {
+          "label": "CS",
+          "count": 2
+        },
+        {
+          "label": "Aerospace Engineering",
+          "count": 1
+        },
+        {
+          "label": "Applied Math",
+          "count": 1
+        },
+        {
+          "label": "Architecture",
+          "count": 1
+        },
+        {
+          "label": "Biochem",
+          "count": 1
+        },
+        {
+          "label": "Biochemistry, Chemistry",
+          "count": 1
+        },
+        {
+          "label": "Biology, Biochemistry",
+          "count": 1
+        },
+        {
+          "label": "Biomedical Engineering",
+          "count": 1
+        },
+        {
+          "label": "Business, Economics, Computer Science",
+          "count": 1
+        },
+        {
+          "label": "Chemical engineering",
+          "count": 1
+        },
+        {
+          "label": "Chemistry",
+          "count": 1
+        },
+        {
+          "label": "Computer Engineering, Computer Science",
+          "count": 1
+        },
+        {
+          "label": "Creative Writing",
+          "count": 1
+        },
+        {
+          "label": "Econ",
+          "count": 1
+        },
+        {
+          "label": "Finance",
+          "count": 1
+        },
+        {
+          "label": "Mathematics, Physics",
+          "count": 1
+        },
+        {
+          "label": "Statistics",
+          "count": 1
+        }
+      ],
+      "genders": [
+        {
+          "label": "Male",
+          "count": 18
+        },
+        {
+          "label": "F",
+          "count": 1
+        },
+        {
+          "label": "Female",
+          "count": 1
+        }
+      ],
+      "ethnicities": [
+        {
+          "label": "Asian",
+          "count": 3
+        },
+        {
+          "label": "Indian",
+          "count": 3
+        },
+        {
+          "label": "White",
+          "count": 3
+        },
+        {
+          "label": "Asian (India)",
+          "count": 1
+        },
+        {
+          "label": "Asian (Indian)",
+          "count": 1
+        },
+        {
+          "label": "Asian indian",
+          "count": 1
+        },
+        {
+          "label": "Asian/Chinese",
+          "count": 1
+        },
+        {
+          "label": "Black/West African & Caribbean",
+          "count": 1
+        },
+        {
+          "label": "Chinese",
+          "count": 1
+        },
+        {
+          "label": "Japanese",
+          "count": 1
+        },
+        {
+          "label": "Latina",
+          "count": 1
+        },
+        {
+          "label": "Middle Eastern (which is reported as White)",
+          "count": 1
+        },
+        {
+          "label": "White, Latino (Mexico)",
+          "count": 1
+        },
+        {
+          "label": "White/European",
+          "count": 1
+        }
+      ],
+      "countries": [
+        {
+          "label": "USA",
+          "count": 20
+        }
+      ],
+      "regions": [
+        {
+          "label": "Southeast",
+          "count": 5
+        },
+        {
+          "label": "Northeast",
+          "count": 4
+        },
+        {
+          "label": "Southwest",
+          "count": 4
+        },
+        {
+          "label": "West",
+          "count": 4
+        },
+        {
+          "label": "Midwest",
+          "count": 3
+        }
+      ],
+      "schools": 10,
+      "trend": [
+        {
+          "label": "2026-04",
+          "count": 20
+        }
+      ],
+      "trendUndated": 0,
+      "cohorts": {
+        "cycle": [
+          {
+            "label": "2026 · Fall",
+            "count": 20,
+            "complete": 20,
+            "recorded": 1,
+            "accepted": 0,
+            "gpaMedian": 3.975,
+            "gpaCount": 16,
+            "satMedian": 1520,
+            "satCount": 17
+          }
+        ],
+        "program": [
+          {
+            "label": "Aerospace Engineering",
+            "count": 1,
+            "complete": 1,
+            "recorded": 1,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1510,
+            "satCount": 1
+          },
+          {
+            "label": "Applied Math",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1480,
+            "satCount": 1
+          },
+          {
+            "label": "Architecture",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.97,
+            "gpaCount": 1,
+            "satMedian": 1520,
+            "satCount": 1
+          },
+          {
+            "label": "Biochem",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.94,
+            "gpaCount": 1,
+            "satMedian": 1500,
+            "satCount": 1
+          },
+          {
+            "label": "Biochemistry, Chemistry",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.98,
+            "gpaCount": 1,
+            "satMedian": 1550,
+            "satCount": 1
+          },
+          {
+            "label": "Biology, Biochemistry",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1410,
+            "satCount": 1
+          },
+          {
+            "label": "Biomedical Engineering",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 4,
+            "gpaCount": 1,
+            "satMedian": null,
+            "satCount": 0
+          },
+          {
+            "label": "Business, Economics, Computer Science",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 4,
+            "gpaCount": 1,
+            "satMedian": 1580,
+            "satCount": 1
+          },
+          {
+            "label": "Chemical engineering",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.85,
+            "gpaCount": 1,
+            "satMedian": null,
+            "satCount": 0
+          },
+          {
+            "label": "Chemistry",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.98,
+            "gpaCount": 1,
+            "satMedian": 1540,
+            "satCount": 1
+          },
+          {
+            "label": "Computer Engineering, Computer Science",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 4,
+            "gpaCount": 1,
+            "satMedian": 1590,
+            "satCount": 1
+          },
+          {
+            "label": "Computer Science",
+            "count": 2,
+            "complete": 2,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.855,
+            "gpaCount": 2,
+            "satMedian": 1495,
+            "satCount": 2
+          },
+          {
+            "label": "Creative Writing",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.9,
+            "gpaCount": 1,
+            "satMedian": 1530,
+            "satCount": 1
+          },
+          {
+            "label": "CS",
+            "count": 2,
+            "complete": 2,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.98,
+            "gpaCount": 2,
+            "satMedian": 1515,
+            "satCount": 2
+          },
+          {
+            "label": "Econ",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.5,
+            "gpaCount": 1,
+            "satMedian": 1540,
+            "satCount": 1
+          },
+          {
+            "label": "Finance",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 4,
+            "gpaCount": 1,
+            "satMedian": null,
+            "satCount": 0
+          },
+          {
+            "label": "Mathematics, Physics",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 4,
+            "gpaCount": 1,
+            "satMedian": 1550,
+            "satCount": 1
+          },
+          {
+            "label": "Statistics",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1580,
+            "satCount": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query": "?decision=WAITLIST",
+    "status": 200,
+    "expected": 200,
+    "body": {
+      "generatedAt": "2026-11-30T01:18:51.386Z",
+      "filters": {
+        "year": "",
+        "term": "",
+        "major": "",
+        "decision": "WAITLIST"
+      },
+      "totalRecords": 20,
+      "total": 1,
+      "options": {
+        "years": [
+          {
+            "value": "2026",
+            "label": "2026"
+          }
+        ],
+        "terms": [
+          {
+            "value": "F",
+            "label": "Fall"
+          }
+        ],
+        "majors": [
+          {
+            "value": "Aerospace Engineering",
+            "label": "Aerospace Engineering"
+          },
+          {
+            "value": "Applied Math",
+            "label": "Applied Math"
+          },
+          {
+            "value": "Architecture",
+            "label": "Architecture"
+          },
+          {
+            "value": "Biochem",
+            "label": "Biochem"
+          },
+          {
+            "value": "Biochemistry, Chemistry",
+            "label": "Biochemistry, Chemistry"
+          },
+          {
+            "value": "Biology, Biochemistry",
+            "label": "Biology, Biochemistry"
+          },
+          {
+            "value": "Biomedical Engineering",
+            "label": "Biomedical Engineering"
+          },
+          {
+            "value": "Business, Economics, Computer Science",
+            "label": "Business, Economics, Computer Science"
+          },
+          {
+            "value": "Chemical engineering",
+            "label": "Chemical engineering"
+          },
+          {
+            "value": "Chemistry",
+            "label": "Chemistry"
+          },
+          {
+            "value": "Computer Engineering, Computer Science",
+            "label": "Computer Engineering, Computer Science"
+          },
+          {
+            "value": "Computer Science",
+            "label": "Computer Science"
+          },
+          {
+            "value": "Creative Writing",
+            "label": "Creative Writing"
+          },
+          {
+            "value": "CS",
+            "label": "CS"
+          },
+          {
+            "value": "Econ",
+            "label": "Econ"
+          },
+          {
+            "value": "Finance",
+            "label": "Finance"
+          },
+          {
+            "value": "Mathematics, Physics",
+            "label": "Mathematics, Physics"
+          },
+          {
+            "value": "Statistics",
+            "label": "Statistics"
+          }
+        ]
+      },
+      "complete": 1,
+      "recorded": 1,
+      "accepted": 0,
+      "withoutDecision": 0,
+      "testSubmitters": 1,
+      "decisions": [
+        {
+          "label": "Accepted",
+          "count": 0
+        },
+        {
+          "label": "Declined",
+          "count": 0
+        },
+        {
+          "label": "Waitlisted",
+          "count": 1
+        },
+        {
+          "label": "No decision recorded",
+          "count": 0
+        },
+        {
+          "label": "Other recorded decision",
+          "count": 0
+        }
+      ],
+      "completeness": [
+        {
+          "label": "Complete packets",
+          "count": 1
+        },
+        {
+          "label": "Awaiting documents",
+          "count": 0
+        },
+        {
+          "label": "Missing required fields",
+          "count": 0
+        },
+        {
+          "label": "Needs attention",
+          "count": 0
+        },
+        {
+          "label": "Not evaluated / unknown",
+          "count": 0
+        }
+      ],
+      "missingDocuments": [],
+      "missingDetailsCount": 0,
+      "academics": [
+        {
+          "key": "gpa",
+          "label": "Unweighted GPA",
+          "count": 0,
+          "missing": 1,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "< 2.0",
+              "count": 0
+            },
+            {
+              "label": "2.0–2.49",
+              "count": 0
+            },
+            {
+              "label": "2.5–2.99",
+              "count": 0
+            },
+            {
+              "label": "3.0–3.49",
+              "count": 0
+            },
+            {
+              "label": "3.5–4.0",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "sat",
+          "label": "SAT",
+          "count": 1,
+          "missing": 0,
+          "mean": 1510,
+          "median": 1510,
+          "q1": 1510,
+          "q3": 1510,
+          "histogram": [
+            {
+              "label": "400–799",
+              "count": 0
+            },
+            {
+              "label": "800–999",
+              "count": 0
+            },
+            {
+              "label": "1000–1199",
+              "count": 0
+            },
+            {
+              "label": "1200–1399",
+              "count": 0
+            },
+            {
+              "label": "1400–1600",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "act",
+          "label": "ACT",
+          "count": 0,
+          "missing": 1,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "1–15",
+              "count": 0
+            },
+            {
+              "label": "16–20",
+              "count": 0
+            },
+            {
+              "label": "21–25",
+              "count": 0
+            },
+            {
+              "label": "26–30",
+              "count": 0
+            },
+            {
+              "label": "31–36",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "ap",
+          "label": "AP courses",
+          "count": 1,
+          "missing": 0,
+          "mean": 3,
+          "median": 3,
+          "q1": 3,
+          "q3": 3,
+          "histogram": [
+            {
+              "label": "0",
+              "count": 0
+            },
+            {
+              "label": "1–3",
+              "count": 1
+            },
+            {
+              "label": "4–6",
+              "count": 0
+            },
+            {
+              "label": "7–9",
+              "count": 0
+            },
+            {
+              "label": "10+",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "ib",
+          "label": "IB courses",
+          "count": 0,
+          "missing": 1,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "0",
+              "count": 0
+            },
+            {
+              "label": "1–3",
+              "count": 0
+            },
+            {
+              "label": "4–6",
+              "count": 0
+            },
+            {
+              "label": "7–9",
+              "count": 0
+            },
+            {
+              "label": "10+",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "weighted",
+          "label": "Weighted GPA",
+          "count": 1,
+          "missing": 0,
+          "mean": 99.999,
+          "median": 99.999,
+          "q1": 99.999,
+          "q3": 99.999,
+          "histogram": []
+        }
+      ],
+      "coverage": [
+        {
+          "label": "Unweighted GPA",
+          "count": 0
+        },
+        {
+          "label": "SAT",
+          "count": 1
+        },
+        {
+          "label": "ACT",
+          "count": 0
+        },
+        {
+          "label": "AP courses",
+          "count": 1
+        },
+        {
+          "label": "IB courses",
+          "count": 0
+        },
+        {
+          "label": "Weighted GPA",
+          "count": 1
+        },
+        {
+          "label": "Gender",
+          "count": 1
+        },
+        {
+          "label": "Ethnicity",
+          "count": 1
+        },
+        {
+          "label": "Country",
+          "count": 1
+        },
+        {
+          "label": "Region",
+          "count": 1
+        }
+      ],
+      "programs": [
+        {
+          "label": "Aerospace Engineering",
+          "count": 1
+        }
+      ],
+      "genders": [
+        {
+          "label": "Female",
+          "count": 1
+        }
+      ],
+      "ethnicities": [
+        {
+          "label": "Latina",
+          "count": 1
+        }
+      ],
+      "countries": [
+        {
+          "label": "USA",
+          "count": 1
+        }
+      ],
+      "regions": [
+        {
+          "label": "Southeast",
+          "count": 1
+        }
+      ],
+      "schools": 1,
+      "trend": [
+        {
+          "label": "2026-04",
+          "count": 1
+        }
+      ],
+      "trendUndated": 0,
+      "cohorts": {
+        "cycle": [
+          {
+            "label": "2026 · Fall",
+            "count": 1,
+            "complete": 1,
+            "recorded": 1,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1510,
+            "satCount": 1
+          }
+        ],
+        "program": [
+          {
+            "label": "Aerospace Engineering",
+            "count": 1,
+            "complete": 1,
+            "recorded": 1,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1510,
+            "satCount": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query": "?decision=UNRECORDED",
+    "status": 200,
+    "expected": 200,
+    "body": {
+      "generatedAt": "2026-11-30T01:18:51.394Z",
+      "filters": {
+        "year": "",
+        "term": "",
+        "major": "",
+        "decision": "UNRECORDED"
+      },
+      "totalRecords": 20,
+      "total": 19,
+      "options": {
+        "years": [
+          {
+            "value": "2026",
+            "label": "2026"
+          }
+        ],
+        "terms": [
+          {
+            "value": "F",
+            "label": "Fall"
+          }
+        ],
+        "majors": [
+          {
+            "value": "Aerospace Engineering",
+            "label": "Aerospace Engineering"
+          },
+          {
+            "value": "Applied Math",
+            "label": "Applied Math"
+          },
+          {
+            "value": "Architecture",
+            "label": "Architecture"
+          },
+          {
+            "value": "Biochem",
+            "label": "Biochem"
+          },
+          {
+            "value": "Biochemistry, Chemistry",
+            "label": "Biochemistry, Chemistry"
+          },
+          {
+            "value": "Biology, Biochemistry",
+            "label": "Biology, Biochemistry"
+          },
+          {
+            "value": "Biomedical Engineering",
+            "label": "Biomedical Engineering"
+          },
+          {
+            "value": "Business, Economics, Computer Science",
+            "label": "Business, Economics, Computer Science"
+          },
+          {
+            "value": "Chemical engineering",
+            "label": "Chemical engineering"
+          },
+          {
+            "value": "Chemistry",
+            "label": "Chemistry"
+          },
+          {
+            "value": "Computer Engineering, Computer Science",
+            "label": "Computer Engineering, Computer Science"
+          },
+          {
+            "value": "Computer Science",
+            "label": "Computer Science"
+          },
+          {
+            "value": "Creative Writing",
+            "label": "Creative Writing"
+          },
+          {
+            "value": "CS",
+            "label": "CS"
+          },
+          {
+            "value": "Econ",
+            "label": "Econ"
+          },
+          {
+            "value": "Finance",
+            "label": "Finance"
+          },
+          {
+            "value": "Mathematics, Physics",
+            "label": "Mathematics, Physics"
+          },
+          {
+            "value": "Statistics",
+            "label": "Statistics"
+          }
+        ]
+      },
+      "complete": 19,
+      "recorded": 0,
+      "accepted": 0,
+      "withoutDecision": 19,
+      "testSubmitters": 19,
+      "decisions": [
+        {
+          "label": "Accepted",
+          "count": 0
+        },
+        {
+          "label": "Declined",
+          "count": 0
+        },
+        {
+          "label": "Waitlisted",
+          "count": 0
+        },
+        {
+          "label": "No decision recorded",
+          "count": 19
+        },
+        {
+          "label": "Other recorded decision",
+          "count": 0
+        }
+      ],
+      "completeness": [
+        {
+          "label": "Complete packets",
+          "count": 19
+        },
+        {
+          "label": "Awaiting documents",
+          "count": 0
+        },
+        {
+          "label": "Missing required fields",
+          "count": 0
+        },
+        {
+          "label": "Needs attention",
+          "count": 0
+        },
+        {
+          "label": "Not evaluated / unknown",
+          "count": 0
+        }
+      ],
+      "missingDocuments": [],
+      "missingDetailsCount": 0,
+      "academics": [
+        {
+          "key": "gpa",
+          "label": "Unweighted GPA",
+          "count": 16,
+          "missing": 3,
+          "mean": 3.9243749999999995,
+          "median": 3.975,
+          "q1": 3.9299999999999997,
+          "q3": 4,
+          "histogram": [
+            {
+              "label": "< 2.0",
+              "count": 0
+            },
+            {
+              "label": "2.0–2.49",
+              "count": 0
+            },
+            {
+              "label": "2.5–2.99",
+              "count": 0
+            },
+            {
+              "label": "3.0–3.49",
+              "count": 0
+            },
+            {
+              "label": "3.5–4.0",
+              "count": 16
+            }
+          ]
+        },
+        {
+          "key": "sat",
+          "label": "SAT",
+          "count": 16,
+          "missing": 3,
+          "mean": 1524.375,
+          "median": 1525,
+          "q1": 1500,
+          "q3": 1550,
+          "histogram": [
+            {
+              "label": "400–799",
+              "count": 0
+            },
+            {
+              "label": "800–999",
+              "count": 0
+            },
+            {
+              "label": "1000–1199",
+              "count": 0
+            },
+            {
+              "label": "1200–1399",
+              "count": 0
+            },
+            {
+              "label": "1400–1600",
+              "count": 16
+            }
+          ]
+        },
+        {
+          "key": "act",
+          "label": "ACT",
+          "count": 5,
+          "missing": 14,
+          "mean": 34.4,
+          "median": 34,
+          "q1": 34,
+          "q3": 35,
+          "histogram": [
+            {
+              "label": "1–15",
+              "count": 0
+            },
+            {
+              "label": "16–20",
+              "count": 0
+            },
+            {
+              "label": "21–25",
+              "count": 0
+            },
+            {
+              "label": "26–30",
+              "count": 0
+            },
+            {
+              "label": "31–36",
+              "count": 5
+            }
+          ]
+        },
+        {
+          "key": "ap",
+          "label": "AP courses",
+          "count": 19,
+          "missing": 0,
+          "mean": 8.105263157894736,
+          "median": 8,
+          "q1": 5.5,
+          "q3": 11,
+          "histogram": [
+            {
+              "label": "0",
+              "count": 0
+            },
+            {
+              "label": "1–3",
+              "count": 4
+            },
+            {
+              "label": "4–6",
+              "count": 2
+            },
+            {
+              "label": "7–9",
+              "count": 5
+            },
+            {
+              "label": "10+",
+              "count": 8
+            }
+          ]
+        },
+        {
+          "key": "ib",
+          "label": "IB courses",
+          "count": 2,
+          "missing": 17,
+          "mean": 5.5,
+          "median": 5.5,
+          "q1": 4.75,
+          "q3": 6.25,
+          "histogram": [
+            {
+              "label": "0",
+              "count": 0
+            },
+            {
+              "label": "1–3",
+              "count": 0
+            },
+            {
+              "label": "4–6",
+              "count": 1
+            },
+            {
+              "label": "7–9",
+              "count": 1
+            },
+            {
+              "label": "10+",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "weighted",
+          "label": "Weighted GPA",
+          "count": 19,
+          "missing": 0,
+          "mean": 14.52994736842105,
+          "median": 4.5,
+          "q1": 4.36,
+          "q3": 4.8100000000000005,
+          "histogram": []
+        }
+      ],
+      "coverage": [
+        {
+          "label": "Unweighted GPA",
+          "count": 16
+        },
+        {
+          "label": "SAT",
+          "count": 16
+        },
+        {
+          "label": "ACT",
+          "count": 5
+        },
+        {
+          "label": "AP courses",
+          "count": 19
+        },
+        {
+          "label": "IB courses",
+          "count": 2
+        },
+        {
+          "label": "Weighted GPA",
+          "count": 19
+        },
+        {
+          "label": "Gender",
+          "count": 19
+        },
+        {
+          "label": "Ethnicity",
+          "count": 19
+        },
+        {
+          "label": "Country",
+          "count": 19
+        },
+        {
+          "label": "Region",
+          "count": 19
+        }
+      ],
+      "programs": [
+        {
+          "label": "Computer Science",
+          "count": 2
+        },
+        {
+          "label": "CS",
+          "count": 2
+        },
+        {
+          "label": "Applied Math",
+          "count": 1
+        },
+        {
+          "label": "Architecture",
+          "count": 1
+        },
+        {
+          "label": "Biochem",
+          "count": 1
+        },
+        {
+          "label": "Biochemistry, Chemistry",
+          "count": 1
+        },
+        {
+          "label": "Biology, Biochemistry",
+          "count": 1
+        },
+        {
+          "label": "Biomedical Engineering",
+          "count": 1
+        },
+        {
+          "label": "Business, Economics, Computer Science",
+          "count": 1
+        },
+        {
+          "label": "Chemical engineering",
+          "count": 1
+        },
+        {
+          "label": "Chemistry",
+          "count": 1
+        },
+        {
+          "label": "Computer Engineering, Computer Science",
+          "count": 1
+        },
+        {
+          "label": "Creative Writing",
+          "count": 1
+        },
+        {
+          "label": "Econ",
+          "count": 1
+        },
+        {
+          "label": "Finance",
+          "count": 1
+        },
+        {
+          "label": "Mathematics, Physics",
+          "count": 1
+        },
+        {
+          "label": "Statistics",
+          "count": 1
+        }
+      ],
+      "genders": [
+        {
+          "label": "Male",
+          "count": 18
+        },
+        {
+          "label": "F",
+          "count": 1
+        }
+      ],
+      "ethnicities": [
+        {
+          "label": "Asian",
+          "count": 3
+        },
+        {
+          "label": "Indian",
+          "count": 3
+        },
+        {
+          "label": "White",
+          "count": 3
+        },
+        {
+          "label": "Asian (India)",
+          "count": 1
+        },
+        {
+          "label": "Asian (Indian)",
+          "count": 1
+        },
+        {
+          "label": "Asian indian",
+          "count": 1
+        },
+        {
+          "label": "Asian/Chinese",
+          "count": 1
+        },
+        {
+          "label": "Black/West African & Caribbean",
+          "count": 1
+        },
+        {
+          "label": "Chinese",
+          "count": 1
+        },
+        {
+          "label": "Japanese",
+          "count": 1
+        },
+        {
+          "label": "Middle Eastern (which is reported as White)",
+          "count": 1
+        },
+        {
+          "label": "White, Latino (Mexico)",
+          "count": 1
+        },
+        {
+          "label": "White/European",
+          "count": 1
+        }
+      ],
+      "countries": [
+        {
+          "label": "USA",
+          "count": 19
+        }
+      ],
+      "regions": [
+        {
+          "label": "Northeast",
+          "count": 4
+        },
+        {
+          "label": "Southeast",
+          "count": 4
+        },
+        {
+          "label": "Southwest",
+          "count": 4
+        },
+        {
+          "label": "West",
+          "count": 4
+        },
+        {
+          "label": "Midwest",
+          "count": 3
+        }
+      ],
+      "schools": 10,
+      "trend": [
+        {
+          "label": "2026-04",
+          "count": 19
+        }
+      ],
+      "trendUndated": 0,
+      "cohorts": {
+        "cycle": [
+          {
+            "label": "2026 · Fall",
+            "count": 19,
+            "complete": 19,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.975,
+            "gpaCount": 16,
+            "satMedian": 1525,
+            "satCount": 16
+          }
+        ],
+        "program": [
+          {
+            "label": "Applied Math",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1480,
+            "satCount": 1
+          },
+          {
+            "label": "Architecture",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.97,
+            "gpaCount": 1,
+            "satMedian": 1520,
+            "satCount": 1
+          },
+          {
+            "label": "Biochem",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.94,
+            "gpaCount": 1,
+            "satMedian": 1500,
+            "satCount": 1
+          },
+          {
+            "label": "Biochemistry, Chemistry",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.98,
+            "gpaCount": 1,
+            "satMedian": 1550,
+            "satCount": 1
+          },
+          {
+            "label": "Biology, Biochemistry",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1410,
+            "satCount": 1
+          },
+          {
+            "label": "Biomedical Engineering",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 4,
+            "gpaCount": 1,
+            "satMedian": null,
+            "satCount": 0
+          },
+          {
+            "label": "Business, Economics, Computer Science",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 4,
+            "gpaCount": 1,
+            "satMedian": 1580,
+            "satCount": 1
+          },
+          {
+            "label": "Chemical engineering",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.85,
+            "gpaCount": 1,
+            "satMedian": null,
+            "satCount": 0
+          },
+          {
+            "label": "Chemistry",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.98,
+            "gpaCount": 1,
+            "satMedian": 1540,
+            "satCount": 1
+          },
+          {
+            "label": "Computer Engineering, Computer Science",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 4,
+            "gpaCount": 1,
+            "satMedian": 1590,
+            "satCount": 1
+          },
+          {
+            "label": "Computer Science",
+            "count": 2,
+            "complete": 2,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.855,
+            "gpaCount": 2,
+            "satMedian": 1495,
+            "satCount": 2
+          },
+          {
+            "label": "Creative Writing",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.9,
+            "gpaCount": 1,
+            "satMedian": 1530,
+            "satCount": 1
+          },
+          {
+            "label": "CS",
+            "count": 2,
+            "complete": 2,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.98,
+            "gpaCount": 2,
+            "satMedian": 1515,
+            "satCount": 2
+          },
+          {
+            "label": "Econ",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 3.5,
+            "gpaCount": 1,
+            "satMedian": 1540,
+            "satCount": 1
+          },
+          {
+            "label": "Finance",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 4,
+            "gpaCount": 1,
+            "satMedian": null,
+            "satCount": 0
+          },
+          {
+            "label": "Mathematics, Physics",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": 4,
+            "gpaCount": 1,
+            "satMedian": 1550,
+            "satCount": 1
+          },
+          {
+            "label": "Statistics",
+            "count": 1,
+            "complete": 1,
+            "recorded": 0,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1580,
+            "satCount": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query": "?year=2026&term=F&major=Aerospace%20Engineering",
+    "status": 200,
+    "expected": 200,
+    "body": {
+      "generatedAt": "2026-11-30T01:18:51.402Z",
+      "filters": {
+        "year": "2026",
+        "term": "F",
+        "major": "Aerospace Engineering",
+        "decision": ""
+      },
+      "totalRecords": 20,
+      "total": 1,
+      "options": {
+        "years": [
+          {
+            "value": "2026",
+            "label": "2026"
+          }
+        ],
+        "terms": [
+          {
+            "value": "F",
+            "label": "Fall"
+          }
+        ],
+        "majors": [
+          {
+            "value": "Aerospace Engineering",
+            "label": "Aerospace Engineering"
+          },
+          {
+            "value": "Applied Math",
+            "label": "Applied Math"
+          },
+          {
+            "value": "Architecture",
+            "label": "Architecture"
+          },
+          {
+            "value": "Biochem",
+            "label": "Biochem"
+          },
+          {
+            "value": "Biochemistry, Chemistry",
+            "label": "Biochemistry, Chemistry"
+          },
+          {
+            "value": "Biology, Biochemistry",
+            "label": "Biology, Biochemistry"
+          },
+          {
+            "value": "Biomedical Engineering",
+            "label": "Biomedical Engineering"
+          },
+          {
+            "value": "Business, Economics, Computer Science",
+            "label": "Business, Economics, Computer Science"
+          },
+          {
+            "value": "Chemical engineering",
+            "label": "Chemical engineering"
+          },
+          {
+            "value": "Chemistry",
+            "label": "Chemistry"
+          },
+          {
+            "value": "Computer Engineering, Computer Science",
+            "label": "Computer Engineering, Computer Science"
+          },
+          {
+            "value": "Computer Science",
+            "label": "Computer Science"
+          },
+          {
+            "value": "Creative Writing",
+            "label": "Creative Writing"
+          },
+          {
+            "value": "CS",
+            "label": "CS"
+          },
+          {
+            "value": "Econ",
+            "label": "Econ"
+          },
+          {
+            "value": "Finance",
+            "label": "Finance"
+          },
+          {
+            "value": "Mathematics, Physics",
+            "label": "Mathematics, Physics"
+          },
+          {
+            "value": "Statistics",
+            "label": "Statistics"
+          }
+        ]
+      },
+      "complete": 1,
+      "recorded": 1,
+      "accepted": 0,
+      "withoutDecision": 0,
+      "testSubmitters": 1,
+      "decisions": [
+        {
+          "label": "Accepted",
+          "count": 0
+        },
+        {
+          "label": "Declined",
+          "count": 0
+        },
+        {
+          "label": "Waitlisted",
+          "count": 1
+        },
+        {
+          "label": "No decision recorded",
+          "count": 0
+        },
+        {
+          "label": "Other recorded decision",
+          "count": 0
+        }
+      ],
+      "completeness": [
+        {
+          "label": "Complete packets",
+          "count": 1
+        },
+        {
+          "label": "Awaiting documents",
+          "count": 0
+        },
+        {
+          "label": "Missing required fields",
+          "count": 0
+        },
+        {
+          "label": "Needs attention",
+          "count": 0
+        },
+        {
+          "label": "Not evaluated / unknown",
+          "count": 0
+        }
+      ],
+      "missingDocuments": [],
+      "missingDetailsCount": 0,
+      "academics": [
+        {
+          "key": "gpa",
+          "label": "Unweighted GPA",
+          "count": 0,
+          "missing": 1,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "< 2.0",
+              "count": 0
+            },
+            {
+              "label": "2.0–2.49",
+              "count": 0
+            },
+            {
+              "label": "2.5–2.99",
+              "count": 0
+            },
+            {
+              "label": "3.0–3.49",
+              "count": 0
+            },
+            {
+              "label": "3.5–4.0",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "sat",
+          "label": "SAT",
+          "count": 1,
+          "missing": 0,
+          "mean": 1510,
+          "median": 1510,
+          "q1": 1510,
+          "q3": 1510,
+          "histogram": [
+            {
+              "label": "400–799",
+              "count": 0
+            },
+            {
+              "label": "800–999",
+              "count": 0
+            },
+            {
+              "label": "1000–1199",
+              "count": 0
+            },
+            {
+              "label": "1200–1399",
+              "count": 0
+            },
+            {
+              "label": "1400–1600",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "key": "act",
+          "label": "ACT",
+          "count": 0,
+          "missing": 1,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "1–15",
+              "count": 0
+            },
+            {
+              "label": "16–20",
+              "count": 0
+            },
+            {
+              "label": "21–25",
+              "count": 0
+            },
+            {
+              "label": "26–30",
+              "count": 0
+            },
+            {
+              "label": "31–36",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "ap",
+          "label": "AP courses",
+          "count": 1,
+          "missing": 0,
+          "mean": 3,
+          "median": 3,
+          "q1": 3,
+          "q3": 3,
+          "histogram": [
+            {
+              "label": "0",
+              "count": 0
+            },
+            {
+              "label": "1–3",
+              "count": 1
+            },
+            {
+              "label": "4–6",
+              "count": 0
+            },
+            {
+              "label": "7–9",
+              "count": 0
+            },
+            {
+              "label": "10+",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "ib",
+          "label": "IB courses",
+          "count": 0,
+          "missing": 1,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "0",
+              "count": 0
+            },
+            {
+              "label": "1–3",
+              "count": 0
+            },
+            {
+              "label": "4–6",
+              "count": 0
+            },
+            {
+              "label": "7–9",
+              "count": 0
+            },
+            {
+              "label": "10+",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "weighted",
+          "label": "Weighted GPA",
+          "count": 1,
+          "missing": 0,
+          "mean": 99.999,
+          "median": 99.999,
+          "q1": 99.999,
+          "q3": 99.999,
+          "histogram": []
+        }
+      ],
+      "coverage": [
+        {
+          "label": "Unweighted GPA",
+          "count": 0
+        },
+        {
+          "label": "SAT",
+          "count": 1
+        },
+        {
+          "label": "ACT",
+          "count": 0
+        },
+        {
+          "label": "AP courses",
+          "count": 1
+        },
+        {
+          "label": "IB courses",
+          "count": 0
+        },
+        {
+          "label": "Weighted GPA",
+          "count": 1
+        },
+        {
+          "label": "Gender",
+          "count": 1
+        },
+        {
+          "label": "Ethnicity",
+          "count": 1
+        },
+        {
+          "label": "Country",
+          "count": 1
+        },
+        {
+          "label": "Region",
+          "count": 1
+        }
+      ],
+      "programs": [
+        {
+          "label": "Aerospace Engineering",
+          "count": 1
+        }
+      ],
+      "genders": [
+        {
+          "label": "Female",
+          "count": 1
+        }
+      ],
+      "ethnicities": [
+        {
+          "label": "Latina",
+          "count": 1
+        }
+      ],
+      "countries": [
+        {
+          "label": "USA",
+          "count": 1
+        }
+      ],
+      "regions": [
+        {
+          "label": "Southeast",
+          "count": 1
+        }
+      ],
+      "schools": 1,
+      "trend": [
+        {
+          "label": "2026-04",
+          "count": 1
+        }
+      ],
+      "trendUndated": 0,
+      "cohorts": {
+        "cycle": [
+          {
+            "label": "2026 · Fall",
+            "count": 1,
+            "complete": 1,
+            "recorded": 1,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1510,
+            "satCount": 1
+          }
+        ],
+        "program": [
+          {
+            "label": "Aerospace Engineering",
+            "count": 1,
+            "complete": 1,
+            "recorded": 1,
+            "accepted": 0,
+            "gpaMedian": null,
+            "gpaCount": 0,
+            "satMedian": 1510,
+            "satCount": 1
+          }
+        ]
+      }
+    }
+  },
+  {
+    "query": "?year=1999",
+    "status": 200,
+    "expected": 200,
+    "body": {
+      "generatedAt": "2026-11-30T01:18:51.410Z",
+      "filters": {
+        "year": "1999",
+        "term": "",
+        "major": "",
+        "decision": ""
+      },
+      "totalRecords": 20,
+      "total": 0,
+      "options": {
+        "years": [
+          {
+            "value": "2026",
+            "label": "2026"
+          }
+        ],
+        "terms": [
+          {
+            "value": "F",
+            "label": "Fall"
+          }
+        ],
+        "majors": [
+          {
+            "value": "Aerospace Engineering",
+            "label": "Aerospace Engineering"
+          },
+          {
+            "value": "Applied Math",
+            "label": "Applied Math"
+          },
+          {
+            "value": "Architecture",
+            "label": "Architecture"
+          },
+          {
+            "value": "Biochem",
+            "label": "Biochem"
+          },
+          {
+            "value": "Biochemistry, Chemistry",
+            "label": "Biochemistry, Chemistry"
+          },
+          {
+            "value": "Biology, Biochemistry",
+            "label": "Biology, Biochemistry"
+          },
+          {
+            "value": "Biomedical Engineering",
+            "label": "Biomedical Engineering"
+          },
+          {
+            "value": "Business, Economics, Computer Science",
+            "label": "Business, Economics, Computer Science"
+          },
+          {
+            "value": "Chemical engineering",
+            "label": "Chemical engineering"
+          },
+          {
+            "value": "Chemistry",
+            "label": "Chemistry"
+          },
+          {
+            "value": "Computer Engineering, Computer Science",
+            "label": "Computer Engineering, Computer Science"
+          },
+          {
+            "value": "Computer Science",
+            "label": "Computer Science"
+          },
+          {
+            "value": "Creative Writing",
+            "label": "Creative Writing"
+          },
+          {
+            "value": "CS",
+            "label": "CS"
+          },
+          {
+            "value": "Econ",
+            "label": "Econ"
+          },
+          {
+            "value": "Finance",
+            "label": "Finance"
+          },
+          {
+            "value": "Mathematics, Physics",
+            "label": "Mathematics, Physics"
+          },
+          {
+            "value": "Statistics",
+            "label": "Statistics"
+          }
+        ]
+      },
+      "complete": 0,
+      "recorded": 0,
+      "accepted": 0,
+      "withoutDecision": 0,
+      "testSubmitters": 0,
+      "decisions": [
+        {
+          "label": "Accepted",
+          "count": 0
+        },
+        {
+          "label": "Declined",
+          "count": 0
+        },
+        {
+          "label": "Waitlisted",
+          "count": 0
+        },
+        {
+          "label": "No decision recorded",
+          "count": 0
+        },
+        {
+          "label": "Other recorded decision",
+          "count": 0
+        }
+      ],
+      "completeness": [
+        {
+          "label": "Complete packets",
+          "count": 0
+        },
+        {
+          "label": "Awaiting documents",
+          "count": 0
+        },
+        {
+          "label": "Missing required fields",
+          "count": 0
+        },
+        {
+          "label": "Needs attention",
+          "count": 0
+        },
+        {
+          "label": "Not evaluated / unknown",
+          "count": 0
+        }
+      ],
+      "missingDocuments": [],
+      "missingDetailsCount": 0,
+      "academics": [
+        {
+          "key": "gpa",
+          "label": "Unweighted GPA",
+          "count": 0,
+          "missing": 0,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "< 2.0",
+              "count": 0
+            },
+            {
+              "label": "2.0–2.49",
+              "count": 0
+            },
+            {
+              "label": "2.5–2.99",
+              "count": 0
+            },
+            {
+              "label": "3.0–3.49",
+              "count": 0
+            },
+            {
+              "label": "3.5–4.0",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "sat",
+          "label": "SAT",
+          "count": 0,
+          "missing": 0,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "400–799",
+              "count": 0
+            },
+            {
+              "label": "800–999",
+              "count": 0
+            },
+            {
+              "label": "1000–1199",
+              "count": 0
+            },
+            {
+              "label": "1200–1399",
+              "count": 0
+            },
+            {
+              "label": "1400–1600",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "act",
+          "label": "ACT",
+          "count": 0,
+          "missing": 0,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "1–15",
+              "count": 0
+            },
+            {
+              "label": "16–20",
+              "count": 0
+            },
+            {
+              "label": "21–25",
+              "count": 0
+            },
+            {
+              "label": "26–30",
+              "count": 0
+            },
+            {
+              "label": "31–36",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "ap",
+          "label": "AP courses",
+          "count": 0,
+          "missing": 0,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "0",
+              "count": 0
+            },
+            {
+              "label": "1–3",
+              "count": 0
+            },
+            {
+              "label": "4–6",
+              "count": 0
+            },
+            {
+              "label": "7–9",
+              "count": 0
+            },
+            {
+              "label": "10+",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "ib",
+          "label": "IB courses",
+          "count": 0,
+          "missing": 0,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": [
+            {
+              "label": "0",
+              "count": 0
+            },
+            {
+              "label": "1–3",
+              "count": 0
+            },
+            {
+              "label": "4–6",
+              "count": 0
+            },
+            {
+              "label": "7–9",
+              "count": 0
+            },
+            {
+              "label": "10+",
+              "count": 0
+            }
+          ]
+        },
+        {
+          "key": "weighted",
+          "label": "Weighted GPA",
+          "count": 0,
+          "missing": 0,
+          "mean": null,
+          "median": null,
+          "q1": null,
+          "q3": null,
+          "histogram": []
+        }
+      ],
+      "coverage": [
+        {
+          "label": "Unweighted GPA",
+          "count": 0
+        },
+        {
+          "label": "SAT",
+          "count": 0
+        },
+        {
+          "label": "ACT",
+          "count": 0
+        },
+        {
+          "label": "AP courses",
+          "count": 0
+        },
+        {
+          "label": "IB courses",
+          "count": 0
+        },
+        {
+          "label": "Weighted GPA",
+          "count": 0
+        },
+        {
+          "label": "Gender",
+          "count": 0
+        },
+        {
+          "label": "Ethnicity",
+          "count": 0
+        },
+        {
+          "label": "Country",
+          "count": 0
+        },
+        {
+          "label": "Region",
+          "count": 0
+        }
+      ],
+      "programs": [],
+      "genders": [],
+      "ethnicities": [],
+      "countries": [],
+      "regions": [],
+      "schools": 0,
+      "trend": [],
+      "trendUndated": 0,
+      "cohorts": {
+        "cycle": [],
+        "program": []
+      }
+    }
+  },
+  {
+    "query": "?decision=INVALID",
+    "status": 400,
+    "expected": 400,
+    "body": {
+      "error": "Choose a valid decision filter."
+    }
+  }
+]

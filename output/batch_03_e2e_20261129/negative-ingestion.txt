@@ -1,0 +1,36 @@
+Case 3: Orphan document detected: transcript.pdf (detected_id: APP_098)
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+[UntrustedContentGuard] Corrupt or unreadable PDF stream in 'transcript.pdf': Failed to open file 'D:\\Users\\miwi\\git\\MSA8770-Fall2026\\tmp\\batch03-negative-ld99y1mi\\APP_026\\transcript.pdf' as type pdf.
+
+================================================================================
+[1mRIVERVIEW ADMISSIONS: INGESTION & COMPLETENESS GATE SUMMARY[0m
+================================================================================
+Batch Directory : D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-negative-ld99y1mi
+Timestamp       : 2026-11-30 01:11:56 UTC
+--------------------------------------------------------------------------------
+[1mTotal Processed :[0m 3
+[32m[1mValid           :[0m 0  (Application packet complete -> READY_FOR_REVIEW)
+[33m[1mAwaiting Materials:[0m 1  (Missing required documents -> Applicant Packet Update)
+[33m[1mIncomplete      :[0m 1  (Missing required fields -> Applicant Packet Update)
+[31m[1mError           :[0m 1  (Corrupted/Magic Bytes/Size -> Human Review)
+[36m[1mOrphans Recorded:[0m 1  (OrphanDocument table & MinIO 'orphans/')
+--------------------------------------------------------------------------------
+Applicant ID   | Status             | Routing Target            | Docs   | Action Details                          
+---------------+--------------------+---------------------------+--------+-----------------------------------------
+APP_024        | [33mAWAITING_MATERIALS[0m | Applicant Packet Update   | 4      | Missing: transcript                     
+APP_025        | [33mINCOMPLETE[0m         | Applicant Packet Update   | 5      | Missing: Email_Address                  
+APP_026        | [31mERROR[0m              | Human Review              | 5      | Alert: Invalid PDF magic bytes b'Synt...
+--------------------------------------------------------------------------------
+[1mAffected IDs (READY_FOR_REVIEW):[0m [36m[][0m
+[1mExported Affected IDs File     :[0m D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\affected_ids_negative.json
+================================================================================
+
+Audit log successfully written to: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\negative-ingestion-report.txt
+
+================================================================================
+[HARD STOP] Ingestion and completeness check is complete.
+[HARD STOP] Audit report generated at: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\negative-ingestion-report.txt
+[HARD STOP] Affected IDs (0) exported to: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\affected_ids_negative.json
+[HARD STOP] Pipeline execution halted prior to the summarizing agent.
+================================================================================
+

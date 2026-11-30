@@ -1,0 +1,34 @@
+{
+  "affected_ids_checkpoint_routing.json:APP_024": {
+    "event_id": "affected_ids_checkpoint_routing.json",
+    "app_id": "APP_024",
+    "status": "WAITING_FOR_MATERIALS",
+    "attempts": 0,
+    "updated_at": "2026-11-30T01:26:57.364746+00:00",
+    "error": null
+  },
+  "affected_ids_checkpoint_routing.json:APP_025": {
+    "event_id": "affected_ids_checkpoint_routing.json",
+    "app_id": "APP_025",
+    "status": "WAITING_FOR_MATERIALS",
+    "attempts": 0,
+    "updated_at": "2026-11-30T01:26:57.386368+00:00",
+    "error": null
+  },
+  "affected_ids_checkpoint_routing.json:APP_026": {
+    "event_id": "affected_ids_checkpoint_routing.json",
+    "app_id": "APP_026",
+    "status": "ESCALATED",
+    "attempts": 0,
+    "updated_at": "2026-11-30T01:26:57.418167+00:00",
+    "error": "Unexpected applicant status: ERROR"
+  },
+  "affected_ids_checkpoint_routing.json:APP_099": {
+    "event_id": "affected_ids_checkpoint_routing.json",
+    "app_id": "APP_099",
+    "status": "ESCALATED",
+    "attempts": 0,
+    "updated_at": "2026-11-30T01:26:57.446878+00:00",
+    "error": "Applicant not found"
+  }
+}

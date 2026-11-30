@@ -1,0 +1,37 @@
+✔ permissions match every cell in the supplied role matrix (2.7533ms)
+✔ login preserves applicant query parameters and rejects external or recursive redirects (0.4313ms)
+✔ passwords use salted hashes and sessions use unpredictable opaque tokens (395.9109ms)
+✔ session lookup uses a hashed token and checks active account, expiry and role (53.9773ms)
+✔ API authentication fails closed, distinguishes 401/403, and rejects cross-origin writes (50.8412ms)
+✔ every existing data handler checks permission before touching applicant data or upstream services (505.9756ms)
+✔ protected page routing preserves the destination and denies the wrong role (7.2837ms)
+✔ review audit events identify the authenticated user instead of accepting a submitted actor (17.6515ms)
+✔ a new selection never accepts the previous dossier or a mismatched run (1.8779ms)
+✔ an empty applicant list differs from an unreadable or failed response (9.5565ms)
+✔ validation is unknown without an explicit successful run and failed states take precedence (0.4186ms)
+✔ section counts use final attempts and do not count missing errors as passed (0.5693ms)
+✔ saved dossier markup never claims Complete merely because a dossier exists (100.1883ms)
+✔ unavailable decision counts stay unknown while true zero remains zero (0.3046ms)
+✔ batch states distinguish no recorded run, completion, other statuses, and bad data (0.8192ms)
+✔ JSON requests preserve service errors and reject unreadable responses (89.4194ms)
+✔ cancelling a superseded request aborts the underlying fetch (1.4934ms)
+✔ decision SQL counts recorded decisions outside the pending queue (315.9294ms)
+✔ student missing material is not an IT incident (1.2999ms)
+✔ technical errors and orphan intake remain available to IT (0.2098ms)
+✔ unknown workflow status is not automatically a technical error (0.2135ms)
+✔ all applicant records contribute, independent of dossier or decision availability (56.3603ms)
+✔ academic values preserve real zeros, reject invalid scores, and calculate interpolated percentiles (74.4404ms)
+✔ cohort filters apply to every chart and comparison while options retain the full pool (2.9218ms)
+✔ application trends use valid source dates, preserve empty months, and exclude import times (1.1508ms)
+✔ filter parsing and CSV export handle hostile text without exposing source applicant fields (3.1102ms)
+✔ statistics endpoint validates first, returns aggregate-only results, and distinguishes outages (258.6574ms)
+✔ populated charts render accessible values, unknown categories, sample sizes, and useful links (476.6516ms)
+✔ real statistics SQL uses the latest manifest per applicant without multiplying pool counts (172.7798ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2181.4314

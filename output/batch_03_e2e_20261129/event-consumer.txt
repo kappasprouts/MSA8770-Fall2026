@@ -1,0 +1,818 @@
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_021']
+
+========================================
+PROCESSING APP_021
+========================================
+[1] Applicant APP_021, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           1 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (3 page image(s)) ... 80.4s, 714 tokens  ✓
+    [1/2] engagement (2 page image(s)) ... 52.6s, 736 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 74.5s, 1014 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 46.6s, 702 tokens  ✓
+    [1/2] policy (text only) .... 105.1s, 990 tokens  ✓
+    [1/2] synthesis (text only) ... 102.6s, 921 tokens  ✓
+[6] ✓ All sections passed validation (93 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_021_dossier.json
+    Total time 462.8s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_021    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_021: COMPLETED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_022']
+
+========================================
+PROCESSING APP_022
+========================================
+[1] Applicant APP_022, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           1 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (3 page image(s)) ... 79.3s, 857 tokens  ✗ 8 problem(s)
+          - output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+    [2/2] academic (3 page image(s)) ... 62.2s, 729 tokens  ✗ 8 problem(s)
+          - output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+    [1/2] engagement (2 page image(s)) ... 57.5s, 749 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 72.1s, 942 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 57.1s, 686 tokens  ✓
+[6] ✗ Section(s) failed validation twice: academic → human review
+[8] Saved AI_VALIDATION_FAILED → dossier_generation_runs only, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_022_dossier.json
+    Total time 330.3s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_022    AI_VALIDATION_FAILED
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_022: ESCALATED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_023']
+
+========================================
+PROCESSING APP_023
+========================================
+[1] Applicant APP_023, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (4 page image(s)) .... 106.2s, 1062 tokens  ✓
+    [1/2] engagement (2 page image(s)) .. 38.3s, 533 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 80.0s, 1076 tokens  ✓
+    [1/2] supplement (1 page image(s)) .. 39.5s, 566 tokens  ✓
+    [1/2] policy (text only) ..... 113.0s, 1088 tokens  ✓
+    [1/2] synthesis (text only) .. 76.5s, 693 tokens  ✓
+[6] ✓ All sections passed validation (83 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_023_dossier.json
+    Total time 455.8s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_023    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_023: COMPLETED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_024']
+
+========================================
+PROCESSING APP_024
+========================================
+[1] Applicant APP_024, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (4 page image(s)) .... 107.5s, 1072 tokens  ✓
+    [1/2] engagement (2 page image(s)) ... 57.9s, 787 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 69.7s, 959 tokens  ✓
+    [1/2] supplement (1 page image(s)) .. 40.5s, 605 tokens  ✓
+    [1/2] policy (text only) ... 91.4s, 860 tokens  ✓
+    [1/2] synthesis (text only) ... 75.5s, 731 tokens  ✓
+[6] ✓ All sections passed validation (80 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_024_dossier.json
+    Total time 450.7s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_024    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_024: COMPLETED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_025']
+
+========================================
+PROCESSING APP_025
+========================================
+[1] Applicant APP_025, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           1 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (3 page image(s)) ... 75.1s, 844 tokens  ✗ 8 problem(s)
+          - output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+    [2/2] academic (3 page image(s)) ... 68.3s, 854 tokens  ✗ 8 problem(s)
+          - output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+    [1/2] engagement (2 page image(s)) .. 36.1s, 505 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 80.5s, 1123 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 52.9s, 702 tokens  ✓
+[6] ✗ Section(s) failed validation twice: academic → human review
+[8] Saved AI_VALIDATION_FAILED → dossier_generation_runs only, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_025_dossier.json
+    Total time 314.9s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_025    AI_VALIDATION_FAILED
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_025: ESCALATED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_026']
+
+========================================
+PROCESSING APP_026
+========================================
+[1] Applicant APP_026, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           1 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (3 page image(s)) ... 76.4s, 857 tokens  ✗ 3 problem(s)
+          - output: quote "Unweighted GPA 3.96" is not on CommonApp.pdf page 1.
+          - output: quote "Weighted GPA 4.5" is not on CommonApp.pdf page 1.
+          - output: quote "Rank 22/325" is not on CommonApp.pdf page 1.
+    [2/2] academic (3 page image(s)) ... 69.5s, 858 tokens  ✗ 8 problem(s)
+          - output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+          - output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.
+    [1/2] engagement (2 page image(s)) .. 48.9s, 689 tokens  ✓
+    [1/2] recommendation (2 page image(s)) ... 65.3s, 895 tokens  ✓
+    [1/2] supplement (1 page image(s)) .. 39.3s, 587 tokens  ✓
+[6] ✗ Section(s) failed validation twice: academic → human review
+[8] Saved AI_VALIDATION_FAILED → dossier_generation_runs only, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_026_dossier.json
+    Total time 301.5s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_026    AI_VALIDATION_FAILED
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_026: ESCALATED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_027']
+
+========================================
+PROCESSING APP_027
+========================================
+[1] Applicant APP_027, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           1 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (3 page image(s)) ... 76.6s, 858 tokens  ✗ 3 problem(s)
+          - output: quote "Unweighted GPA 4" is not on CommonApp.pdf page 1.
+          - output: quote "Weighted GPA 4.48" is not on CommonApp.pdf page 1.
+          - output: quote "Rank 29/362" is not on CommonApp.pdf page 1.
+    [2/2] academic (3 page image(s)) .... 76.4s, 931 tokens  ✗ 8 problem(s)
+          - output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+    [1/2] engagement (2 page image(s)) ... 50.9s, 714 tokens  ✓
+    [1/2] recommendation (2 page image(s)) ..... 87.0s, 1196 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 45.9s, 700 tokens  ✓
+[6] ✗ Section(s) failed validation twice: academic → human review
+[8] Saved AI_VALIDATION_FAILED → dossier_generation_runs only, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_027_dossier.json
+    Total time 339.0s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_027    AI_VALIDATION_FAILED
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_027: ESCALATED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_028']
+
+========================================
+PROCESSING APP_028
+========================================
+[1] Applicant APP_028, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (4 page image(s)) .. 66.9s, 656 tokens  ✓
+    [1/2] engagement (2 page image(s)) . 32.8s, 466 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 79.8s, 1106 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 45.6s, 694 tokens  ✓
+    [1/2] policy (text only) .... 96.4s, 942 tokens  ✓
+    [1/2] synthesis (text only) .. 61.7s, 542 tokens  ✓
+[6] ✓ All sections passed validation (70 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_028_dossier.json
+    Total time 385.4s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_028    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_028: COMPLETED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_029']
+
+========================================
+PROCESSING APP_029
+========================================
+[1] Applicant APP_029, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            3 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (5 page image(s)) ..... 140.9s, 1290 tokens  ✓
+    [1/2] engagement (3 page image(s)) .. 47.8s, 601 tokens  ✓
+    [1/2] recommendation (2 page image(s)) ...... 109.9s, 1482 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 46.0s, 685 tokens  ✓
+    [1/2] policy (text only) .... 122.5s, 1061 tokens  ✓
+    [1/2] synthesis (text only) ... 85.0s, 730 tokens  ✓
+[6] ✓ All sections passed validation (96 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_029_dossier.json
+    Total time 554.4s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_029    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_029: COMPLETED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_030']
+
+========================================
+PROCESSING APP_030
+========================================
+[1] Applicant APP_030, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (4 page image(s)) .... 104.4s, 1058 tokens  ✗ 3 problem(s)
+          - output: quote "Unweighted GPA 96.35" is not on CommonApp.pdf page 1.
+          - output: quote "Weighted GPA 99.28" is not on CommonApp.pdf page 1.
+          - output: quote "Rank 15/473" is not on CommonApp.pdf page 1.
+    [2/2] academic (4 page image(s)) .... 91.7s, 1012 tokens  ✗ 8 problem(s)
+          - output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+          - output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.
+    [1/2] engagement (2 page image(s)) ... 56.6s, 794 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 79.5s, 1097 tokens  ✓
+    [1/2] supplement (1 page image(s)) .. 39.7s, 603 tokens  ✓
+[6] ✗ Section(s) failed validation twice: academic → human review
+[8] Saved AI_VALIDATION_FAILED → dossier_generation_runs only, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_030_dossier.json
+    Total time 374.1s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_030    AI_VALIDATION_FAILED
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_030: ESCALATED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_031']
+
+========================================
+PROCESSING APP_031
+========================================
+[1] Applicant APP_031, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (4 page image(s)) .... 93.3s, 944 tokens  ✗ 3 problem(s)
+          - output: quote "Unweighted GPA 3.85" is not on CommonApp.pdf page 1.
+          - output: quote "Weighted GPA 4.25" is not on CommonApp.pdf page 1.
+          - output: quote "Rank 22/510" is not on CommonApp.pdf page 1.
+    [2/2] academic (4 page image(s)) .... 87.3s, 981 tokens  ✗ 8 problem(s)
+          - output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+    [1/2] engagement (2 page image(s)) . 31.8s, 447 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 77.0s, 1040 tokens  ✓
+    [1/2] supplement (1 page image(s)) .. 43.2s, 662 tokens  ✓
+[6] ✗ Section(s) failed validation twice: academic → human review
+[8] Saved AI_VALIDATION_FAILED → dossier_generation_runs only, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_031_dossier.json
+    Total time 334.9s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_031    AI_VALIDATION_FAILED
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_031: ESCALATED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_032']
+
+========================================
+PROCESSING APP_032
+========================================
+[1] Applicant APP_032, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (4 page image(s)) .... 101.6s, 1040 tokens  ✓
+    [1/2] engagement (2 page image(s)) .. 48.0s, 676 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 69.7s, 957 tokens  ✓
+    [1/2] supplement (1 page image(s)) .. 39.9s, 597 tokens  ✓
+    [1/2] policy (text only) .... 101.0s, 972 tokens  ✓
+    [1/2] synthesis (text only) .. 64.7s, 617 tokens  ✓
+[6] ✓ All sections passed validation (65 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_032_dossier.json
+    Total time 427.1s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_032    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_032: COMPLETED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_033']
+
+========================================
+PROCESSING APP_033
+========================================
+[1] Applicant APP_033, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            3 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (5 page image(s)) .... 123.7s, 1133 tokens  ✗ 3 problem(s)
+          - output: quote "Unweighted GPA 3.76" is not on CommonApp.pdf page 1.
+          - output: quote "Weighted GPA 5.01" is not on CommonApp.pdf page 1.
+          - output: quote "Rank 33/336" is not on CommonApp.pdf page 1.
+    [2/2] academic (5 page image(s)) ..... 119.9s, 1189 tokens  ✗ 3 problem(s)
+          - output: quote "Unweighted GPA 3.76" is not on CommonApp.pdf page 1.
+          - output: quote "Weighted GPA 5.01" is not on CommonApp.pdf page 1.
+          - output: quote "Rank 33/336" is not on CommonApp.pdf page 1.
+    [1/2] engagement (3 page image(s)) ... 69.3s, 876 tokens  ✓
+    [1/2] recommendation (2 page image(s)) ... 62.0s, 851 tokens  ✓
+    [1/2] supplement (1 page image(s)) .. 42.4s, 641 tokens  ✓
+[6] ✗ Section(s) failed validation twice: academic → human review
+[8] Saved AI_VALIDATION_FAILED → dossier_generation_runs only, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_033_dossier.json
+    Total time 419.6s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_033    AI_VALIDATION_FAILED
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_033: ESCALATED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_034']
+
+========================================
+PROCESSING APP_034
+========================================
+[1] Applicant APP_034, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (4 page image(s)) .... 99.0s, 1008 tokens  ✓
+    [1/2] engagement (2 page image(s)) ... 53.2s, 745 tokens  ✓
+    [1/2] recommendation (2 page image(s)) ..... 84.0s, 1153 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 45.9s, 687 tokens  ✓
+    [1/2] policy (text only) ..... 121.7s, 1113 tokens  ✓
+    [1/2] synthesis (text only) .... 115.6s, 1003 tokens  ✓
+[6] ✓ All sections passed validation (109 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_034_dossier.json
+    Total time 521.6s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_034    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_034: COMPLETED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_035']
+
+========================================
+PROCESSING APP_035
+========================================
+[1] Applicant APP_035, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            3 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (5 page image(s)) .... 112.8s, 1034 tokens  ✓
+    [1/2] engagement (3 page image(s)) ... 71.7s, 897 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 66.6s, 913 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 48.7s, 729 tokens  ✓
+    [1/2] policy (text only) .... 101.5s, 937 tokens  ✓
+    [1/2] synthesis (text only) ... 96.0s, 895 tokens  ✓
+[6] ✓ All sections passed validation (84 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_035_dossier.json
+    Total time 499.5s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_035    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_035: COMPLETED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_036']
+
+========================================
+PROCESSING APP_036
+========================================
+[1] Applicant APP_036, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           1 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (3 page image(s)) .. 61.4s, 682 tokens  ✗ 3 problem(s)
+          - output: quote "Weighted GPA 4.1" is not on CommonApp.pdf page 1.
+          - output: quote "Unweighted GPA 3.5" is not on CommonApp.pdf page 1.
+          - output: quote "Rank 99/527" is not on CommonApp.pdf page 1.
+    [2/2] academic (3 page image(s)) .. 54.0s, 676 tokens  ✗ 8 problem(s)
+          - output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.
+          - output: cites Common Application.pdf page 2, which was not provided.
+          - output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.
+    [1/2] engagement (2 page image(s)) .. 39.9s, 558 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 66.8s, 915 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 47.3s, 704 tokens  ✓
+[6] ✗ Section(s) failed validation twice: academic → human review
+[8] Saved AI_VALIDATION_FAILED → dossier_generation_runs only, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_036_dossier.json
+    Total time 271.4s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_036    AI_VALIDATION_FAILED
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_036: ESCALATED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_037']
+
+========================================
+PROCESSING APP_037
+========================================
+[1] Applicant APP_037, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            3 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (5 page image(s)) .... 115.9s, 1065 tokens  ✓
+    [1/2] engagement (3 page image(s)) ... 67.7s, 845 tokens  ✓
+    [1/2] recommendation (2 page image(s)) ... 64.1s, 871 tokens  ✓
+    [1/2] supplement (1 page image(s)) .. 43.3s, 653 tokens  ✓
+    [1/2] policy (text only) .... 98.1s, 911 tokens  ✓
+    [1/2] synthesis (text only) ... 86.0s, 821 tokens  ✓
+[6] ✓ All sections passed validation (81 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_037_dossier.json
+    Total time 477.3s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_037    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_037: COMPLETED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_038']
+
+========================================
+PROCESSING APP_038
+========================================
+[1] Applicant APP_038, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           1 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (3 page image(s)) ... 64.7s, 713 tokens  ✗ 8 problem(s)
+          - output: cites Richmond High School Academic Transcript page 1, which was not provided.
+          - output: cites Richmond High School Academic Transcript page 1, which was not provided.
+          - output: cites Richmond High School Academic Transcript page 1, which was not provided.
+          - output: cites Education and enrollment page 2, which was not provided.
+          - output: cites Richmond High School Academic Transcript page 1, which was not provided.
+    [2/2] academic (3 page image(s)) ... 59.6s, 739 tokens  ✗ 8 problem(s)
+          - output: cites Richmond High School Academic Transcript page 1, which was not provided.
+          - output: cites Richmond High School Academic Transcript page 1, which was not provided.
+          - output: cites Richmond High School Academic Transcript page 1, which was not provided.
+          - output: cites Education and enrollment page 2, which was not provided.
+          - output: cites Richmond High School Academic Transcript page 1, which was not provided.
+    [1/2] engagement (2 page image(s)) ... 50.2s, 707 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 77.0s, 1060 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 46.9s, 716 tokens  ✓
+[6] ✗ Section(s) failed validation twice: academic → human review
+[8] Saved AI_VALIDATION_FAILED → dossier_generation_runs only, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_038_dossier.json
+    Total time 300.3s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_038    AI_VALIDATION_FAILED
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_038: ESCALATED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_039']
+
+========================================
+PROCESSING APP_039
+========================================
+[1] Applicant APP_039, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           1 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (3 page image(s)) .... 89.6s, 1005 tokens  ✓
+    [1/2] engagement (2 page image(s)) .... 69.9s, 965 tokens  ✓
+    [1/2] recommendation (2 page image(s)) ... 64.9s, 879 tokens  ✓
+    [1/2] supplement (1 page image(s)) ... 47.2s, 702 tokens  ✓
+    [1/2] policy (text only) ... 89.2s, 818 tokens  ✓
+    [1/2] synthesis (text only) ... 90.8s, 874 tokens  ✓
+[6] ✓ All sections passed validation (77 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_039_dossier.json
+    Total time 453.6s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_039    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_039: COMPLETED
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_040']
+
+========================================
+PROCESSING APP_040
+========================================
+[1] Applicant APP_040, status READY_FOR_REVIEW
+[2] 5 documents: 5 for the model, 0 withheld
+[3] Rendering pages at 1.5x (memory only)
+    ✓ CommonApp.pdf                            2 page(s)
+    ✓ letter_rec1.pdf                          1 page(s)
+    ✓ letter_rec2.pdf                          1 page(s)
+    ✓ supplement.pdf                           1 page(s)
+    ✓ transcript.pdf                           2 page(s)
+[4] RAG: retrieved 9 policies: POL-001, POL-003, POL-006, POL-007, POL-009, POL-012, POL-013, POL-014, POL-015
+[5] qwen3-vl:8b-instruct: one call per section (each validated, retried once if needed)
+    [1/2] academic (4 page image(s)) .... 100.4s, 1012 tokens  ✓
+    [1/2] engagement (2 page image(s)) .. 41.2s, 569 tokens  ✓
+    [1/2] recommendation (2 page image(s)) .... 73.3s, 993 tokens  ✓
+    [1/2] supplement (1 page image(s)) .. 35.8s, 533 tokens  ✓
+    [1/2] policy (text only) ... 88.5s, 852 tokens  ✓
+    [1/2] synthesis (text only) ... 86.2s, 856 tokens  ✓
+[6] ✓ All sections passed validation (75 citations checked)
+[7] Dossier assembled: 0 review note(s)
+[8] Saved DOSSIER_READY → applicant_dossier + dossier_generation_runs, D:\Users\miwi\git\MSA8770-Fall2026\output\ai_agent\APP_040_dossier.json
+    Total time 427.7s
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_040    DOSSIER_READY
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.
+APP_040: COMPLETED

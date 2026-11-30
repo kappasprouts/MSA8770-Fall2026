@@ -1,0 +1,9 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+Traceback (most recent call last):
+  File "D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\probe_model_inputs.py", line 34, in <module>
+    main()
+    ~~~~^^
+  File "D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\probe_model_inputs.py", line 30, in main
+    assert all(not scan["common_app_birth_label_after"] and not scan["common_app_hooks_label_after"] for scan in scans)
+           ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError

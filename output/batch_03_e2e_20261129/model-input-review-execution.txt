@@ -1,0 +1,9 @@
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+Traceback (most recent call last):
+  File "D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\probe_model_inputs.py", line 38, in <module>
+    main()
+    ~~~~^^
+  File "D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\probe_model_inputs.py", line 34, in main
+    assert not affected, f"Restricted field labels remain on model-bound pages for {len(affected)} of {len(scans)} CommonApp PDFs"
+           ^^^^^^^^^^^^
+AssertionError: Restricted field labels remain on model-bound pages for 20 of 20 CommonApp PDFs

@@ -1,0 +1,720 @@
+{
+  "app_id": "APP_039",
+  "citations": [
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4.3",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.65",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1480",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Applied Math",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "High School Albany High School",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Admission Year 2026",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP English Language B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Biology B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Library volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Debate team member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Yearbook photographer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Youth orchestra musician",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Peer math tutor",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Community garden volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Animal shelter volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Drama club performer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Coding club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Chess club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School music achievement award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "District art competition finalist",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Community service recognition",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The academic record reports an unweighted GPA of 4.3 and a weighted GPA of 4.65, with class rank reported as 23/406.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The applicant has identified Applied Math as an intended area of study.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Reported recognitions include School music achievement award, District art competition finalist, Community service recognition.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "In advising conversations, Blair has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Blair offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Blair learned to describe the method step by step and respond to questions about its limits.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The stated interest in Applied Math offers a direction for further exploration.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I value this combination of persistence and openness in students entering college.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Applied mathematics interests me because formulating a problem is part of solving it.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Applied Math.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Library volunteer, Debate team member, Yearbook photographer, Youth orchestra musician, Peer math tutor, Community garden volunteer, Animal shelter volunteer, Drama club performer, Coding club member, Chess club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "School music achievement award, District art competition finalist, Community service recognition",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Not reported",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4.3",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.65",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The academic record reports an unweighted GPA of 4.3 and a weighted GPA of 4.65, with class rank reported as 23/406.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1480",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP English Language B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "strengths",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Biology B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Blair offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Applied Math",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Applied mathematics interests me because formulating a problem is part of solving it.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Blair learned to describe the method step by step and respond to questions about its limits.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Library volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Debate team member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Peer math tutor",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Community garden volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4.3",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.65",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The academic record reports an unweighted GPA of 4.3 and a weighted GPA of 4.65, with class rank reported as 23/406.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1480",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP English Language B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Biology B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Blair offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Applied Math",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Applied mathematics interests me because formulating a problem is part of solving it.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Applied Math.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Library volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Debate team member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Peer math tutor",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Community garden volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Library volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Community garden volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Community service recognition",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Blair offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Blair learned to describe the method step by step and respond to questions about its limits.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School music achievement award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "District art competition finalist",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Community service recognition",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    }
+  ],
+  "gpa_source_snippets": [
+    {
+      "file": "CommonApp.pdf",
+      "page": 2,
+      "source": "Unweighted GPA 4.3"
+    },
+    {
+      "file": "CommonApp.pdf",
+      "page": 2,
+      "source": "Weighted GPA 4.65"
+    }
+  ],
+  "dossier_academic_facts": {
+    "unweighted_gpa": 4.3,
+    "weighted_gpa": 4.65,
+    "class_rank": "23/406",
+    "sat_superscore": 1480,
+    "act_superscore": null,
+    "intended_major": "Applied Math",
+    "high_school": "Albany High School",
+    "expected_graduation": "2026"
+  }
+}

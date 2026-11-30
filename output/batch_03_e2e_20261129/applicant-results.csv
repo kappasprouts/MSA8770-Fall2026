@@ -1,0 +1,21 @@
+applicant,checkpoint,consumer_attempts,agent_status,validation_passed,seconds,citations,quote_matches_original,missing_source_pages,text_verified_quotes_missing_from_original,failed_sections,failure_categories,snapshot,gpa_fields_compared,gpa_numeric_mismatches,unweighted_gpa,source_unweighted_gpa,weighted_gpa,source_weighted_gpa
+APP_021,COMPLETED,1,DOSSIER_READY,True,462.8,93,87,0,0,,,dossiers/APP_021_dossier.json,2,0,98,98,100,100
+APP_022,ESCALATED,1,AI_VALIDATION_FAILED,False,330.3,,,,,academic,unknown citation file or page,dossiers/APP_022_dossier.json,0,0,,,,
+APP_023,COMPLETED,1,DOSSIER_READY,True,455.8,83,68,0,0,,,dossiers/APP_023_dossier.json,2,0,4,4,4.7,4.7
+APP_024,COMPLETED,1,DOSSIER_READY,True,450.7,80,72,0,0,,,dossiers/APP_024_dossier.json,2,0,3.98,3.98,4.48,4.48
+APP_025,ESCALATED,1,AI_VALIDATION_FAILED,False,314.9,,,,,academic,unknown citation file or page,dossiers/APP_025_dossier.json,0,0,,,,
+APP_026,ESCALATED,1,AI_VALIDATION_FAILED,False,301.5,,,,,academic,unknown citation file or page,dossiers/APP_026_dossier.json,0,0,,,,
+APP_027,ESCALATED,1,AI_VALIDATION_FAILED,False,339.0,,,,,academic,unknown citation file or page,dossiers/APP_027_dossier.json,0,0,,,,
+APP_028,COMPLETED,1,DOSSIER_READY,True,385.4,70,61,0,0,,,dossiers/APP_028_dossier.json,2,0,3.98,3.98,4.2,4.2
+APP_029,COMPLETED,1,DOSSIER_READY,True,554.4,96,82,0,0,,,dossiers/APP_029_dossier.json,2,0,4,4,5.19,5.19
+APP_030,ESCALATED,1,AI_VALIDATION_FAILED,False,374.1,,,,,academic,unknown citation file or page,dossiers/APP_030_dossier.json,0,0,,,,
+APP_031,ESCALATED,1,AI_VALIDATION_FAILED,False,334.9,,,,,academic,unknown citation file or page,dossiers/APP_031_dossier.json,0,0,,,,
+APP_032,COMPLETED,1,DOSSIER_READY,True,427.1,65,59,0,0,,,dossiers/APP_032_dossier.json,2,0,4,4,4.36,4.36
+APP_033,ESCALATED,1,AI_VALIDATION_FAILED,False,419.6,,,,,academic,citation quote missing from stated page,dossiers/APP_033_dossier.json,0,0,,,,
+APP_034,COMPLETED,1,DOSSIER_READY,True,521.6,109,101,0,0,,,dossiers/APP_034_dossier.json,2,0,3.95,3.95,4.39,4.39
+APP_035,COMPLETED,1,DOSSIER_READY,True,499.5,84,71,0,0,,,dossiers/APP_035_dossier.json,2,0,4,4,4.86,4.86
+APP_036,ESCALATED,1,AI_VALIDATION_FAILED,False,271.4,,,,,academic,unknown citation file or page,dossiers/APP_036_dossier.json,0,0,,,,
+APP_037,COMPLETED,1,DOSSIER_READY,True,477.3,81,74,0,0,,,dossiers/APP_037_dossier.json,2,0,3.97,3.97,3.97,3.97
+APP_038,ESCALATED,1,AI_VALIDATION_FAILED,False,300.3,,,,,academic,unknown citation file or page,dossiers/APP_038_dossier.json,0,0,,,,
+APP_039,COMPLETED,1,DOSSIER_READY,True,453.6,77,71,0,0,,,dossiers/APP_039_dossier.json,2,0,4.3,4.3,4.65,4.65
+APP_040,COMPLETED,1,DOSSIER_READY,True,427.7,75,64,0,0,,,dossiers/APP_040_dossier.json,2,0,3.94,3.94,4.76,4.76

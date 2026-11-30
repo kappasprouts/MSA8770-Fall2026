@@ -1,0 +1,566 @@
+{
+  "run": {
+    "app_id": "APP_025",
+    "documents_sent": {
+      "CommonApp.pdf": [
+        1,
+        2
+      ],
+      "letter_rec1.pdf": [
+        1
+      ],
+      "letter_rec2.pdf": [
+        1
+      ],
+      "supplement.pdf": [
+        1
+      ],
+      "transcript.pdf": [
+        1
+      ]
+    },
+    "documents_withheld": {},
+    "policies_retrieved": [
+      {
+        "policy_id": "POL-001",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.662,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-003",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.674,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-006",
+        "title": "Standardized Testing Distributions",
+        "similarity": 0.726,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-007",
+        "title": "The Academic Index (AI) Formula",
+        "similarity": 0.652,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-009",
+        "title": "Extracurricular Impact Tiers",
+        "similarity": 0.608,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-012",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.624,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-013",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.658,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-014",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.609,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-015",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.575,
+        "query": "holistic academic review institutional contribution"
+      }
+    ],
+    "attempts": 5,
+    "runtime_seconds": 314.9,
+    "validation": {
+      "passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "load_problems": [],
+      "calls": [
+        {
+          "section": "academic",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 3958,
+            "output_tokens": 844,
+            "seconds": 75.1
+          },
+          "errors": [
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided."
+          ]
+        },
+        {
+          "section": "academic",
+          "attempt": 2,
+          "usage": {
+            "prompt_tokens": 4164,
+            "output_tokens": 854,
+            "seconds": 68.3
+          },
+          "errors": [
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided."
+          ]
+        },
+        {
+          "section": "engagement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2803,
+            "output_tokens": 505,
+            "seconds": 36.1
+          },
+          "errors": []
+        },
+        {
+          "section": "recommendation",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2612,
+            "output_tokens": 1123,
+            "seconds": 80.5
+          },
+          "errors": []
+        },
+        {
+          "section": "supplement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 1469,
+            "output_tokens": 702,
+            "seconds": 52.9
+          },
+          "errors": []
+        }
+      ]
+    },
+    "run_status": "AI_VALIDATION_FAILED",
+    "failed_output": {
+      "completed_sections": {
+        "engagement": {
+          "activities": [
+            {
+              "activity": "Environmental club volunteer",
+              "role_and_description": "Environmental club volunteer",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Debate team member",
+              "role_and_description": "Debate team member",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Yearbook photographer",
+              "role_and_description": "Yearbook photographer",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            }
+          ],
+          "awards": [
+            "Student journalism recognition",
+            "School music achievement award",
+            "Regional debate tournament finalist",
+            "School leadership award"
+          ],
+          "summary": "The applicant is involved in three documented activities: Environmental club volunteer, Debate team member, and Yearbook photographer. The applicant has received four awards: Student journalism recognition, School music achievement award, Regional debate tournament finalist, and School leadership award.",
+          "leadership_service_employment": "",
+          "themes": [],
+          "assessment": "The applicant has documented involvement in extracurricular activities including environmental volunteering, debate, and yearbook photography. The applicant has also received multiple awards, including recognition for journalism, music, debate, and leadership.",
+          "notes": [],
+          "evidence": [
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Environmental club volunteer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Debate team member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Yearbook photographer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Student journalism recognition",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "School music achievement award",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Regional debate tournament finalist",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "School leadership award",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "recommendation": {
+          "recommenders": [
+            {
+              "name": "Sydney Reed",
+              "role": "School counselor",
+              "document": "letter_rec1.pdf",
+              "relationship": "I write in my capacity as school counselor.",
+              "key_observations": [
+                "The academic record reports an unweighted GPA of 3.9 and a weighted GPA of 4.53, with class rank reported as 16/288.",
+                "The applicant has identified Creative Writing as an intended area of study.",
+                "Casey has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+                "Reported recognitions include Student journalism recognition, School music achievement award, Regional debate tournament finalist, School leadership award.",
+                "I recommend Casey Rivera for thoughtful consideration.",
+                "I believe an environment with constructive feedback and challenging questions would support continued growth."
+              ]
+            },
+            {
+              "name": "Quinn Taylor",
+              "role": "Academic teacher",
+              "document": "letter_rec2.pdf",
+              "relationship": "I write in my capacity as academic teacher.",
+              "key_observations": [
+                "Casey offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+                "The student is still developing concision, but treats feedback as something to use.",
+                "The stated interest in Creative Writing offers a direction for further exploration.",
+                "I would encourage coursework that demands careful reasoning, clear communication, and collaboration.",
+                "I recommend Casey Rivera for thoughtful consideration.",
+                "I believe an environment with constructive feedback and challenging questions would support continued growth."
+              ]
+            }
+          ],
+          "summary": "Both recommenders, a school counselor and an academic teacher, recommend Casey Rivera for undergraduate consideration. They highlight Casey's academic record (unweighted GPA 3.9, weighted GPA 4.53, class rank 16/288), interest in Creative Writing, and various recognitions including journalism, music, debate, and leadership awards. The counselor notes Casey's curiosity about connecting academic interests with teamwork, while the teacher observes Casey's willingness to revise arguments and treat feedback constructively. Both recommend an environment with constructive feedback and challenging questions to support continued growth.",
+          "common_themes": [
+            "Academic performance (GPA and class rank)",
+            "Interest in Creative Writing",
+            "Willingness to revise and accept feedback",
+            "Positive attitude toward collaboration and learning",
+            "Recommendation for thoughtful consideration",
+            "Belief in the value of constructive feedback and challenging questions"
+          ],
+          "strengths_identified": [
+            "Strong academic record with high GPA and class rank",
+            "Interest in Creative Writing as an intended area of study",
+            "Curiosity about connecting academic interests with teamwork",
+            "Willingness to revise arguments in response to feedback",
+            "Ability to present solutions step by step and respond to questions",
+            "Treats feedback as something to use",
+            "Recognitions in journalism, music, debate, and leadership",
+            "Positive attitude toward collaboration and learning"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The academic record reports an unweighted GPA of 3.9 and a weighted GPA of 4.53, with class rank reported as 16/288.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The applicant has identified Creative Writing as an intended area of study.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "Reported recognitions include Student journalism recognition, School music achievement award, Regional debate tournament finalist, School leadership award.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "I recommend Casey Rivera for thoughtful consideration.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "Casey offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The student is still developing concision, but treats feedback as something to use.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The stated interest in Creative Writing offers a direction for further exploration.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I recommend Casey Rivera for thoughtful consideration.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth.",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "supplement": {
+          "responses": [
+            {
+              "prompt": "Academic interests",
+              "summary": "The applicant is interested in creative writing as a practice of attention and aims to develop an imaginative yet thoughtful voice. They intend to major in Creative Writing and seek to strengthen analytical skills and connect classroom learning with collaborative projects."
+            },
+            {
+              "prompt": "Activities and engagement",
+              "summary": "The applicant is involved in environmental club volunteering, debate team membership, and yearbook photography."
+            },
+            {
+              "prompt": "Recognition",
+              "summary": "The applicant has received student journalism recognition, a school music achievement award, was a regional debate tournament finalist, and received a school leadership award."
+            },
+            {
+              "prompt": "Additional applicant context",
+              "summary": "The applicant indicates they are first generation in the US, though they state 'None' in the field."
+            },
+            {
+              "prompt": "Community contribution",
+              "summary": "The applicant hopes to contribute by listening carefully, participating consistently, and helping groups identify next steps. They also express a desire to learn from classmates with different interests and experiences."
+            }
+          ],
+          "summary": "The applicant is pursuing a major in Creative Writing with a focus on developing an imaginative yet thoughtful voice and improving analytical skills. They are engaged in extracurricular activities including environmental volunteering, debate, and yearbook photography. They have received several recognitions including journalism, music, debate, and leadership awards. They are first generation in the US and aim to contribute to community by listening, participating, and learning from diverse peers.",
+          "major_themes": [
+            "Creative Writing as a focus area",
+            "Desire to develop analytical skills and collaborative learning",
+            "Extracurricular involvement in debate, environmentalism, and yearbook",
+            "Recognition for achievements in journalism, music, debate, and leadership",
+            "First-generation status in the US",
+            "Commitment to community through listening and learning from peers"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Creative writing interests me as a practice of attention.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "My intended major is Creative Writing.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I hope to develop stronger analytical methods",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Environmental club volunteer, Debate team member, Yearbook photographer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Student journalism recognition, School music achievement award",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Regional debate tournament finalist, School leadership award",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "None (first gen in US though)",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I would contribute by listening carefully, participating consistently",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        }
+      },
+      "failed_sections": {
+        "academic": {
+          "errors": [
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided."
+          ],
+          "output": {
+            "document_facts": {
+              "unweighted_gpa": 3.9,
+              "weighted_gpa": 4.53,
+              "class_rank": "16/288",
+              "sat_superscore": 1530,
+              "act_superscore": 34,
+              "intended_major": "Creative Writing",
+              "high_school": "Austin High School",
+              "expected_graduation": "2026"
+            },
+            "ap_courses_on_transcript": [
+              {
+                "course": "AP Chemistry",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Comparative Government",
+                "grade_level": "10",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP Art History",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Psychology",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP English Language",
+                "grade_level": "10",
+                "final_grade": "B+"
+              },
+              {
+                "course": "AP Human Geography",
+                "grade_level": "10",
+                "final_grade": "A-"
+              }
+            ],
+            "ap_exam_scores": [],
+            "summary": "The applicant has a weighted GPA of 4.53 and an unweighted GPA of 3.9, ranked 16th out of 288. Their superscored SAT is 1530 and superscored ACT is 34. They are enrolled in six AP courses, all of which are listed on the transcript with grades ranging from A to B+.",
+            "course_rigor": "The applicant is enrolled in six AP courses, including AP Chemistry, AP Comparative Government, AP Art History, AP Psychology, AP English Language, and AP Human Geography, all of which are listed on the transcript with grades ranging from A to B+.",
+            "performance_patterns": "The applicant's grades are consistently strong, with most courses earning grades of A or B+. The grades are distributed across grades 9 through 12, with no significant dips in performance.",
+            "strengths": [
+              "Strong academic performance with a weighted GPA of 4.53.",
+              "High standardized test scores: SAT superscore of 1530 and ACT superscore of 34.",
+              "Enrollment in six AP courses, demonstrating advanced coursework."
+            ],
+            "concerns": [],
+            "notes": [],
+            "evidence": [
+              {
+                "document": "Austin High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Unweighted GPA 3.9"
+              },
+              {
+                "document": "Austin High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Weighted GPA 4.53"
+              },
+              {
+                "document": "Austin High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Rank 16/288"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Superscored SAT Score 1530"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Superscored ACT Score 34"
+              },
+              {
+                "document": "Austin High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP Chemistry A"
+              },
+              {
+                "document": "Austin High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP Comparative Government B+"
+              },
+              {
+                "document": "Austin High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP Art History A"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "applicant_dossier": null
+}

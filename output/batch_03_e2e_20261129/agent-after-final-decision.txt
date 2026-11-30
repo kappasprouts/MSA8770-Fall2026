@@ -1,0 +1,19 @@
+
+========================================
+EAOS SUMMARIZING AGENT (RAG + QWEN3-VL)
+========================================
+Model: qwen3-vl:8b-instruct   Embeddings: nomic-embed-text
+Applicants: ['APP_021']
+
+========================================
+PROCESSING APP_021
+========================================
+[1] Applicant APP_021, status DOSSIER_READY
+    Final decision exists. Skipping dossier generation.
+
+========================================
+BATCH SUMMARY
+========================================
+  APP_021    SKIPPED
+
+[HARD STOP] Dossiers are advisory. An admissions officer makes every decision.

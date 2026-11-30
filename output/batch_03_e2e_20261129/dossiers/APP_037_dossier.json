@@ -1,0 +1,1595 @@
+{
+  "run": {
+    "app_id": "APP_037",
+    "documents_sent": {
+      "CommonApp.pdf": [
+        1,
+        2,
+        3
+      ],
+      "letter_rec1.pdf": [
+        1
+      ],
+      "letter_rec2.pdf": [
+        1
+      ],
+      "supplement.pdf": [
+        1
+      ],
+      "transcript.pdf": [
+        1,
+        2
+      ]
+    },
+    "documents_withheld": {},
+    "policies_retrieved": [
+      {
+        "policy_id": "POL-001",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.662,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-003",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.674,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-006",
+        "title": "Standardized Testing Distributions",
+        "similarity": 0.726,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-007",
+        "title": "The Academic Index (AI) Formula",
+        "similarity": 0.652,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-009",
+        "title": "Extracurricular Impact Tiers",
+        "similarity": 0.608,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-012",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.624,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-013",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.658,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-014",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.609,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-015",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.575,
+        "query": "holistic academic review institutional contribution"
+      }
+    ],
+    "attempts": 6,
+    "runtime_seconds": 477.3,
+    "validation": {
+      "passed": true,
+      "failed_sections": {},
+      "load_problems": [],
+      "calls": [
+        {
+          "section": "academic",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 6184,
+            "output_tokens": 1065,
+            "seconds": 115.9
+          },
+          "errors": []
+        },
+        {
+          "section": "engagement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 3916,
+            "output_tokens": 845,
+            "seconds": 67.7
+          },
+          "errors": []
+        },
+        {
+          "section": "recommendation",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2612,
+            "output_tokens": 871,
+            "seconds": 64.1
+          },
+          "errors": []
+        },
+        {
+          "section": "supplement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 1469,
+            "output_tokens": 653,
+            "seconds": 43.3
+          },
+          "errors": []
+        },
+        {
+          "section": "policy",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 7041,
+            "output_tokens": 911,
+            "seconds": 98.1
+          },
+          "errors": []
+        },
+        {
+          "section": "synthesis",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 6742,
+            "output_tokens": 821,
+            "seconds": 86.0
+          },
+          "errors": []
+        }
+      ]
+    },
+    "run_status": "DOSSIER_READY"
+  },
+  "applicant_dossier": {
+    "app_id": "APP_037",
+    "applicant_demographics": {
+      "first_name": "Emerson",
+      "last_name": "Moore",
+      "name_of_hs": "Columbus High School",
+      "country": "USA",
+      "region": "Midwest",
+      "intended_major": "Architecture",
+      "admission_year": 2026,
+      "admission_term": "F"
+    },
+    "academic_profile": {
+      "document_facts": {
+        "unweighted_gpa": 3.97,
+        "weighted_gpa": 3.97,
+        "class_rank": "24/563",
+        "sat_superscore": 1520,
+        "act_superscore": 35,
+        "intended_major": "Architecture",
+        "high_school": "Columbus High School",
+        "expected_graduation": "2026"
+      },
+      "ap_courses_on_transcript": [
+        {
+          "course": "AP Environmental Science",
+          "grade_level": "10",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP World History",
+          "grade_level": "10",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP Computer Science A",
+          "grade_level": "10",
+          "final_grade": "A-"
+        },
+        {
+          "course": "AP Physics C Electricity and Magnetism",
+          "grade_level": "10",
+          "final_grade": "A-"
+        },
+        {
+          "course": "AP Macroeconomics",
+          "grade_level": "10",
+          "final_grade": "A-"
+        },
+        {
+          "course": "AP Calculus AB",
+          "grade_level": "10",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP English Language",
+          "grade_level": "11",
+          "final_grade": "A-"
+        },
+        {
+          "course": "AP English Literature",
+          "grade_level": "11",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP Biology",
+          "grade_level": "11",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP European History",
+          "grade_level": "11",
+          "final_grade": "A"
+        }
+      ],
+      "ap_exam_scores": [],
+      "summary": "The applicant has a strong academic record with a 3.97 unweighted and weighted GPA, ranked 24th out of 563 students. They are taking 10 AP courses, including AP Environmental Science, AP World History, AP Computer Science A, AP Physics C, AP Macroeconomics, AP Calculus AB, AP English Language, AP English Literature, AP Biology, and AP European History. Their standardized test scores include a superscored SAT of 1520 and a superscored ACT of 35. The transcript confirms these AP courses and grades, showing consistent high performance, with most grades being A or A-.",
+      "course_rigor": "The applicant is enrolled in a rigorous academic program, taking 10 AP courses across multiple subjects including science, mathematics, history, and language arts. The transcript confirms these courses and grades, showing consistent high performance, with most grades being A or A-.",
+      "performance_patterns": "The applicant's performance is consistently strong across all courses, with grades ranging from A to B+. The transcript shows a pattern of high achievement in both core and advanced courses, with no grades below B-.",
+      "strengths": [
+        "Strong academic performance with a 3.97 unweighted and weighted GPA.",
+        "High rank (24/563) indicating top-tier academic standing.",
+        "Exceptional standardized test scores (SAT 1520, ACT 35).",
+        "Enrollment in 10 AP courses, demonstrating academic rigor and commitment."
+      ],
+      "concerns": [],
+      "evidence": [
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Unweighted GPA 3.97",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Weighted GPA 3.97",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Rank 24/563",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Superscored SAT Score 1520",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Superscored ACT Score 35",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 1,
+          "quote": "AP Environmental Science A 1.0",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 1,
+          "quote": "AP World History A 1.0",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 1,
+          "quote": "AP Computer Science A A- 1.0",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        }
+      ]
+    },
+    "engagement_profile": {
+      "activities": [
+        {
+          "activity": "Track and field athlete",
+          "role_and_description": "Track and field athlete",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        },
+        {
+          "activity": "Chess club member",
+          "role_and_description": "Chess club member",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        },
+        {
+          "activity": "Library volunteer",
+          "role_and_description": "Library volunteer",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        },
+        {
+          "activity": "Varsity soccer player",
+          "role_and_description": "Varsity soccer player",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        },
+        {
+          "activity": "Community food bank volunteer",
+          "role_and_description": "Community food bank volunteer",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        },
+        {
+          "activity": "School newspaper editor",
+          "role_and_description": "School newspaper editor",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        },
+        {
+          "activity": "Youth orchestra musician",
+          "role_and_description": "Youth orchestra musician",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        }
+      ],
+      "awards": [
+        "School music achievement award",
+        "Community service recognition",
+        "Regional science fair finalist",
+        "School leadership award",
+        "School mathematics award"
+      ],
+      "summary": "The applicant is involved in multiple activities including track and field, chess club, library volunteering, varsity soccer, community food bank volunteering, school newspaper editing, and youth orchestra. The applicant has received several awards including School music achievement award, Community service recognition, Regional science fair finalist, School leadership award, and School mathematics award.",
+      "leadership_service_employment": "",
+      "themes": [],
+      "assessment": "The applicant demonstrates a broad range of extracurricular involvement across academic, athletic, and service-oriented activities. The documented awards reflect recognition in music, community service, science, leadership, and mathematics.",
+      "evidence": [
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Track and field athlete",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Chess club member",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Library volunteer",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Varsity soccer player",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Community food bank volunteer",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "School newspaper editor",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Youth orchestra musician",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "School music achievement award",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Community service recognition",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Regional science fair finalist",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "School leadership award",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "School mathematics award",
+          "verification_status": "TEXT_VERIFIED"
+        }
+      ]
+    },
+    "recommendation_profile": {
+      "recommenders": [
+        {
+          "name": "Taylor Young",
+          "role": "School counselor",
+          "document": "letter_rec1.pdf",
+          "relationship": "write in my capacity as school counselor",
+          "key_observations": [
+            "The academic record reports an unweighted GPA of 3.97 and a weighted GPA of 3.97",
+            "The applicant has identified Architecture as an intended area of study",
+            "In advising conversations, Emerson has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+            "Reported recognitions include School music achievement award, Community service recognition, Regional science fair finalist, School leadership award, School mathematics award"
+          ]
+        },
+        {
+          "name": "Jamie Chen",
+          "role": "Academic teacher",
+          "document": "letter_rec2.pdf",
+          "relationship": "I write in my capacity as academic teacher",
+          "key_observations": [
+            "In a classroom discussion about evidence, Emerson offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "The stated interest in Architecture offers a direction for further exploration",
+            "I value this combination of persistence and openness in students entering college",
+            "I would encourage coursework that demands careful reasoning, clear communication, and collaboration"
+          ]
+        }
+      ],
+      "summary": "Both recommenders state they are pleased to recommend Emerson Moore for undergraduate consideration. The school counselor highlights academic performance (GPA 3.97, class rank 24/563), extracurricular activities, and recognitions. The academic teacher emphasizes intellectual curiosity, openness to feedback, and the student\u2019s interest in Architecture. Both recommend Emerson for thoughtful consideration, noting that an environment with constructive feedback and challenging questions would support continued growth.",
+      "common_themes": [
+        "Emerson\u2019s academic performance (GPA 3.97)",
+        "Interest in Architecture",
+        "Willingness to revise arguments and accept feedback",
+        "Recommendation for thoughtful consideration",
+        "Value of constructive feedback and challenging questions"
+      ],
+      "strengths_identified": [
+        "Academic excellence (GPA 3.97)",
+        "Curiosity and openness to feedback",
+        "Persistence and willingness to revise",
+        "Leadership and recognition in various activities",
+        "Ability to present solutions step-by-step"
+      ],
+      "evidence": [
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "The academic record reports an unweighted GPA of 3.97 and a weighted GPA of 3.97",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "The applicant has identified Architecture as an intended area of study",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "In advising conversations, Emerson has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "Reported recognitions include School music achievement award, Community service recognition, Regional science fair finalist, School leadership award, School mathematics award",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "In a classroom discussion about evidence, Emerson offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "The stated interest in Architecture offers a direction for further exploration",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "I value this combination of persistence and openness in students entering college",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+          "verification_status": "TEXT_VERIFIED"
+        }
+      ]
+    },
+    "supplemental_essay_profile": {
+      "responses": [
+        {
+          "prompt": "Academic interests",
+          "summary": "The applicant is interested in architecture because buildings must be understood through human activity. They intend to major in Architecture and aim to strengthen analytical skills and communication through collaborative projects."
+        },
+        {
+          "prompt": "Activities and engagement",
+          "summary": "The applicant is involved in track and field, chess club, library volunteering, varsity soccer, community food bank volunteering, school newspaper editing, and youth orchestra."
+        },
+        {
+          "prompt": "Recognition",
+          "summary": "The applicant has received awards including school music achievement, community service recognition, regional science fair finalist, school leadership award, and school mathematics award."
+        },
+        {
+          "prompt": "Additional applicant context",
+          "summary": "Not reported."
+        },
+        {
+          "prompt": "Community contribution",
+          "summary": "The applicant plans to contribute by listening carefully, participating consistently, and helping groups identify next steps. They hope to learn from classmates with different interests and experiences."
+        }
+      ],
+      "summary": "The applicant is pursuing a major in Architecture, motivated by understanding how structure, light, circulation, and use interact. They are actively engaged in diverse extracurriculars and have received multiple academic and service-related recognitions. They aim to contribute to community and classroom settings by listening, participating, and learning from others.",
+      "major_themes": [
+        "Interest in architecture and its relationship to human experience",
+        "Commitment to extracurricular activities and community service",
+        "Recognition for academic and leadership achievements",
+        "Desire to collaborate and learn from diverse perspectives"
+      ],
+      "evidence": [
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "Architecture interests me because a building must be understood through the lives moving through it.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "My intended major is Architecture.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "Track and field athlete, Chess club member, Library volunteer, Varsity soccer player",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "School music achievement award, Community service recognition",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "I would contribute by listening carefully, participating consistently",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "Not reported",
+          "verification_status": "TEXT_VERIFIED"
+        }
+      ]
+    },
+    "strengths": [
+      {
+        "strength": "Exceptional academic performance with a 3.97 unweighted and weighted GPA",
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Unweighted GPA 3.97",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Weighted GPA 3.97",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "High academic rank (24/563) and enrollment in 10 AP courses",
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Rank 24/563",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP Environmental Science A 1.0",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          }
+        ]
+      },
+      {
+        "strength": "Exceptional standardized test scores (SAT 1520, ACT 35)",
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Superscored SAT Score 1520",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Superscored ACT Score 35",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Intellectual curiosity and openness to feedback",
+        "evidence": [
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Emerson offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "In advising conversations, Emerson has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Recognition for leadership and service",
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "School leadership award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Community service recognition",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Clear academic goals in Architecture with motivation to strengthen analytical skills",
+        "evidence": [
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "My intended major is Architecture.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "Architecture interests me because a building must be understood through the lives moving through it.",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      }
+    ],
+    "policy_assessment": [
+      {
+        "policy_id": "POL-001",
+        "criterion": "Academic performance and rigor",
+        "alignment": "aligned",
+        "findings": "The applicant demonstrates strong academic performance with a 3.97 unweighted and weighted GPA, class rank of 24/563, and enrollment in 10 AP courses across multiple subjects, showing consistent high achievement.",
+        "evidence_ids": [
+          "E001",
+          "E002",
+          "E003",
+          "E004",
+          "E005",
+          "E006",
+          "E007",
+          "E008"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Unweighted GPA 3.97",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Weighted GPA 3.97",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Rank 24/563",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Superscored SAT Score 1520",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Superscored ACT Score 35",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP Environmental Science A 1.0",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP World History A 1.0",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP Computer Science A A- 1.0",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-003",
+        "criterion": "Standardized test performance",
+        "alignment": "aligned",
+        "findings": "The applicant has a superscored SAT of 1520 and a superscored ACT of 35, indicating exceptional standardized test performance.",
+        "evidence_ids": [
+          "E004",
+          "E005"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Superscored SAT Score 1520",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Superscored ACT Score 35",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-006",
+        "criterion": "Commitment to academic discipline and intellectual curiosity",
+        "alignment": "aligned",
+        "findings": "The applicant shows intellectual curiosity and openness to feedback, as demonstrated by revising arguments in class and seeking to connect academic interests with collaboration.",
+        "evidence_ids": [
+          "E025",
+          "E023",
+          "E026"
+        ],
+        "evidence": [
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Emerson offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "In advising conversations, Emerson has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "The stated interest in Architecture offers a direction for further exploration",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-007",
+        "criterion": "Leadership and service",
+        "alignment": "aligned",
+        "findings": "The applicant has received multiple recognitions for leadership and service, including School leadership award, Community service recognition, and Regional science fair finalist.",
+        "evidence_ids": [
+          "E018",
+          "E019",
+          "E017"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Regional science fair finalist",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "School leadership award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Community service recognition",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-009",
+        "criterion": "Extracurricular engagement and diversity of interests",
+        "alignment": "aligned",
+        "findings": "The applicant is engaged in a broad range of activities including track and field, chess club, library volunteering, varsity soccer, community food bank volunteering, school newspaper editing, and youth orchestra.",
+        "evidence_ids": [
+          "E009",
+          "E010",
+          "E011",
+          "E012",
+          "E013",
+          "E014",
+          "E015"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Track and field athlete",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Chess club member",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Library volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Varsity soccer player",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Community food bank volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "School newspaper editor",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Youth orchestra musician",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-012",
+        "criterion": "Clear academic goals and intended major",
+        "alignment": "aligned",
+        "findings": "The applicant has clearly stated an intended major in Architecture and expressed motivation to strengthen analytical skills and communication through collaborative projects.",
+        "evidence_ids": [
+          "E030",
+          "E029",
+          "E031"
+        ],
+        "evidence": [
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "My intended major is Architecture.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "Architecture interests me because a building must be understood through the lives moving through it.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-013",
+        "criterion": "Collaborative and community-oriented mindset",
+        "alignment": "aligned",
+        "findings": "The applicant expresses a desire to contribute by listening carefully, participating consistently, and learning from classmates with different interests and experiences.",
+        "evidence_ids": [
+          "E034",
+          "E035"
+        ],
+        "evidence": [
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I would contribute by listening carefully, participating consistently",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-014",
+        "criterion": "Recognition of academic excellence and achievement",
+        "alignment": "aligned",
+        "findings": "The applicant has received multiple academic recognitions including School mathematics award, Regional science fair finalist, and School leadership award.",
+        "evidence_ids": [
+          "E018",
+          "E019",
+          "E020"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Regional science fair finalist",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "School leadership award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "School mathematics award",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-015",
+        "criterion": "Evidence of critical thinking and reasoning",
+        "alignment": "aligned",
+        "findings": "The applicant demonstrates critical thinking by revising arguments in response to peer feedback and by seeking to understand complex systems like architecture through human activity.",
+        "evidence_ids": [
+          "E025",
+          "E029"
+        ],
+        "evidence": [
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Emerson offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "Architecture interests me because a building must be understood through the lives moving through it.",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      }
+    ],
+    "review_notes": [],
+    "holistic_assessment": "The applicant demonstrates strong academic performance with a 3.97 unweighted and weighted GPA, class rank of 24/563, and enrollment in 10 AP courses, supported by exceptional standardized test scores (SAT 1520, ACT 35). They are engaged in a broad range of activities including track and field, chess club, library volunteering, varsity soccer, community food bank volunteering, school newspaper editing, and youth orchestra. The applicant has received multiple recognitions including School leadership award, Community service recognition, Regional science fair finalist, School mathematics award, and School music achievement award. Recommenders highlight the applicant\u2019s intellectual curiosity, openness to feedback, and interest in Architecture, noting their ability to revise arguments and connect academic interests with collaboration. The supplement confirms the applicant\u2019s intention to major in Architecture and their desire to contribute through listening, participating, and learning from diverse perspectives.",
+    "evidence_map": [
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Unweighted GPA 3.97",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Weighted GPA 3.97",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Rank 24/563",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored SAT Score 1520",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored ACT Score 35",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Environmental Science A 1.0",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP World History A 1.0",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Computer Science A A- 1.0",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Track and field athlete",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Chess club member",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Library volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Varsity soccer player",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School newspaper editor",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Youth orchestra musician",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School music achievement award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Community service recognition",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Regional science fair finalist",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School leadership award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School mathematics award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "The academic record reports an unweighted GPA of 3.97 and a weighted GPA of 3.97",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "The applicant has identified Architecture as an intended area of study",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "In advising conversations, Emerson has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "Reported recognitions include School music achievement award, Community service recognition, Regional science fair finalist, School leadership award, School mathematics award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Emerson offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The stated interest in Architecture offers a direction for further exploration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I value this combination of persistence and openness in students entering college",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Architecture interests me because a building must be understood through the lives moving through it.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "My intended major is Architecture.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Track and field athlete, Chess club member, Library volunteer, Varsity soccer player",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "School music achievement award, Community service recognition",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I would contribute by listening carefully, participating consistently",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Not reported",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Unweighted GPA 3.97",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Weighted GPA 3.97",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Rank 24/563",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Environmental Science A 1.0",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored SAT Score 1520",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored ACT Score 35",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Emerson offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "In advising conversations, Emerson has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School leadership award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Community service recognition",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "My intended major is Architecture.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Architecture interests me because a building must be understood through the lives moving through it.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Unweighted GPA 3.97",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Weighted GPA 3.97",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Rank 24/563",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored SAT Score 1520",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored ACT Score 35",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Environmental Science A 1.0",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP World History A 1.0",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Computer Science A A- 1.0",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored SAT Score 1520",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored ACT Score 35",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Emerson offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "In advising conversations, Emerson has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The stated interest in Architecture offers a direction for further exploration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Regional science fair finalist",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School leadership award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Community service recognition",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Track and field athlete",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Chess club member",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Library volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Varsity soccer player",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Community food bank volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School newspaper editor",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Youth orchestra musician",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "My intended major is Architecture.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Architecture interests me because a building must be understood through the lives moving through it.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I would contribute by listening carefully, participating consistently",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Regional science fair finalist",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School leadership award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School mathematics award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Emerson offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Architecture interests me because a building must be understood through the lives moving through it.",
+        "verification_status": "TEXT_VERIFIED"
+      }
+    ],
+    "generated_at": "2026-11-30 03:00:59.694332+00:00",
+    "updated_at": "2026-11-30 03:00:59.694332+00:00"
+  }
+}

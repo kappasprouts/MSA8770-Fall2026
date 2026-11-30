@@ -1,0 +1,605 @@
+{
+  "run": {
+    "app_id": "APP_030",
+    "documents_sent": {
+      "CommonApp.pdf": [
+        1,
+        2
+      ],
+      "letter_rec1.pdf": [
+        1
+      ],
+      "letter_rec2.pdf": [
+        1
+      ],
+      "supplement.pdf": [
+        1
+      ],
+      "transcript.pdf": [
+        1,
+        2
+      ]
+    },
+    "documents_withheld": {},
+    "policies_retrieved": [
+      {
+        "policy_id": "POL-001",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.662,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-003",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.674,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-006",
+        "title": "Standardized Testing Distributions",
+        "similarity": 0.726,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-007",
+        "title": "The Academic Index (AI) Formula",
+        "similarity": 0.652,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-009",
+        "title": "Extracurricular Impact Tiers",
+        "similarity": 0.608,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-012",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.624,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-013",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.658,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-014",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.609,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-015",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.575,
+        "query": "holistic academic review institutional contribution"
+      }
+    ],
+    "attempts": 5,
+    "runtime_seconds": 374.1,
+    "validation": {
+      "passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "load_problems": [],
+      "calls": [
+        {
+          "section": "academic",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 5071,
+            "output_tokens": 1058,
+            "seconds": 104.4
+          },
+          "errors": [
+            "output: quote \"Unweighted GPA 96.35\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Weighted GPA 99.28\" is not on CommonApp.pdf page 1.",
+            "output: quote \"Rank 15/473\" is not on CommonApp.pdf page 1."
+          ]
+        },
+        {
+          "section": "academic",
+          "attempt": 2,
+          "usage": {
+            "prompt_tokens": 5205,
+            "output_tokens": 1012,
+            "seconds": 91.7
+          },
+          "errors": [
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided."
+          ]
+        },
+        {
+          "section": "engagement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2803,
+            "output_tokens": 794,
+            "seconds": 56.6
+          },
+          "errors": []
+        },
+        {
+          "section": "recommendation",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2612,
+            "output_tokens": 1097,
+            "seconds": 79.5
+          },
+          "errors": []
+        },
+        {
+          "section": "supplement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 1469,
+            "output_tokens": 603,
+            "seconds": 39.7
+          },
+          "errors": []
+        }
+      ]
+    },
+    "run_status": "AI_VALIDATION_FAILED",
+    "failed_output": {
+      "completed_sections": {
+        "engagement": {
+          "activities": [
+            {
+              "activity": "Library volunteer",
+              "role_and_description": "Library volunteer",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Track and field athlete",
+              "role_and_description": "Track and field athlete",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "School newspaper editor",
+              "role_and_description": "School newspaper editor",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Coding club member",
+              "role_and_description": "Coding club member",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Debate team member",
+              "role_and_description": "Debate team member",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Drama club performer",
+              "role_and_description": "Drama club performer",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Environmental club volunteer",
+              "role_and_description": "Environmental club volunteer",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            },
+            {
+              "activity": "Concert band musician",
+              "role_and_description": "Concert band musician",
+              "years": "Not specified",
+              "hours_per_week": "Not specified"
+            }
+          ],
+          "awards": [
+            "Student journalism recognition",
+            "District art competition finalist"
+          ],
+          "summary": "The applicant is involved in a variety of extracurricular activities including library volunteering, track and field, school newspaper editing, coding, debate, drama, environmental club service, and concert band. They have received recognition for student journalism and were a finalist in a district art competition.",
+          "leadership_service_employment": "",
+          "themes": [],
+          "assessment": "The applicant demonstrates broad engagement across multiple areas including academic, artistic, and community service activities. Their involvement in journalism and art competitions indicates recognition for their work in those areas.",
+          "notes": [],
+          "evidence": [
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Library volunteer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Track and field athlete",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "School newspaper editor",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Coding club member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Debate team member",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Drama club performer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Environmental club volunteer",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Concert band musician",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "Student journalism recognition",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "CommonApp.pdf",
+              "page": 2,
+              "quote": "District art competition finalist",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "recommendation": {
+          "recommenders": [
+            {
+              "name": "Sage Hart",
+              "role": "School counselor",
+              "document": "letter_rec1.pdf",
+              "relationship": "write in my capacity as school counselor",
+              "key_observations": [
+                "The academic record reports an unweighted GPA of 96.35 and a weighted GPA of 99.28, with class rank reported as 15/473.",
+                "The applicant has identified Biology, Biochemistry as an intended area of study.",
+                "In advising conversations, Jamie has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+                "Reported recognitions include Student journalism recognition, District art competition finalist.",
+                "I recommend Jamie Lopez for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth."
+              ]
+            },
+            {
+              "name": "Quinn Taylor",
+              "role": "Academic teacher",
+              "document": "letter_rec2.pdf",
+              "relationship": "write in my capacity as academic teacher",
+              "key_observations": [
+                "In a classroom discussion about evidence, Jamie offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+                "The student is still developing concision, but treats feedback as something to use.",
+                "The stated interest in Biology, Biochemistry offers a direction for further exploration.",
+                "I would encourage coursework that demands careful reasoning, clear communication, and collaboration.",
+                "I recommend Jamie Lopez for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth."
+              ]
+            }
+          ],
+          "summary": "Both recommenders state they are pleased to recommend Jamie Lopez for undergraduate consideration. They both highlight Jamie\u2019s academic performance, interest in Biology and Biochemistry, and ability to engage with feedback. The school counselor notes Jamie\u2019s extracurricular involvement and curiosity about connecting academic interests with teamwork. The academic teacher provides specific examples of Jamie\u2019s willingness to revise arguments and ability to present solutions step by step, while also noting the student\u2019s developing concision and openness to feedback.",
+          "common_themes": [
+            "Academic performance (GPA and class rank)",
+            "Interest in Biology and Biochemistry",
+            "Willingness to revise and adapt to feedback",
+            "Engagement with peers and collaborative learning",
+            "Recommendation for thoughtful consideration with support from constructive feedback and challenging questions"
+          ],
+          "strengths_identified": [
+            "High academic achievement (unweighted GPA 96.35, weighted GPA 99.28, class rank 15/473)",
+            "Curiosity and initiative in connecting academic interests with teamwork",
+            "Willingness to revise arguments in response to peer feedback",
+            "Ability to present solutions step by step and respond to questions",
+            "Openness to feedback and developing concision",
+            "Recognitions in journalism and art competitions"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The academic record reports an unweighted GPA of 96.35 and a weighted GPA of 99.28, with class rank reported as 15/473.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "The applicant has identified Biology, Biochemistry as an intended area of study.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "In advising conversations, Jamie has shown curiosity about connecting academic interests with the responsibilities of working alongside others.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "Reported recognitions include Student journalism recognition, District art competition finalist.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec1.pdf",
+              "page": 1,
+              "quote": "I recommend Jamie Lopez for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "In a classroom discussion about evidence, Jamie offered an initial explanation and then reconsidered it when another student identified an unsupported assumption.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The student is still developing concision, but treats feedback as something to use.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "The stated interest in Biology, Biochemistry offers a direction for further exploration.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "letter_rec2.pdf",
+              "page": 1,
+              "quote": "I recommend Jamie Lopez for thoughtful consideration. I believe an environment with constructive feedback and challenging questions would support continued growth.",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        },
+        "supplement": {
+          "responses": [
+            {
+              "prompt": "Academic interests",
+              "summary": "The applicant is interested in biology and biochemistry, wanting to understand methods behind results and to develop analytical skills and clear communication. They aim to connect classroom learning with collaborative projects."
+            },
+            {
+              "prompt": "Activities and engagement",
+              "summary": "The applicant is involved in multiple extracurriculars including library volunteering, track and field, school newspaper editing, coding club, debate, drama, environmental club, and concert band."
+            },
+            {
+              "prompt": "Recognition",
+              "summary": "The applicant received student journalism recognition and was a finalist in a district art competition."
+            },
+            {
+              "prompt": "Additional applicant context",
+              "summary": "Not reported."
+            },
+            {
+              "prompt": "Community contribution",
+              "summary": "The applicant plans to contribute by listening carefully, participating consistently, and helping groups identify next steps. They hope to learn from classmates with different interests and experiences."
+            }
+          ],
+          "summary": "The applicant expresses strong academic interest in biology and biochemistry, with goals to enhance analytical skills and communication. They are actively engaged in diverse extracurricular activities and have received recognition for journalism and art. They intend to contribute to community learning by listening, participating, and collaborating with peers.",
+          "major_themes": [
+            "Academic interests in biology and biochemistry",
+            "Extracurricular engagement across multiple fields",
+            "Recognition in journalism and art",
+            "Commitment to collaborative learning and community contribution"
+          ],
+          "notes": [],
+          "evidence": [
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Biology and biochemistry appeal to my curiosity about evidence.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "My intended major is Biology, Biochemistry.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Library volunteer, Track and field athlete, School newspaper editor",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "Student journalism recognition, District art competition finalist",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I would contribute by listening carefully, participating consistently",
+              "verification_status": "TEXT_VERIFIED"
+            },
+            {
+              "document": "supplement.pdf",
+              "page": 1,
+              "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+              "verification_status": "TEXT_VERIFIED"
+            }
+          ]
+        }
+      },
+      "failed_sections": {
+        "academic": {
+          "errors": [
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Common Application.pdf page 2, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+            "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided."
+          ],
+          "output": {
+            "document_facts": {
+              "unweighted_gpa": 96.35,
+              "weighted_gpa": 99.28,
+              "class_rank": "15/473",
+              "sat_superscore": 1410,
+              "act_superscore": null,
+              "intended_major": "Biology, Biochemistry",
+              "high_school": "Phoenix High School",
+              "expected_graduation": "2026"
+            },
+            "ap_courses_on_transcript": [
+              {
+                "course": "AP French Language",
+                "grade_level": "10",
+                "final_grade": "A-"
+              },
+              {
+                "course": "AP Physics C Electricity and Magnetism",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Statistics",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Art History",
+                "grade_level": "10",
+                "final_grade": "A-"
+              },
+              {
+                "course": "AP Environmental Science",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Computer Science A",
+                "grade_level": "10",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP Seminar",
+                "grade_level": "11",
+                "final_grade": "A"
+              },
+              {
+                "course": "AP US Government and Politics",
+                "grade_level": "11",
+                "final_grade": "A-"
+              },
+              {
+                "course": "AP Physics 1",
+                "grade_level": "11",
+                "final_grade": "A"
+              }
+            ],
+            "ap_exam_scores": [],
+            "summary": "The applicant has a strong academic record with a weighted GPA of 99.28 and an unweighted GPA of 96.35. They are ranked 15th out of 473 students. Their SAT superscore is 1410. They are taking 9 AP courses, including AP French Language, AP Physics C, AP Statistics, AP Art History, AP Environmental Science, AP Computer Science A, AP Seminar, AP US Government and Politics, and AP Physics 1. Their transcript shows consistent high grades across core and AP courses, with most grades at the A or A- level.",
+            "course_rigor": "The applicant is enrolled in 9 AP courses, indicating a high level of academic rigor. They are taking AP courses in multiple disciplines including science, mathematics, humanities, and social sciences.",
+            "performance_patterns": "The applicant has consistently performed at a high level, with grades ranging from A- to A across all courses listed on the transcript. Their performance is strong in both core and advanced courses.",
+            "strengths": [
+              "High unweighted and weighted GPAs (96.35 and 99.28, respectively).",
+              "Strong class rank (15/473).",
+              "High SAT score (1410).",
+              "Enrollment in 9 AP courses across multiple subject areas."
+            ],
+            "concerns": [],
+            "notes": [],
+            "evidence": [
+              {
+                "document": "Phoenix High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Unweighted GPA 96.35"
+              },
+              {
+                "document": "Phoenix High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Weighted GPA 99.28"
+              },
+              {
+                "document": "Phoenix High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "Rank 15/473"
+              },
+              {
+                "document": "Common Application.pdf",
+                "page": 2,
+                "quote": "Superscored SAT Score 1410"
+              },
+              {
+                "document": "Phoenix High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP French Language, A-"
+              },
+              {
+                "document": "Phoenix High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP Physics C Electricity and Magnetism, A"
+              },
+              {
+                "document": "Phoenix High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP Statistics, A"
+              },
+              {
+                "document": "Phoenix High School Academic Transcript.pdf",
+                "page": 1,
+                "quote": "AP Art History, A-"
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "applicant_dossier": null
+}

@@ -1,0 +1,1008 @@
+{
+  "app_id": "APP_034",
+  "citations": [
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 3.95",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.39",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1490",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Computer Science",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Macroeconomics A 10",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Art History B+ 10",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Seminar A- 10",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Computer Science A B+ 10",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Animal shelter volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Student council representative",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Science club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Drama club performer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Debate team member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Varsity soccer player",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Community food bank volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School music achievement award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The academic record reports an unweighted GPA of 3.95 and a weighted GPA of 4.39",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "class rank reported as 160/920",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "applicant has identified Computer Science as an intended area of study",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "participation in Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Reported recognitions include School music achievement award, Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I recommend Reese Nguyen for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The stated interest in Computer Science offers a direction for further exploration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I recommend Reese Nguyen for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Computer science interests me because it offers ways to represent a complicated process clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Computer Science.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "School music achievement award, Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Not reported",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.39",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The academic record reports an unweighted GPA of 3.95 and a weighted GPA of 4.39",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Computer Science A B+ 10",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "strengths",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Physics 1 A- 10",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Computer Science",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Computer Science.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Animal shelter volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Student council representative",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Debate team member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School music achievement award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Reported recognitions include School music achievement award, Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.39",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The academic record reports an unweighted GPA of 3.95 and a weighted GPA of 4.39",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "applicant has identified Computer Science as an intended area of study",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Computer Science.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Computer Science A B+ 10",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Art History B+ 10",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Computer Science",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1490",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The stated interest in Computer Science offers a direction for further exploration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I recommend Reese Nguyen for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Intended Major Computer Science",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Computer Science.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Computer science interests me because it offers ways to represent a complicated process clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Student council representative",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Science club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Debate team member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Varsity soccer player",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Animal shelter volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Community food bank volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "participation in Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School music achievement award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Reported recognitions include School music achievement award, Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "School music achievement award, Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "School music achievement award, Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Debate team member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Science club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "School music achievement award, Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Computer science interests me because it offers ways to represent a complicated process clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Reese offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Reese learned to describe the method step by step and respond to questions about its limits",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The stated interest in Computer Science offers a direction for further exploration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Animal shelter volunteer, Student council representative, Science club member, Drama club performer, Debate team member, Varsity soccer player, Community food bank volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "School music achievement award, Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I recommend Reese Nguyen for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    }
+  ],
+  "gpa_source_snippets": [
+    {
+      "file": "CommonApp.pdf",
+      "page": 2,
+      "source": "Unweighted GPA 3.95"
+    },
+    {
+      "file": "CommonApp.pdf",
+      "page": 2,
+      "source": "Weighted GPA 4.39"
+    }
+  ],
+  "dossier_academic_facts": {
+    "unweighted_gpa": 3.95,
+    "weighted_gpa": 4.39,
+    "class_rank": "160/920",
+    "sat_superscore": 1490,
+    "act_superscore": null,
+    "intended_major": "Computer Science",
+    "high_school": "Boston High School",
+    "expected_graduation": "2026"
+  }
+}

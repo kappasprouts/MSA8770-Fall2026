@@ -1,0 +1,7 @@
+{
+  "exception": "PermissionError",
+  "winerror": 5,
+  "report_still_a_directory": true,
+  "handoff_published": false,
+  "stray_temp_report": false
+}

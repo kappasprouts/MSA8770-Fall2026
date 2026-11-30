@@ -1,0 +1,774 @@
+{
+  "app_id": "APP_023",
+  "citations": [
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.7",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1590",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Psychology B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Calculus AB B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Computer Science A B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Statistics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP US Government and Politics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Science club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School art club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Drama club performer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Coding club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The academic record reports an unweighted GPA of 4 and a weighted GPA of 4.7",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The applicant has identified Computer Engineering, Computer Science as an intended area of study",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Taylor has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Reported recognitions include School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I recommend Taylor Reed for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Taylor offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The student is still developing concision, but treats feedback as something to use",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The stated interest in Computer Engineering, Computer Science offers a direction for further exploration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I recommend Taylor Reed for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Computing interests me because a program makes assumptions concrete.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Computer Engineering, Computer Science.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to develop stronger analytical methods",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.7",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "AP Computer Science A",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "AP Calculus AB",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Computer Engineering, Computer Science.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The applicant has identified Computer Engineering, Computer Science as an intended area of study",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Taylor offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The student is still developing concision, but treats feedback as something to use",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Coding club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.7",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1590",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Psychology B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Calculus AB B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Computer Science A B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Statistics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP US Government and Politics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Computing interests me because a program makes assumptions concrete.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is Computer Engineering, Computer Science.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The applicant has identified Computer Engineering, Computer Science as an intended area of study",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The stated interest in Computer Engineering, Computer Science offers a direction for further exploration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Science club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School art club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Drama club performer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Coding club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Taylor offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The student is still developing concision, but treats feedback as something to use",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Taylor has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.7",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1590",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Psychology B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Calculus AB B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Computer Science A B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Statistics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP US Government and Politics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The academic record reports an unweighted GPA of 4 and a weighted GPA of 4.7",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The applicant has identified Computer Engineering, Computer Science as an intended area of study",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Taylor has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Reported recognitions include School mathematics award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Taylor offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The student is still developing concision, but treats feedback as something to use",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The stated interest in Computer Engineering, Computer Science offers a direction for further exploration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    }
+  ],
+  "gpa_source_snippets": [
+    {
+      "file": "CommonApp.pdf",
+      "page": 2,
+      "source": "Unweighted GPA 4"
+    },
+    {
+      "file": "CommonApp.pdf",
+      "page": 2,
+      "source": "Weighted GPA 4.7"
+    }
+  ],
+  "dossier_academic_facts": {
+    "unweighted_gpa": 4,
+    "weighted_gpa": 4.7,
+    "class_rank": "9/496",
+    "sat_superscore": 1590,
+    "act_superscore": null,
+    "intended_major": "Computer Engineering, Computer Science",
+    "high_school": "Portland High School",
+    "expected_graduation": "2026"
+  }
+}

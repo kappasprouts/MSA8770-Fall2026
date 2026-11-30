@@ -1,0 +1,47 @@
+[
+  {
+    "name": "officer signed in",
+    "destination": "/review-queue"
+  },
+  {
+    "name": "dean signed in",
+    "destination": "/final-decisions"
+  },
+  {
+    "name": "Dean stored decision and pending counts",
+    "totals": {
+      "awaiting": 9,
+      "recorded": 2,
+      "total": 20
+    }
+  },
+  {
+    "name": "it signed in",
+    "destination": "/error-queue"
+  },
+  {
+    "name": "IT saw the final model-validation failures",
+    "total": 9,
+    "appIds": [
+      "APP_038",
+      "APP_036",
+      "APP_033",
+      "APP_031",
+      "APP_030",
+      "APP_027",
+      "APP_026",
+      "APP_025",
+      "APP_022"
+    ]
+  },
+  {
+    "name": "Processing Dashboard matches the final PostgreSQL status counts",
+    "browserCounts": {
+      "DOSSIER_READY": 11,
+      "AI_VALIDATION_FAILED": 9
+    }
+  },
+  {
+    "name": "Browser scenario completed"
+  }
+]

@@ -1,0 +1,69 @@
+================================================================================
+RIVERVIEW STATE UNIVERSITY ADMISSIONS PIPELINE
+COMPONENT 2 (INGESTION) & COMPONENT 3 (MANIFEST VALIDATION GATE) AUDIT REPORT
+================================================================================
+Execution Timestamp : 2026-11-30T01:12:01.043559+00:00
+Run ID              : 20261130T011200950280Z_31ffa52c
+Target Input Batch  : D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-negative-ld99y1mi
+Configuration File  : D:\Users\miwi\git\MSA8770-Fall2026\policy\ingestion_rules.yaml
+Trust Boundary Check: Trust Boundary 1 (Inbound Perimeter Constraints)
+Storage Persistence : PostgreSQL applicant records; MinIO raw documents
+--------------------------------------------------------------------------------
+
+BATCH PROCESSING SUMMARY
+------------------------
+Total Applications Processed : 3
+Valid Applications (Ready)   : 0 (-> Application packet complete, ready for handoff)
+Awaiting Materials           : 1 (-> Missing required documents)
+Incomplete Applications      : 1 (-> Missing required metadata fields)
+Error / Corrupted Packets    : 1 (-> Routed to 'Human Review')
+Orphan Documents Recorded    : 1 (-> Stored in OrphanDocument table & MinIO orphans/)
+Affected IDs (Ready)         : None
+
+ROUTING DISPOSITION TABLE
+--------------------------------------------------------------------------------
+Applicant ID   | Status             | Routing Destination       | Documents  | Issues / Notes                          
+---------------+--------------------+---------------------------+------------+-----------------------------------------
+APP_024        | AWAITING_MATERIALS | Applicant Packet Update   | 4          | Missing docs: transcript                
+APP_025        | INCOMPLETE         | Applicant Packet Update   | 5          | Missing fields: Email_Address           
+APP_026        | ERROR              | Human Review              | 5          | Missing docs: transcript; Errors: Inv...
+--------------------------------------------------------------------------------
+
+DETAILED APPLICANT AUDIT TRAILS
+================================================================================
+[01] APPLICANT: APP_024
+     Status              : AWAITING_MATERIALS
+     Routing Destination : Applicant Packet Update
+     Valid for Pipeline  : False
+     Total Documents     : 4
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf
+     Missing Documents   : transcript
+--------------------------------------------------------------------------------
+[02] APPLICANT: APP_025
+     Status              : INCOMPLETE
+     Routing Destination : Applicant Packet Update
+     Valid for Pipeline  : False
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+     Missing Metadata    : Email_Address
+--------------------------------------------------------------------------------
+[03] APPLICANT: APP_026
+     Status              : ERROR
+     Routing Destination : Human Review
+     Valid for Pipeline  : False
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+     Missing Documents   : transcript
+     Perimeter/TB1 Errors: Invalid PDF magic bytes b'Synth' in 'transcript.pdf' (expected b'%PDF-'), Corrupt or unreadable PDF stream in 'transcript.pdf': Failed to open file 'D:\\Users\\miwi\\git\\MSA8770-Fall2026\\tmp\\batch03-negative-ld99y1mi\\APP_026\\transcript.pdf' as type pdf., Invalid MIME type 'application/octet-stream' for document 'transcript.pdf'
+--------------------------------------------------------------------------------
+
+PIPELINE HALT ENFORCEMENT & HANDOFF
+================================================================================
+Affected IDs for Summarizing Agent: []
+Saved to: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\affected_ids_negative_scheduler_20261130T011200950280Z_31ffa52c.json
+Execution hard stop enforced immediately after Manifest Gate validation.
+No downstream OCR parsers, LLM gateways, VLM agents, or summarizers invoked.
+================================================================================
+
+END OF AUDIT LOG
+================================================================================

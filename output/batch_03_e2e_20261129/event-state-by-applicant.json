@@ -1,0 +1,162 @@
+{
+  "APP_021": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_021",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T01:13:10.986076+00:00",
+    "error": null
+  },
+  "APP_022": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_022",
+    "status": "ESCALATED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T01:18:41.957064+00:00",
+    "error": "Agent did not produce a completed dossier; inspect audit logs"
+  },
+  "APP_023": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_023",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T01:26:18.504737+00:00",
+    "error": null
+  },
+  "APP_024": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_024",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T01:33:49.967939+00:00",
+    "error": null
+  },
+  "APP_025": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_025",
+    "status": "ESCALATED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T01:39:05.591107+00:00",
+    "error": "Agent did not produce a completed dossier; inspect audit logs"
+  },
+  "APP_026": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_026",
+    "status": "ESCALATED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T01:44:07.740278+00:00",
+    "error": "Agent did not produce a completed dossier; inspect audit logs"
+  },
+  "APP_027": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_027",
+    "status": "ESCALATED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T01:49:47.397047+00:00",
+    "error": "Agent did not produce a completed dossier; inspect audit logs"
+  },
+  "APP_028": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_028",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T01:56:13.540833+00:00",
+    "error": null
+  },
+  "APP_029": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_029",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T02:05:28.657708+00:00",
+    "error": null
+  },
+  "APP_030": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_030",
+    "status": "ESCALATED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T02:11:43.482375+00:00",
+    "error": "Agent did not produce a completed dossier; inspect audit logs"
+  },
+  "APP_031": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_031",
+    "status": "ESCALATED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T02:17:19.104087+00:00",
+    "error": "Agent did not produce a completed dossier; inspect audit logs"
+  },
+  "APP_032": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_032",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T02:24:26.911929+00:00",
+    "error": null
+  },
+  "APP_033": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_033",
+    "status": "ESCALATED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T02:31:27.247211+00:00",
+    "error": "Agent did not produce a completed dossier; inspect audit logs"
+  },
+  "APP_034": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_034",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T02:40:09.580122+00:00",
+    "error": null
+  },
+  "APP_035": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_035",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T02:48:29.752519+00:00",
+    "error": null
+  },
+  "APP_036": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_036",
+    "status": "ESCALATED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T02:53:01.800886+00:00",
+    "error": "Agent did not produce a completed dossier; inspect audit logs"
+  },
+  "APP_037": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_037",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T03:00:59.828348+00:00",
+    "error": null
+  },
+  "APP_038": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_038",
+    "status": "ESCALATED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T03:06:00.844352+00:00",
+    "error": "Agent did not produce a completed dossier; inspect audit logs"
+  },
+  "APP_039": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_039",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T03:13:35.256888+00:00",
+    "error": null
+  },
+  "APP_040": {
+    "event_id": "affected_ids_batch03_loopback.json",
+    "app_id": "APP_040",
+    "status": "COMPLETED",
+    "attempts": 1,
+    "updated_at": "2026-11-30T03:20:43.638313+00:00",
+    "error": null
+  }
+}

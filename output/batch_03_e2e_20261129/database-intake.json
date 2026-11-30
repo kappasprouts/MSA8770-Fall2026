@@ -1,0 +1,2119 @@
+{
+  "environment": [
+    {
+      "postgres_version": "PostgreSQL 18.2 (Debian 18.2-1.pgdg13+1) on x86_64-pc-linux-gnu, compiled by gcc (Debian 14.2.0-19) 14.2.0, 64-bit",
+      "database": "rsu_live_test"
+    }
+  ],
+  "policy": [
+    {
+      "extversion": "0.8.1",
+      "chunks": 21
+    }
+  ],
+  "applicants": [
+    {
+      "app_id": "APP_021",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "cbb0cda6d97d93fd257465466eae05f050fde6ac856ee4805c24db5b67926fe8",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6629,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_021/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "1c894f220e7685ef8b18d24eeee0210fd99de853d02dd3b4fb16cb07e63a95e1",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2903,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_021/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "67e6d71eca5443103c35002169945ca02e08edd179e8588fd22a428fa995884e",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2860,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_021/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "19d5a9fc9ac3577281eb29f74408e7daa109f93f2dc25314c6750c0cb2870cd7",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2712,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_021/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "00901e5b2cf19a71396726f644064c8c5847dcff7fa8c87e68e5e1bbb50a1bf0",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 306977,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_021/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_022",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "e3df1ab292fe6d21b38acca39e40293826ea44746793555a5c74cfb7ed727f94",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6583,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_022/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "cf6a843ab58c2ed916b3e5a5c63df154d671291a2c1259261bf0591e27febb4d",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2939,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_022/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "8d130975f524022182916b67a561314cc8f2ed2073d64202dea8fdb5c50bc3c1",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2887,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_022/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "2d49832c3e53f2428cdbe31df0dd5af5e9195549528e4183fff9ed9eee48fdf7",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2707,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_022/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "736dc2f8cdd03bc42a4c93e4a833205f9c7e2963dbfcf925ce8c5db13e5c3390",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 287464,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_022/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_023",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "7f4ad25c26bd0d5f6f7110dad3efcbc839904e16804f1a4ea72c170a8f69e56a",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6580,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_023/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "782e8d44e18463cecca85dd663a0dd91ef6616197da3fb9d7a46ad083079c710",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2838,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_023/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "b5c662d990e47d7c52a938dae885eda73623d20b80b21b914a1693d70e182cb4",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2897,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_023/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "cbf6cd079d676636c7751893cfcb82313b98411afa2b493ce2a5cdee6dc13ee8",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2597,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_023/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "a58fc396dc01e71915b9ed45db71c4d300f9b4025e689fe56dcdbb8d56471f55",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 528270,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_023/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_024",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "25698f19f60e1ff335dd8686e3bf0e0abb3487cc2ed19f213ea2b3b5feb25db5",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6668,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_024/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "439cd30650a29c8587401f47abb776559e2c19486d91a173179eb2e36e6875ee",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2895,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_024/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "df62c14a6ae9ac2c944dd854794fbea0884ff316314b5fa569dcf1e67bbd75fb",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2853,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_024/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "46b56daad5f05fc451fe0b6608a62f8245f51727f2d53cc1b54579653cf19b42",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2655,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_024/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "a87688461f6e5f3c716d6690be50edb5b9b8aaa8ee3cc68479474da6f1053eb5",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 520982,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_024/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_025",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "ff99257386a4dd47d5b32365436b0e979d8bf7341609c69535f9499d891335b0",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6625,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_025/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "0c892ceaeef0d37424a78008654f7076289fb3d94c2b986d48eabd5aed48f674",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2857,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_025/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "92f20a8e3f8c52da3544f1ef4ca49804578631857a19e8bd2d41df478840b338",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2863,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_025/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "917bbe5131093ec5485c8ce476ec8add9705e9857f13aa7fb782502ca00bc315",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2657,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_025/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "7803a30e4c7b0e9d14ae05855832770f82a8d7d029a7b932fbd2291f405a2215",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 314540,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_025/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_026",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "079cca4ea618f8a247cd827de02ef6c39e149f24578062fab5753f676ccbbe72",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6568,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_026/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "4606bfdbd7ab151ef2bf35e45c7ebf8d906998b34a1a42c257013fe5d20f97a4",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2860,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_026/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "6057bbd31a4ac81f6870338631ca46c3b3d31546d0ce0da29ae2201eb2ebf6ca",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2844,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_026/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "203201580c5300e01185bca9b4548e980a0e96816df5801ea5113a33ae5dce86",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2634,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_026/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "b9597f0bcb11fa0abe7c155e75ece0dc14a7d1380fe9756ac656c5dbad913b2a",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 318472,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_026/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_027",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "5895f75fcadeb7af8996999b6ed942d0d3895c14ae10dfbfd84acbbb6bce57f7",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6687,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_027/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "a6d0801e67d59d53014deb290a6b508b77487375b04913910e410c87daea5ff5",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2934,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_027/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "9a7a8b84c89e9d569972fdb6ed29b56045ee5ca490c5bc673ac92a2bcf1e6df3",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2880,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_027/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "c82188e4930bcd6204f12bbf061f43336cc1c4131cb5e3b871419336e53bcc92",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2682,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_027/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "5c4c8595987d21f0da0b8458e43d0d1013a4153286808ab61b0ad603aa6ab185",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 329892,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_027/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_028",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "6727f5dcb4abcb5c3a6ef12527577686b8e8a639bcbd5f8959e50eec469c85f5",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6617,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_028/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "b0dbe2f59902ee674313699c8350641a555d11b3cdc656cfba6cae20e6ff523b",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2860,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_028/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "345c4367f93c6e01b8af8d7a4c48c8e0075be10238b2d143417b5eb7b5061980",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2862,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_028/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "5857c8f3eb3d6a2cc06ebc9c23a973653ae7db03012c825c53ab24f99a266625",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2650,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_028/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "5af5d1ec441e0ecdc6a9d4a9fa97b6f06769327dd55e7de8ac97e525c4aabfd6",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 478134,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_028/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_029",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "70c2131a899b408a4867f46d515acf34edf621b7c14da0b9fc24ca710230dff2",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 7394,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_029/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "ba3932a23effa9f9f51c71e290f7e7c52ffffce8af9c25893e52d856074063ef",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2944,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_029/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "0caa9bad72345ecda735c49fb3408a1a9905ab78fca8f7dc2a496484a5dac770",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2897,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_029/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "5ab4993e6fa7c49f79e8edc063f9cb0f4532769dafce21af422d7a19e3defc5d",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2713,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_029/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "18530be54169066c3bc75c04367f6cfe68712ef3fe5f7fffc9b86fba5e0b2ddd",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 558198,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_029/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_030",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "1d9c1b2964073e3860a649c1322e584fbe65e493db91a30b9029d050af089c82",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6738,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_030/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "2894226146362cb48146decd22cedc4ca7202ed73db70accc9f67dfa944bb831",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2924,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_030/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "4396009dbeafd786e02806a9ef1291fa40956c41c4afd0459ed43a947543b512",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2890,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_030/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "5efa604c1b2a3336457c7f226d01b626529c6fb606f97ec35caf9f9a51964d30",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2683,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_030/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "d06211362374741383ec8410fe62524c8d8ab3e4f844c225878b93f2582f6168",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 504016,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_030/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_031",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "6b8eefa52e86fe5df6ce0b6b87ce750e5d77ae51a2957fc9c6057194b7fbb888",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6631,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_031/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "5a164a0096a585459b60703cab25b5669c3bce6d601035d12371c66e53e68d57",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2859,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_031/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "d3abb5a7490fa944594561a0c885b96a75342994408c3a7547914038f7a3a048",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2858,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_031/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "2648d71118a467598b8a259defc6f156912b91f3fa97429284ec117a406e9ad1",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2650,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_031/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "b4874b6ad21b1edfb26427b75acce23192f6fd45db3277a012d3ffedcd60b284",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 480815,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_031/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_032",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "d5674412a11660f3bda51ea44ce579d4a984c790764ce12381838e6ad74de87a",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6627,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_032/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "7f9a3ad4d148ae1c0a19178a3e917c541f663633d65aaa6a31791492d3ef7710",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2872,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_032/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "cb0258bec7290b6cc279e37517cb46ac4e3faee49ac0031289fdc7546f7eb26f",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2880,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_032/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "7cc7471e14b2d04886352075e51b39ec015d0195851f6371fec985d5f9782377",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2627,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_032/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "ebf3cf57535d0a0ea403ab0bc1b8ba776689a3df2f3c6fc64dac1f3c14f01cd6",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 514095,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_032/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_033",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "b5cca298ef9cce05375d6614cf94d4130ba018df881fdca11062f645aed726e8",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 7383,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_033/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "24be7e648fc85a5914b86379644e3df7f7fa0a86ba21c6025dbee9c435b8daac",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2959,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_033/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "2806b2da72e429ac21a36f7646cdb72c11309169f53681a161f249919d622396",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2859,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_033/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "441e5dcc77befab202138c952d4cee2fc6c48c565ee9e610bf4741ecf1fab8cf",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2735,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_033/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "ac027ea315df8ac5561590cd2e52e38a1cb6e8afe7c51b04cf23ac8f251888a4",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 536357,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_033/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_034",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "cadf75218714aa8771be15c6efe0539891c85bf3f678b151ed3bd30c493c0ab5",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6627,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_034/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "b9fd36f7eeedce1901e5cd1d003065548bd258f0ca3960bfd6fa7414cfa0ce06",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2913,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_034/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "b87fd2553210f8b3008350c1150bf30fe2a0cea551cf8d458bfa2ccb55abbaed",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2857,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_034/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "fc16a4e82de0069a1392cbbf4c077b8d735e8683fc9d4022d2da1b8cb6646087",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2658,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_034/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "c620c0aec70a989b5a79a348f57ccf28aa1a3cd5c02679624257101e5421846d",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 477578,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_034/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_035",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "8d1e356ecccbbc24ba95d464bcdaef472fad230d3f1ffce17baa2b633f695077",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 7321,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_035/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "05280e2fde023a9f23740536ba91eb6af25b9787de626b362b5ef045ada92ef4",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2897,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_035/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "2bd934c6a304cc9edc74fdf57eb22afb350961b7c329dfef291fc5ca234fafff",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2860,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_035/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "e7843b56fcafd07e0d3e30accbfaa5b98df55aba4586ddee44501450f648f8d2",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2708,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_035/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "d2499202d99151394fdc00d41082dd68881b9d924d003f85301e4b57d1361097",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 530476,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_035/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_036",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "7e7544f8f8bf83b650177da4b40ea4c8faba53ce4aea29220528f0120c827172",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6550,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_036/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "612dedc1b6dc1c55c8a11f0391161987de0f43e88a7f2e5c908430b2aefe6459",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2888,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_036/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "1d20b1abbd4272af9ea8b75a0ab4ace20264c8d520e122f6e9fff714e84ba199",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2848,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_036/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "b7dc5ab12d6be6e62f6e5a6f56ad997acffdec817b5afe481926224a57c250c1",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2653,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_036/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "60110f15b793db20a9197443da79d85e788747ffd4cd17f55995978546685ca7",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 294958,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_036/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_037",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "775ae3d07ec5167d73cbc3dde90b44349b529aa001aa2519ed3e3a610f6078bd",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 7353,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_037/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "62fa37c15118f501139b06a18b64b3d169326d3a8e3db88551263edb0fd6563d",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2947,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_037/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "adc1018345ded0d81e80414cba905791296eeb933de91a6ac0f7e092b195ba97",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2862,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_037/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "cc2a8130fa8fa5e2b45fb604792144e628fb260b392c5b33893f73aed2a072c7",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2715,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_037/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "80cd39af573a73987118d34e268d7c3abea5d99339f2d31c7caee97a2e22a9d5",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 498337,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_037/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_038",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "14de445a65eecf56af039f4abeed6306a914287fe1418613ec43b92cdb00a072",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6653,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_038/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "158df40125c1b9f959022cf9599eea873474feb0e4c897f8adf400c3fd44ae7e",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2905,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_038/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "0583a8435166fdc3f3470076de8d6f8f9bf2c7464f3bbe78195e81de0565a356",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2855,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_038/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "373fb0b0cc440a1483e5f427c4ccab94206915fd6a51af61e4fea026dc8aea0a",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2690,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_038/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "f854e0cd9e3873aabc788bf617bdf9f7cba4c9c7d9b919461c39672b93b45ec8",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 318245,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_038/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_039",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "f66bb8af66ad85115f66e6067af64ea1d4497f6459d6a7b7d1ca0e665b8403ef",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6650,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_039/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "9bfd20ddd63d5d5fdcae52ce656ec7aa844f08d61864bd55d1359ee7aa3c3a54",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2947,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_039/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "6d835922098c9d30586a54bc0b0f91a3655a84a7f5a039c555e2fc878cab747a",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2855,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_039/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "8ce727921f07ce9e898427580938fab00377ec7bc697676d40b07d35125d49dd",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2729,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_039/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "4758765b94c5a7c55ef5a6dcde8aa9189852af4610c06f8601509b66a3ad4312",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 328052,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_039/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    },
+    {
+      "app_id": "APP_040",
+      "status": "READY_FOR_REVIEW",
+      "reviewer_recommendation": null,
+      "final_decision": null,
+      "reviewer_recommended_at": null,
+      "documents": [
+        {
+          "exists": true,
+          "sha256": "aaa5d581b82aa63e73494956ea3199f8c1dcebd85a5a44fc39a729ba01715375",
+          "doc_type": "application_form",
+          "filename": "CommonApp.pdf",
+          "file_size": 6629,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_040/CommonApp.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "9f618d849c18e6415cd33350145d4fc50c52b29a5d851d2fe2031459ef50e846",
+          "doc_type": "recommendation_letter_1",
+          "filename": "letter_rec1.pdf",
+          "file_size": 2880,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_040/letter_rec1.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "c9472dceff34589de146b988e0874966b29aeba26d985279365db26f17023ef8",
+          "doc_type": "recommendation_letter_2",
+          "filename": "letter_rec2.pdf",
+          "file_size": 2859,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_040/letter_rec2.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "96176d89c6aa044eb2019637c6ad7fb2ae61841fc91c1f3a25e2e057481daa01",
+          "doc_type": "university_supplement",
+          "filename": "supplement.pdf",
+          "file_size": 2632,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_040/supplement.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        },
+        {
+          "exists": true,
+          "sha256": "beb95633a9359ae8314e4b033f0c3df6d0804dd705b7640c5049b23c23d29549",
+          "doc_type": "transcript",
+          "filename": "transcript.pdf",
+          "file_size": 502282,
+          "mime_type": "application/pdf",
+          "minio_key": "APP_040/transcript.pdf",
+          "is_readable": true,
+          "minio_bucket": "admissions-raw-docs",
+          "error_message": null
+        }
+      ]
+    }
+  ],
+  "ingestion_and_review_audit": [
+    {
+      "applicant_id": "APP_021",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:54.912569+00:00"
+    },
+    {
+      "applicant_id": "APP_022",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:55.031898+00:00"
+    },
+    {
+      "applicant_id": "APP_023",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:55.225681+00:00"
+    },
+    {
+      "applicant_id": "APP_024",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:55.450876+00:00"
+    },
+    {
+      "applicant_id": "APP_025",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:55.586893+00:00"
+    },
+    {
+      "applicant_id": "APP_026",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:55.729521+00:00"
+    },
+    {
+      "applicant_id": "APP_027",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:55.878516+00:00"
+    },
+    {
+      "applicant_id": "APP_028",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:56.069899+00:00"
+    },
+    {
+      "applicant_id": "APP_029",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:56.289859+00:00"
+    },
+    {
+      "applicant_id": "APP_030",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:56.507998+00:00"
+    },
+    {
+      "applicant_id": "APP_031",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:56.692920+00:00"
+    },
+    {
+      "applicant_id": "APP_032",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:56.893734+00:00"
+    },
+    {
+      "applicant_id": "APP_033",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:57.166616+00:00"
+    },
+    {
+      "applicant_id": "APP_034",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:57.512696+00:00"
+    },
+    {
+      "applicant_id": "APP_035",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:57.756276+00:00"
+    },
+    {
+      "applicant_id": "APP_036",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:57.926249+00:00"
+    },
+    {
+      "applicant_id": "APP_037",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:58.148891+00:00"
+    },
+    {
+      "applicant_id": "APP_038",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:58.305779+00:00"
+    },
+    {
+      "applicant_id": "APP_039",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:58.465313+00:00"
+    },
+    {
+      "applicant_id": "APP_040",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010453187665Z_aad6c057",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "PENDING",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:04:58.689232+00:00"
+    },
+    {
+      "applicant_id": "APP_021",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:43.663197+00:00"
+    },
+    {
+      "applicant_id": "APP_022",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:43.786728+00:00"
+    },
+    {
+      "applicant_id": "APP_023",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:43.985706+00:00"
+    },
+    {
+      "applicant_id": "APP_024",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:44.182939+00:00"
+    },
+    {
+      "applicant_id": "APP_025",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:44.313504+00:00"
+    },
+    {
+      "applicant_id": "APP_026",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:44.448133+00:00"
+    },
+    {
+      "applicant_id": "APP_027",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:44.585012+00:00"
+    },
+    {
+      "applicant_id": "APP_028",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:44.767384+00:00"
+    },
+    {
+      "applicant_id": "APP_029",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:44.984850+00:00"
+    },
+    {
+      "applicant_id": "APP_030",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:45.183214+00:00"
+    },
+    {
+      "applicant_id": "APP_031",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:45.373175+00:00"
+    },
+    {
+      "applicant_id": "APP_032",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:45.573337+00:00"
+    },
+    {
+      "applicant_id": "APP_033",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:45.788551+00:00"
+    },
+    {
+      "applicant_id": "APP_034",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:45.980500+00:00"
+    },
+    {
+      "applicant_id": "APP_035",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:46.188702+00:00"
+    },
+    {
+      "applicant_id": "APP_036",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:46.333790+00:00"
+    },
+    {
+      "applicant_id": "APP_037",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:46.550176+00:00"
+    },
+    {
+      "applicant_id": "APP_038",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:46.693095+00:00"
+    },
+    {
+      "applicant_id": "APP_039",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:46.856481+00:00"
+    },
+    {
+      "applicant_id": "APP_040",
+      "action": "MANIFEST_EVALUATED",
+      "actor": "system_pipeline",
+      "details": {
+        "errors": [],
+        "run_id": "20261130T010331706573Z_03cf4170",
+        "status": "READY_FOR_REVIEW",
+        "error_count": 0,
+        "missing_fields": [],
+        "previous_status": "READY_FOR_REVIEW",
+        "total_documents": 5,
+        "ready_for_review": true,
+        "missing_documents": []
+      },
+      "created_at": "2026-11-30 01:05:47.058658+00:00"
+    }
+  ],
+  "agent_runs": [],
+  "agent_audit": [
+    {
+      "id": 1,
+      "app_id": "APP_021",
+      "event": "SUMMARY_STARTED",
+      "details": {
+        "model": "qwen3-vl:8b-instruct"
+      },
+      "created_at": "2026-11-30 01:05:27.991748+00:00"
+    },
+    {
+      "id": 2,
+      "app_id": "APP_021",
+      "event": "DOCUMENTS_WITHHELD",
+      "details": {
+        "withheld": {}
+      },
+      "created_at": "2026-11-30 01:05:27.998474+00:00"
+    },
+    {
+      "id": 3,
+      "app_id": "APP_021",
+      "event": "POLICIES_RETRIEVED",
+      "details": {
+        "policy_ids": [
+          "POL-001",
+          "POL-003",
+          "POL-006",
+          "POL-007",
+          "POL-009",
+          "POL-012",
+          "POL-013",
+          "POL-014",
+          "POL-015"
+        ]
+      },
+      "created_at": "2026-11-30 01:05:28.794457+00:00"
+    }
+  ],
+  "dossiers": []
+}

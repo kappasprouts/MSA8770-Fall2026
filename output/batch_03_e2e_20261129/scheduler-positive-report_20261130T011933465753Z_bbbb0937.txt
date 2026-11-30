@@ -1,0 +1,49 @@
+================================================================================
+RIVERVIEW STATE UNIVERSITY ADMISSIONS PIPELINE
+COMPONENT 2 (INGESTION) & COMPONENT 3 (MANIFEST VALIDATION GATE) AUDIT REPORT
+================================================================================
+Execution Timestamp : 2026-11-30T01:19:33.566734+00:00
+Run ID              : 20261130T011933465753Z_bbbb0937
+Target Input Batch  : D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-e2e-scheduler\batch_03
+Configuration File  : D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-e2e-scheduler\policy\ingestion_rules.yaml
+Trust Boundary Check: Trust Boundary 1 (Inbound Perimeter Constraints)
+Storage Persistence : PostgreSQL applicant records; MinIO raw documents
+--------------------------------------------------------------------------------
+
+BATCH PROCESSING SUMMARY
+------------------------
+Total Applications Processed : 1
+Valid Applications (Ready)   : 1 (-> Application packet complete, ready for handoff)
+Awaiting Materials           : 0 (-> Missing required documents)
+Incomplete Applications      : 0 (-> Missing required metadata fields)
+Error / Corrupted Packets    : 0 (-> Routed to 'Human Review')
+Orphan Documents Recorded    : 0 (-> Stored in OrphanDocument table & MinIO orphans/)
+Affected IDs (Ready)         : APP_021
+
+ROUTING DISPOSITION TABLE
+--------------------------------------------------------------------------------
+Applicant ID   | Status             | Routing Destination       | Documents  | Issues / Notes                          
+---------------+--------------------+---------------------------+------------+-----------------------------------------
+APP_021        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+--------------------------------------------------------------------------------
+
+DETAILED APPLICANT AUDIT TRAILS
+================================================================================
+[01] APPLICANT: APP_021
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+
+PIPELINE HALT ENFORCEMENT & HANDOFF
+================================================================================
+Affected IDs for Summarizing Agent: ['APP_021']
+Saved to: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\affected_ids_scheduler_positive_20261130T011933465753Z_bbbb0937.json
+Execution hard stop enforced immediately after Manifest Gate validation.
+No downstream OCR parsers, LLM gateways, VLM agents, or summarizers invoked.
+================================================================================
+
+END OF AUDIT LOG
+================================================================================

@@ -1,0 +1,1 @@
+Passed 74 live HTTP checks: role matrix, page routing, writes/audit, invalid/inactive accounts, expiry, logout and throttling.

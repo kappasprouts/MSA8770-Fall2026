@@ -1,0 +1,612 @@
+{
+  "app_id": "APP_032",
+  "citations": [
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Unweighted GPA 4",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.36",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1520",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "AP Courses AP Microeconomics, AP European History, AP Physics 1, AP Psychology, AP Art History, AP Seminar, AP Comparative Government, AP Computer Science A, AP World History, AP Physics C Electricity and Magnetism",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Microeconomics A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP European History A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Physics 1 A",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "academic_profile",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Physics C Electricity and Magnetism B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "School art club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Library volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Animal shelter volunteer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Varsity soccer player",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Yearbook photographer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Chess club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Youth orchestra musician",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "engagement_profile",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The academic record reports an unweighted GPA of 4 and a weighted GPA of 4.36",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "The applicant has identified CS as an intended area of study",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "Reported recognitions include Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I recommend Drew Foster for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Drew offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Drew learned to describe the method step by step and respond to questions about its limits",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The stated interest in CS offers a direction for further exploration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I recommend Drew Foster for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "recommendation_profile",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Computer science appeals to me for a similar reason: building something useful involves choosing what belongs in it.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is CS. I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "School art club member, Library volunteer, Animal shelter volunteer, Varsity soccer player, Yearbook photographer, Chess club member, Youth orchestra musician",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "supplemental_essay_profile",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.36",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1520",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "AP Courses AP Microeconomics, AP European History, AP Physics 1, AP Psychology, AP Art History, AP Seminar, AP Comparative Government, AP Computer Science A, AP World History, AP Physics C Electricity and Magnetism",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is CS. I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Drew offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "strengths",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Weighted GPA 4.36",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "AP Courses AP Microeconomics, AP European History, AP Physics 1, AP Psychology, AP Art History, AP Seminar, AP Comparative Government, AP Computer Science A, AP World History, AP Physics C Electricity and Magnetism",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Physics C Electricity and Magnetism B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is CS. I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Superscored SAT Score 1520",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "AP Courses AP Microeconomics, AP European History, AP Physics 1, AP Psychology, AP Art History, AP Seminar, AP Comparative Government, AP Computer Science A, AP World History, AP Physics C Electricity and Magnetism",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "My intended major is CS. I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Varsity soccer player",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Yearbook photographer",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Chess club member",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Youth orchestra musician",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "Robotics competition team award",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I recommend Drew Foster for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I recommend Drew Foster for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Drew offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Drew learned to describe the method step by step and respond to questions about its limits",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "The stated interest in CS offers a direction for further exploration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "supplement.pdf",
+      "page": 1,
+      "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Drew offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Drew learned to describe the method step by step and respond to questions about its limits",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "transcript.pdf",
+      "page": 1,
+      "quote": "AP Physics C Electricity and Magnetism B+",
+      "verification_status": "UNVERIFIED_IMAGE_SOURCE",
+      "source_page_exists": true,
+      "quote_matches_original": false
+    },
+    {
+      "section": "policy_assessment",
+      "document": "CommonApp.pdf",
+      "page": 2,
+      "quote": "AP Courses AP Microeconomics, AP European History, AP Physics 1, AP Psychology, AP Art History, AP Seminar, AP Comparative Government, AP Computer Science A, AP World History, AP Physics C Electricity and Magnetism",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "In a classroom discussion about evidence, Drew offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "Drew learned to describe the method step by step and respond to questions about its limits",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec1.pdf",
+      "page": 1,
+      "quote": "I recommend Drew Foster for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    },
+    {
+      "section": "policy_assessment",
+      "document": "letter_rec2.pdf",
+      "page": 1,
+      "quote": "I recommend Drew Foster for thoughtful consideration",
+      "verification_status": "TEXT_VERIFIED",
+      "source_page_exists": true,
+      "quote_matches_original": true
+    }
+  ],
+  "gpa_source_snippets": [
+    {
+      "file": "CommonApp.pdf",
+      "page": 2,
+      "source": "Unweighted GPA 4"
+    },
+    {
+      "file": "CommonApp.pdf",
+      "page": 2,
+      "source": "Weighted GPA 4.36"
+    }
+  ],
+  "dossier_academic_facts": {
+    "unweighted_gpa": 4,
+    "weighted_gpa": 4.36,
+    "class_rank": "31/547",
+    "sat_superscore": 1520,
+    "act_superscore": null,
+    "intended_major": "CS",
+    "high_school": "Madison High School",
+    "expected_graduation": "2026"
+  }
+}

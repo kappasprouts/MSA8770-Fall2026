@@ -1,0 +1,2 @@
+MinIO endpoint 127.0.0.1:1 is not reachable. Operating in dry-run local mode for raw document archival.
+Error during ingestion pipeline: MinIO is unavailable; refusing to export a summary-agent handoff

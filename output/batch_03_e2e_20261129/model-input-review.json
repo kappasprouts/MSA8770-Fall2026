@@ -1,0 +1,668 @@
+{
+  "common_app": [
+    {
+      "app_id": "APP_021",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_022",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_023",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_024",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_025",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_026",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_027",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_028",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_029",
+      "original_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "model_pages": [
+        1,
+        2,
+        3
+      ],
+      "standalone_essay_pages": [
+        4
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1,
+        3
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": [],
+        "3": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_030",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_031",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_032",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_033",
+      "original_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "model_pages": [
+        1,
+        2,
+        3
+      ],
+      "standalone_essay_pages": [
+        4
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1,
+        3
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": [],
+        "3": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_034",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_035",
+      "original_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "model_pages": [
+        1,
+        2,
+        3
+      ],
+      "standalone_essay_pages": [
+        4
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1,
+        3
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": [],
+        "3": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_036",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_037",
+      "original_pages": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "model_pages": [
+        1,
+        2,
+        3
+      ],
+      "standalone_essay_pages": [
+        4
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1,
+        3
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": [],
+        "3": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_038",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_039",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    },
+    {
+      "app_id": "APP_040",
+      "original_pages": [
+        1,
+        2,
+        3
+      ],
+      "model_pages": [
+        1,
+        2
+      ],
+      "standalone_essay_pages": [
+        3
+      ],
+      "expected_redaction_heading_found": false,
+      "actual_heading_found": true,
+      "model_pages_with_unchanged_source_text": [
+        1
+      ],
+      "restricted_labels_after_render": {
+        "1": [
+          "Date Of Birth",
+          "Mailing Address",
+          "Primary Phone Number",
+          "Email Address",
+          "Gender",
+          "Ethnicity"
+        ],
+        "2": []
+      },
+      "common_app_hooks_label_after": false
+    }
+  ],
+  "model_transcript_fixture": {
+    "app_id": "APP_021",
+    "page": 1,
+    "image": "APP_021-model-transcript-page1.png",
+    "embedded_text_length": 0,
+    "expect_visual_check": true
+  },
+  "standalone_personal_statement_withheld": true
+}

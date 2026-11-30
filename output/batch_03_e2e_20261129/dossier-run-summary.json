@@ -1,0 +1,27 @@
+{
+  "timestamp_utc": "2026-11-30T03:20:44.407627+00:00",
+  "counts": {
+    "COMPLETED": 11,
+    "ESCALATED": 9
+  },
+  "dossier_ready": 11,
+  "validation_failures": 9,
+  "observed_runtime_seconds": 8101.9,
+  "median_success_seconds": 455.8,
+  "longest_success_seconds": 554.4,
+  "failed_sections": {
+    "academic": 9
+  },
+  "applicants_by_failure_category": {
+    "unknown citation file or page": 8,
+    "citation quote missing from stated page": 1
+  },
+  "source_checks": {
+    "citations": 913,
+    "original_quote_matches": 810,
+    "missing_source_pages": 0,
+    "text_verified_quotes_missing_from_original": 0,
+    "gpa_fields_compared": 22,
+    "gpa_numeric_mismatches": 0
+  }
+}

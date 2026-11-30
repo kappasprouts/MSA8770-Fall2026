@@ -1,0 +1,201 @@
+================================================================================
+RIVERVIEW STATE UNIVERSITY ADMISSIONS PIPELINE
+COMPONENT 2 (INGESTION) & COMPONENT 3 (MANIFEST VALIDATION GATE) AUDIT REPORT
+================================================================================
+Execution Timestamp : 2026-11-30T01:22:17.928082+00:00
+Run ID              : 20261130T012217928082Z_96cda5fd
+Target Input Batch  : D:\Users\miwi\git\MSA8770-Fall2026\data\batches\batch_03
+Configuration File  : D:\Users\miwi\git\MSA8770-Fall2026\policy\ingestion_rules.yaml
+Trust Boundary Check: Trust Boundary 1 (Inbound Perimeter Constraints)
+Storage Persistence : PostgreSQL applicant records; MinIO raw documents
+--------------------------------------------------------------------------------
+
+BATCH PROCESSING SUMMARY
+------------------------
+Total Applications Processed : 20
+Valid Applications (Ready)   : 20 (-> Application packet complete, ready for handoff)
+Awaiting Materials           : 0 (-> Missing required documents)
+Incomplete Applications      : 0 (-> Missing required metadata fields)
+Error / Corrupted Packets    : 0 (-> Routed to 'Human Review')
+Orphan Documents Recorded    : 0 (-> Stored in OrphanDocument table & MinIO orphans/)
+Affected IDs (Ready)         : APP_021, APP_022, APP_023, APP_024, APP_025, APP_026, APP_027, APP_028, APP_029, APP_030, APP_031, APP_032, APP_033, APP_034, APP_035, APP_036, APP_037, APP_038, APP_039, APP_040
+
+ROUTING DISPOSITION TABLE
+--------------------------------------------------------------------------------
+Applicant ID   | Status             | Routing Destination       | Documents  | Issues / Notes                          
+---------------+--------------------+---------------------------+------------+-----------------------------------------
+APP_021        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_022        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_023        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_024        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_025        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_026        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_027        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_028        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_029        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_030        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_031        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_032        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_033        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_034        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_035        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_036        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_037        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_038        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_039        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+APP_040        | READY_FOR_REVIEW   | READY_FOR_REVIEW          | 5          | All checks passed                       
+--------------------------------------------------------------------------------
+
+DETAILED APPLICANT AUDIT TRAILS
+================================================================================
+[01] APPLICANT: APP_021
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[02] APPLICANT: APP_022
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[03] APPLICANT: APP_023
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[04] APPLICANT: APP_024
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[05] APPLICANT: APP_025
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[06] APPLICANT: APP_026
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[07] APPLICANT: APP_027
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[08] APPLICANT: APP_028
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[09] APPLICANT: APP_029
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[10] APPLICANT: APP_030
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[11] APPLICANT: APP_031
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[12] APPLICANT: APP_032
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[13] APPLICANT: APP_033
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[14] APPLICANT: APP_034
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[15] APPLICANT: APP_035
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[16] APPLICANT: APP_036
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[17] APPLICANT: APP_037
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[18] APPLICANT: APP_038
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[19] APPLICANT: APP_039
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+[20] APPLICANT: APP_040
+     Status              : READY_FOR_REVIEW
+     Routing Destination : READY_FOR_REVIEW
+     Valid for Pipeline  : True
+     Total Documents     : 5
+     Documents Present   : CommonApp.pdf, letter_rec1.pdf, letter_rec2.pdf, supplement.pdf, transcript.pdf
+--------------------------------------------------------------------------------
+
+PIPELINE HALT ENFORCEMENT & HANDOFF
+================================================================================
+Affected IDs for Summarizing Agent: ['APP_021', 'APP_022', 'APP_023', 'APP_024', 'APP_025', 'APP_026', 'APP_027', 'APP_028', 'APP_029', 'APP_030', 'APP_031', 'APP_032', 'APP_033', 'APP_034', 'APP_035', 'APP_036', 'APP_037', 'APP_038', 'APP_039', 'APP_040']
+Saved to: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\affected_ids_root_compose.json
+Execution hard stop enforced immediately after Manifest Gate validation.
+No downstream OCR parsers, LLM gateways, VLM agents, or summarizers invoked.
+================================================================================
+
+END OF AUDIT LOG
+================================================================================

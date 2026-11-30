@@ -1,0 +1,11 @@
+locator.waitFor: Timeout 30000ms exceeded.
+Call log:
+  - waiting for getByText(/final decision recorded/i).first() to be visible
+
+    at review (D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\probe_browser.cjs:168:60)
+    at async D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\probe_browser.cjs:235:5 {
+  log: [
+    '  - waiting for getByText(/final decision recorded/i).first() to be visible'
+  ],
+  name: 'TimeoutError'
+}

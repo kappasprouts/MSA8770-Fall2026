@@ -1,0 +1,15 @@
+[
+  {
+    "name": "officer signed in",
+    "destination": "/applicant-review?appId=APP_021"
+  },
+  {
+    "name": "Applicant selector switches to the correct dossier and documents, preserves the URL, and omits the failed run"
+  },
+  {
+    "name": "Direct failed-dossier link displays an error and Back returns to the dashboard"
+  },
+  {
+    "name": "Browser scenario completed"
+  }
+]

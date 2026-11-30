@@ -1,0 +1,1831 @@
+{
+  "run": {
+    "app_id": "APP_029",
+    "documents_sent": {
+      "CommonApp.pdf": [
+        1,
+        2,
+        3
+      ],
+      "letter_rec1.pdf": [
+        1
+      ],
+      "letter_rec2.pdf": [
+        1
+      ],
+      "supplement.pdf": [
+        1
+      ],
+      "transcript.pdf": [
+        1,
+        2
+      ]
+    },
+    "documents_withheld": {},
+    "policies_retrieved": [
+      {
+        "policy_id": "POL-001",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.662,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-003",
+        "title": "Academic Rigor & Contextual GPA Evaluation",
+        "similarity": 0.674,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-006",
+        "title": "Standardized Testing Distributions",
+        "similarity": 0.726,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-007",
+        "title": "The Academic Index (AI) Formula",
+        "similarity": 0.652,
+        "query": "standardized testing SAT ACT test optional academic index"
+      },
+      {
+        "policy_id": "POL-009",
+        "title": "Extracurricular Impact Tiers",
+        "similarity": 0.608,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-012",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.624,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-013",
+        "title": "Intellectual Curiosity & Institutional Contribution",
+        "similarity": 0.658,
+        "query": "extracurricular activities awards leadership intellectual curiosity"
+      },
+      {
+        "policy_id": "POL-014",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.609,
+        "query": "academic rigor AP IB dual enrollment GPA class rank"
+      },
+      {
+        "policy_id": "POL-015",
+        "title": "Recommendation Weight & Letters of Evaluation",
+        "similarity": 0.575,
+        "query": "holistic academic review institutional contribution"
+      }
+    ],
+    "attempts": 6,
+    "runtime_seconds": 554.4,
+    "validation": {
+      "passed": true,
+      "failed_sections": {},
+      "load_problems": [],
+      "calls": [
+        {
+          "section": "academic",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 6184,
+            "output_tokens": 1290,
+            "seconds": 140.9
+          },
+          "errors": []
+        },
+        {
+          "section": "engagement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 3916,
+            "output_tokens": 601,
+            "seconds": 47.8
+          },
+          "errors": []
+        },
+        {
+          "section": "recommendation",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 2612,
+            "output_tokens": 1482,
+            "seconds": 109.9
+          },
+          "errors": []
+        },
+        {
+          "section": "supplement",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 1469,
+            "output_tokens": 685,
+            "seconds": 46.0
+          },
+          "errors": []
+        },
+        {
+          "section": "policy",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 8125,
+            "output_tokens": 1061,
+            "seconds": 122.5
+          },
+          "errors": []
+        },
+        {
+          "section": "synthesis",
+          "attempt": 1,
+          "usage": {
+            "prompt_tokens": 8183,
+            "output_tokens": 730,
+            "seconds": 85.0
+          },
+          "errors": []
+        }
+      ]
+    },
+    "run_status": "DOSSIER_READY"
+  },
+  "applicant_dossier": {
+    "app_id": "APP_029",
+    "applicant_demographics": {
+      "first_name": "Cameron",
+      "last_name": "Young",
+      "name_of_hs": "Albany High School",
+      "country": "USA",
+      "region": "Northeast",
+      "intended_major": "Business, Economics, Computer Science",
+      "admission_year": 2026,
+      "admission_term": "F"
+    },
+    "academic_profile": {
+      "document_facts": {
+        "unweighted_gpa": 4,
+        "weighted_gpa": 5.19,
+        "class_rank": "9/436",
+        "sat_superscore": 1580,
+        "act_superscore": null,
+        "intended_major": "Business, Economics, Computer Science",
+        "high_school": "Albany High School",
+        "expected_graduation": "2026"
+      },
+      "ap_courses_on_transcript": [
+        {
+          "course": "AP Computer Science A",
+          "grade_level": "10",
+          "final_grade": "A-"
+        },
+        {
+          "course": "AP English Language",
+          "grade_level": "10",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP Comparative Government",
+          "grade_level": "10",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP English Literature",
+          "grade_level": "10",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP Physics 1",
+          "grade_level": "10",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP Seminar",
+          "grade_level": "10",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP Environmental Science",
+          "grade_level": "11",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP Spanish Language",
+          "grade_level": "11",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP Psychology",
+          "grade_level": "11",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP World History",
+          "grade_level": "11",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP Computer Science Principles",
+          "grade_level": "11",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP Physics C Electricity and Magnetism",
+          "grade_level": "11",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP Macroeconomics",
+          "grade_level": "12",
+          "final_grade": "A"
+        },
+        {
+          "course": "AP European History",
+          "grade_level": "12",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP French Language",
+          "grade_level": "12",
+          "final_grade": "A-"
+        },
+        {
+          "course": "AP Art History",
+          "grade_level": "12",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP Calculus AB",
+          "grade_level": "12",
+          "final_grade": "B+"
+        },
+        {
+          "course": "AP Microeconomics",
+          "grade_level": "12",
+          "final_grade": "A"
+        }
+      ],
+      "ap_exam_scores": [],
+      "summary": "The applicant has a weighted GPA of 5.19 and an unweighted GPA of 4.0, ranked 9th out of 436 students. They have taken 18 AP courses, including AP Calculus AB and AP Physics C, with grades ranging from A to B+. Their SAT superscore is 1580, and ACT scores are not reported. The transcript shows a progression of strong grades in both core and AP courses, with most grades being A or B+.",
+      "course_rigor": "The applicant has taken 18 AP courses across multiple subjects, including Computer Science, Physics, Economics, and Languages. The transcript shows a consistent pattern of high achievement, with grades predominantly at the A level in AP courses.",
+      "performance_patterns": "The applicant's performance is strong and consistent across all grade levels. In 9th grade, they earned an A- in English 9 and an A in Algebra I. In 10th grade, they earned A grades in AP English Language and AP Physics 1. In 11th grade, they earned A grades in AP Spanish Language and AP Psychology. In 12th grade, they earned A grades in AP Macroeconomics and AP Microeconomics.",
+      "strengths": [
+        "High academic achievement with a weighted GPA of 5.19.",
+        "Strong performance in AP courses, with most grades at the A level.",
+        "Consistent academic performance across all grade levels.",
+        "High SAT score of 1580."
+      ],
+      "concerns": [],
+      "evidence": [
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Unweighted GPA 4",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Weighted GPA 5.19",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Rank 9/436",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Superscored SAT Score 1580",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 1,
+          "quote": "AP Computer Science A A-",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 1,
+          "quote": "AP English Language A",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 2,
+          "quote": "AP Microeconomics A",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        },
+        {
+          "document": "transcript.pdf",
+          "page": 2,
+          "quote": "AP Calculus AB B+",
+          "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+        }
+      ]
+    },
+    "engagement_profile": {
+      "activities": [
+        {
+          "activity": "Varsity soccer player",
+          "role_and_description": "Varsity soccer player",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        },
+        {
+          "activity": "Animal shelter volunteer",
+          "role_and_description": "Animal shelter volunteer",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        },
+        {
+          "activity": "Yearbook photographer",
+          "role_and_description": "Yearbook photographer",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        },
+        {
+          "activity": "Student council representative",
+          "role_and_description": "Student council representative",
+          "years": "Not reported",
+          "hours_per_week": "Not reported"
+        }
+      ],
+      "awards": [
+        "Robotics competition team award",
+        "School academic honor roll",
+        "School leadership award",
+        "District art competition finalist",
+        "Regional science fair finalist"
+      ],
+      "summary": "The applicant is involved in varsity soccer, animal shelter volunteering, yearbook photography, and student council. They have received awards for robotics, academic honor roll, leadership, district art, and regional science fair.",
+      "leadership_service_employment": "",
+      "themes": [],
+      "assessment": "The applicant has documented involvement in extracurricular activities including sports, volunteering, and student leadership. They have also received multiple awards in academic and competitive areas.",
+      "evidence": [
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Varsity soccer player",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Animal shelter volunteer",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Yearbook photographer",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Student council representative",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Robotics competition team award",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "School academic honor roll",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "School leadership award",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "District art competition finalist",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "CommonApp.pdf",
+          "page": 2,
+          "quote": "Regional science fair finalist",
+          "verification_status": "TEXT_VERIFIED"
+        }
+      ]
+    },
+    "recommendation_profile": {
+      "recommenders": [
+        {
+          "name": "Rowan Gray",
+          "role": "School counselor",
+          "document": "letter_rec1.pdf",
+          "relationship": "wrote in capacity as school counselor",
+          "key_observations": [
+            "The academic record reports an unweighted GPA of 4 and a weighted GPA of 5.19",
+            "class rank reported as 9/436",
+            "participation in Varsity soccer player, Animal shelter volunteer, Yearbook photographer, Student council representative",
+            "Reported recognitions include Robotics competition team award, School academic honor roll, School leadership award, District art competition finalist, Regional science fair finalist",
+            "Cameron has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+            "A useful next step will be to choose a few priorities and explain how those commitments support longer-term learning",
+            "I recommend Cameron Young for thoughtful consideration",
+            "I believe an environment with constructive feedback and challenging questions would support continued growth"
+          ]
+        },
+        {
+          "name": "Avery Patel",
+          "role": "Academic teacher",
+          "document": "letter_rec2.pdf",
+          "relationship": "wrote in capacity as academic teacher",
+          "key_observations": [
+            "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+            "Cameron learned to describe the method step by step and respond to questions about its limits",
+            "The student is still developing concision, but treats feedback as something to use",
+            "I value this combination of persistence and openness in students entering college",
+            "The stated interest in Business, Economics, Computer Science offers a direction for further exploration",
+            "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+            "I recommend Cameron Young for thoughtful consideration",
+            "I believe an environment with constructive feedback and challenging questions would support continued growth"
+          ]
+        }
+      ],
+      "summary": "Both recommenders state they are pleased to recommend Cameron Young for undergraduate consideration. The school counselor highlights academic performance (GPA, class rank) and extracurricular activities, noting the student\u2019s curiosity and need to prioritize commitments. The academic teacher describes classroom behavior, emphasizing willingness to revise arguments and openness to feedback, and supports the student\u2019s stated academic interests.",
+      "common_themes": [
+        "Cameron Young is recommended for thoughtful consideration by both recommenders.",
+        "Both recommenders believe an environment with constructive feedback and challenging questions would support continued growth.",
+        "Both mention Cameron\u2019s interest in Business, Economics, and Computer Science.",
+        "Both note Cameron\u2019s openness to feedback and willingness to revise ideas."
+      ],
+      "strengths_identified": [
+        "Academic performance: unweighted GPA of 4, weighted GPA of 5.19, class rank 9/436.",
+        "Curiosity about connecting academic interests with responsibilities of working alongside others.",
+        "Willingness to revise arguments when presented with unsupported assumptions.",
+        "Ability to describe methods step by step and respond to questions about limits.",
+        "Treats feedback as something to use.",
+        "Persistence and openness to feedback.",
+        "Interest in Business, Economics, and Computer Science.",
+        "Strong academic record and recognitions including Robotics award, honor roll, leadership award, art finalist, and science fair finalist."
+      ],
+      "evidence": [
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "The academic record reports an unweighted GPA of 4 and a weighted GPA of 5.19",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "class rank reported as 9/436",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "participation in Varsity soccer player, Animal shelter volunteer, Yearbook photographer, Student council representative",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "Reported recognitions include Robotics competition team award, School academic honor roll, School leadership award, District art competition finalist, Regional science fair finalist",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "Cameron has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "A useful next step will be to choose a few priorities and explain how those commitments support longer-term learning",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "I recommend Cameron Young for thoughtful consideration",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec1.pdf",
+          "page": 1,
+          "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "Cameron learned to describe the method step by step and respond to questions about its limits",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "The student is still developing concision, but treats feedback as something to use",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "I value this combination of persistence and openness in students entering college",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "The stated interest in Business, Economics, Computer Science offers a direction for further exploration",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "I recommend Cameron Young for thoughtful consideration",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "letter_rec2.pdf",
+          "page": 1,
+          "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+          "verification_status": "TEXT_VERIFIED"
+        }
+      ]
+    },
+    "supplemental_essay_profile": {
+      "responses": [
+        {
+          "prompt": "Academic interests",
+          "summary": "The applicant is interested in business, economics, and computing to understand connected decisions. They intend to major in Business, Economics, Computer Science, aiming to develop analytical methods and communicate reasoning clearly through collaborative projects."
+        },
+        {
+          "prompt": "Activities and engagement",
+          "summary": "The applicant is a varsity soccer player, animal shelter volunteer, yearbook photographer, and student council representative."
+        },
+        {
+          "prompt": "Recognition",
+          "summary": "The applicant received awards including Robotics competition team award, School academic honor roll, School leadership award, District art competition finalist, and Regional science fair finalist."
+        },
+        {
+          "prompt": "Additional applicant context",
+          "summary": "Not reported."
+        },
+        {
+          "prompt": "Community contribution",
+          "summary": "The applicant would contribute by listening carefully, participating consistently, and helping a group identify the next useful step. They hope to learn from classmates with different interests and experiences."
+        }
+      ],
+      "summary": "The applicant expresses interest in business, economics, and computing, aiming for a major in Business, Economics, Computer Science. They are involved in sports, volunteering, photography, and student leadership. They have received multiple academic and extracurricular awards. They plan to contribute to community through active participation and learning from diverse peers.",
+      "major_themes": [
+        "Interest in interdisciplinary fields: business, economics, computing",
+        "Intention to major in Business, Economics, Computer Science",
+        "Commitment to collaborative learning and communication",
+        "Active involvement in extracurricular activities",
+        "Recognition through academic and competitive achievements",
+        "Desire to contribute to community through listening and learning"
+      ],
+      "evidence": [
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "I am interested in business, economics, and computing because each offers ways to understand connected decisions.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "My intended major is Business, Economics, Computer Science.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "Varsity soccer player, Animal shelter volunteer, Yearbook photographer, Student council representative",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "Robotics competition team award, School academic honor roll, School leadership award, District art competition finalist, Regional science fair finalist",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+          "verification_status": "TEXT_VERIFIED"
+        },
+        {
+          "document": "supplement.pdf",
+          "page": 1,
+          "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+          "verification_status": "TEXT_VERIFIED"
+        }
+      ]
+    },
+    "strengths": [
+      {
+        "strength": "High academic achievement with a weighted GPA of 5.19 and class rank of 9/436.",
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Weighted GPA 5.19",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Rank 9/436",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Strong performance in AP courses, with grades predominantly at the A level.",
+        "evidence": [
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP English Language A",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 2,
+            "quote": "AP Microeconomics A",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Openness to feedback and willingness to revise arguments in academic settings.",
+        "evidence": [
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "Cameron learned to describe the method step by step and respond to questions about its limits",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Demonstrated leadership and engagement through multiple extracurricular roles.",
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Student council representative",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "School leadership award",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "strength": "Clear intent to major in Business, Economics, Computer Science with focus on analytical and collaborative skills.",
+        "evidence": [
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "My intended major is Business, Economics, Computer Science.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      }
+    ],
+    "policy_assessment": [
+      {
+        "policy_id": "POL-001",
+        "criterion": "Academic achievement and rigor",
+        "alignment": "aligned",
+        "findings": "The applicant demonstrates high academic achievement with a weighted GPA of 5.19, unweighted GPA of 4.0, and class rank of 9/436. They have taken 18 AP courses across multiple subjects, with grades predominantly at the A level, indicating strong academic rigor.",
+        "evidence_ids": [
+          "E002",
+          "E003",
+          "E004",
+          "E005",
+          "E006",
+          "E007",
+          "E008",
+          "E013"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Weighted GPA 5.19",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Rank 9/436",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Superscored SAT Score 1580",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP Computer Science A A-",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP English Language A",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 2,
+            "quote": "AP Microeconomics A",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 2,
+            "quote": "AP Calculus AB B+",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-003",
+        "criterion": "Standardized test performance",
+        "alignment": "aligned",
+        "findings": "The applicant has a superscored SAT score of 1580, which is a strong performance and meets the policy's requirement for evaluating standardized test performance.",
+        "evidence_ids": [
+          "E004"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Superscored SAT Score 1580",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-006",
+        "criterion": "Extracurricular engagement and leadership",
+        "alignment": "aligned",
+        "findings": "The applicant is involved in varsity soccer, animal shelter volunteering, yearbook photography, and student council. They have received awards for leadership, academic honor roll, and competitive achievements, demonstrating engagement and leadership.",
+        "evidence_ids": [
+          "E009",
+          "E010",
+          "E011",
+          "E012",
+          "E013",
+          "E014",
+          "E015",
+          "E016",
+          "E017"
+        ],
+        "evidence": [
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Varsity soccer player",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Animal shelter volunteer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Yearbook photographer",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Student council representative",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "School academic honor roll",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "School leadership award",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "District art competition finalist",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Regional science fair finalist",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-007",
+        "criterion": "Academic growth and intellectual curiosity",
+        "alignment": "aligned",
+        "findings": "The applicant shows intellectual curiosity by connecting academic interests with responsibilities of working alongside others. They are open to feedback and willing to revise arguments, indicating growth and critical thinking.",
+        "evidence_ids": [
+          "E022",
+          "E026",
+          "E028",
+          "E030"
+        ],
+        "evidence": [
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "Cameron has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "Cameron learned to describe the method step by step and respond to questions about its limits",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "I value this combination of persistence and openness in students entering college",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-009",
+        "criterion": "Commitment to collaborative learning",
+        "alignment": "aligned",
+        "findings": "The applicant expresses a desire to contribute by listening carefully, participating consistently, and helping a group identify the next useful step. They also hope to learn from classmates with different interests and experiences, showing commitment to collaboration.",
+        "evidence_ids": [
+          "E040",
+          "E041"
+        ],
+        "evidence": [
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-012",
+        "criterion": "Academic focus and major alignment",
+        "alignment": "aligned",
+        "findings": "The applicant intends to major in Business, Economics, Computer Science and expresses interest in developing analytical methods and communicating reasoning clearly through collaborative projects, aligning with their academic focus.",
+        "evidence_ids": [
+          "E036",
+          "E037"
+        ],
+        "evidence": [
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "My intended major is Business, Economics, Computer Science.",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "supplement.pdf",
+            "page": 1,
+            "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-013",
+        "criterion": "Recommendation support",
+        "alignment": "aligned",
+        "findings": "Both recommenders state they recommend the applicant for thoughtful consideration. They highlight academic performance, extracurricular involvement, openness to feedback, and interest in the intended major, providing strong support.",
+        "evidence_ids": [
+          "E024",
+          "E033",
+          "E020",
+          "E021",
+          "E022",
+          "E026",
+          "E028",
+          "E030",
+          "E031"
+        ],
+        "evidence": [
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "I recommend Cameron Young for thoughtful consideration",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "I recommend Cameron Young for thoughtful consideration",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "participation in Varsity soccer player, Animal shelter volunteer, Yearbook photographer, Student council representative",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "Reported recognitions include Robotics competition team award, School academic honor roll, School leadership award, District art competition finalist, Regional science fair finalist",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec1.pdf",
+            "page": 1,
+            "quote": "Cameron has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "Cameron learned to describe the method step by step and respond to questions about its limits",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "I value this combination of persistence and openness in students entering college",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "The stated interest in Business, Economics, Computer Science offers a direction for further exploration",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-014",
+        "criterion": "Performance in challenging coursework",
+        "alignment": "aligned",
+        "findings": "The applicant has taken 18 AP courses, including advanced subjects like AP Calculus AB, AP Physics C, and AP Computer Science, with grades ranging from A to B+. This demonstrates performance in challenging coursework.",
+        "evidence_ids": [
+          "E005",
+          "E006",
+          "E007",
+          "E008",
+          "E013"
+        ],
+        "evidence": [
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP Computer Science A A-",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 1,
+            "quote": "AP English Language A",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 2,
+            "quote": "AP Microeconomics A",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "transcript.pdf",
+            "page": 2,
+            "quote": "AP Calculus AB B+",
+            "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+          },
+          {
+            "document": "CommonApp.pdf",
+            "page": 2,
+            "quote": "Robotics competition team award",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      },
+      {
+        "policy_id": "POL-015",
+        "criterion": "Evidence of resilience and adaptability",
+        "alignment": "aligned",
+        "findings": "The applicant demonstrates resilience and adaptability by revising arguments when presented with unsupported assumptions and by treating feedback as something to use. They also show persistence and openness to feedback.",
+        "evidence_ids": [
+          "E026",
+          "E028",
+          "E029",
+          "E030"
+        ],
+        "evidence": [
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "Cameron learned to describe the method step by step and respond to questions about its limits",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "The student is still developing concision, but treats feedback as something to use",
+            "verification_status": "TEXT_VERIFIED"
+          },
+          {
+            "document": "letter_rec2.pdf",
+            "page": 1,
+            "quote": "I value this combination of persistence and openness in students entering college",
+            "verification_status": "TEXT_VERIFIED"
+          }
+        ]
+      }
+    ],
+    "review_notes": [],
+    "holistic_assessment": "The applicant demonstrates strong academic performance with a weighted GPA of 5.19 and class rank of 9/436, supported by 18 AP courses and a superscored SAT of 1580. They show intellectual curiosity and adaptability through classroom behavior that includes revising arguments and responding to feedback. Extracurricular involvement includes varsity soccer, volunteering, yearbook photography, and student council, with recognition in robotics, art, and science competitions. Both recommenders endorse the applicant\u2019s academic record, engagement, and openness to growth, noting their interest in interdisciplinary fields and commitment to collaborative learning. The applicant expresses a clear intent to major in Business, Economics, Computer Science and aims to develop analytical and communication skills through collaborative projects.",
+    "evidence_map": [
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Unweighted GPA 4",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Weighted GPA 5.19",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Rank 9/436",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored SAT Score 1580",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Computer Science A A-",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP English Language A",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 2,
+        "quote": "AP Microeconomics A",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "academic_profile",
+        "document": "transcript.pdf",
+        "page": 2,
+        "quote": "AP Calculus AB B+",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Varsity soccer player",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Animal shelter volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Yearbook photographer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Student council representative",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School academic honor roll",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School leadership award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "District art competition finalist",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "engagement_profile",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Regional science fair finalist",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "The academic record reports an unweighted GPA of 4 and a weighted GPA of 5.19",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "class rank reported as 9/436",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "participation in Varsity soccer player, Animal shelter volunteer, Yearbook photographer, Student council representative",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "Reported recognitions include Robotics competition team award, School academic honor roll, School leadership award, District art competition finalist, Regional science fair finalist",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "Cameron has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "A useful next step will be to choose a few priorities and explain how those commitments support longer-term learning",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "I recommend Cameron Young for thoughtful consideration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The resulting response was stronger because the student returned to the question rather than defending the original wording",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "Cameron learned to describe the method step by step and respond to questions about its limits",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The student is still developing concision, but treats feedback as something to use",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I value this combination of persistence and openness in students entering college",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The stated interest in Business, Economics, Computer Science offers a direction for further exploration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I would encourage coursework that demands careful reasoning, clear communication, and collaboration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I recommend Cameron Young for thoughtful consideration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "recommendation_profile",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I believe an environment with constructive feedback and challenging questions would support continued growth",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I am interested in business, economics, and computing because each offers ways to understand connected decisions.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "My intended major is Business, Economics, Computer Science.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Varsity soccer player, Animal shelter volunteer, Yearbook photographer, Student council representative",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "Robotics competition team award, School academic honor roll, School leadership award, District art competition finalist, Regional science fair finalist",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "supplemental_essay_profile",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Weighted GPA 5.19",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Rank 9/436",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP English Language A",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "strengths",
+        "document": "transcript.pdf",
+        "page": 2,
+        "quote": "AP Microeconomics A",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "Cameron learned to describe the method step by step and respond to questions about its limits",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Student council representative",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School leadership award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "My intended major is Business, Economics, Computer Science.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "strengths",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Weighted GPA 5.19",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Rank 9/436",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored SAT Score 1580",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Computer Science A A-",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP English Language A",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 2,
+        "quote": "AP Microeconomics A",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 2,
+        "quote": "AP Calculus AB B+",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Superscored SAT Score 1580",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Varsity soccer player",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Animal shelter volunteer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Yearbook photographer",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Student council representative",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School academic honor roll",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "School leadership award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "District art competition finalist",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Regional science fair finalist",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "Cameron has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "Cameron learned to describe the method step by step and respond to questions about its limits",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I value this combination of persistence and openness in students entering college",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I would contribute by listening carefully, participating consistently, and helping a group identify the next useful step.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to learn from classmates whose interests and experiences differ from my own.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "My intended major is Business, Economics, Computer Science.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "supplement.pdf",
+        "page": 1,
+        "quote": "I hope to develop stronger analytical methods and learn to communicate my reasoning clearly.",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "I recommend Cameron Young for thoughtful consideration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I recommend Cameron Young for thoughtful consideration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "participation in Varsity soccer player, Animal shelter volunteer, Yearbook photographer, Student council representative",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "Reported recognitions include Robotics competition team award, School academic honor roll, School leadership award, District art competition finalist, Regional science fair finalist",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec1.pdf",
+        "page": 1,
+        "quote": "Cameron has shown curiosity about connecting academic interests with the responsibilities of working alongside others",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "Cameron learned to describe the method step by step and respond to questions about its limits",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I value this combination of persistence and openness in students entering college",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The stated interest in Business, Economics, Computer Science offers a direction for further exploration",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP Computer Science A A-",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 1,
+        "quote": "AP English Language A",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 2,
+        "quote": "AP Microeconomics A",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "transcript.pdf",
+        "page": 2,
+        "quote": "AP Calculus AB B+",
+        "verification_status": "UNVERIFIED_IMAGE_SOURCE"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "CommonApp.pdf",
+        "page": 2,
+        "quote": "Robotics competition team award",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "In a classroom discussion about evidence, Cameron offered an initial explanation and then reconsidered it when another student identified an unsupported assumption",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "Cameron learned to describe the method step by step and respond to questions about its limits",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "The student is still developing concision, but treats feedback as something to use",
+        "verification_status": "TEXT_VERIFIED"
+      },
+      {
+        "section": "policy_assessment",
+        "document": "letter_rec2.pdf",
+        "page": 1,
+        "quote": "I value this combination of persistence and openness in students entering college",
+        "verification_status": "TEXT_VERIFIED"
+      }
+    ],
+    "generated_at": "2026-11-30 02:05:28.529795+00:00",
+    "updated_at": "2026-11-30 02:05:28.529795+00:00"
+  }
+}

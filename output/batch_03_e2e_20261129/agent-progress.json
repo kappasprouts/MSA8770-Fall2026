@@ -1,0 +1,725 @@
+{
+  "timestamp_utc": "2026-11-30T03:20:44.407627+00:00",
+  "event": "affected_ids_batch03_loopback.json",
+  "counts": {
+    "COMPLETED": 11,
+    "ESCALATED": 9
+  },
+  "not_started": 0,
+  "applicants": {
+    "APP_021": {
+      "snapshot": "APP_021_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 462.8,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 93,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 87
+    },
+    "APP_022": {
+      "snapshot": "APP_022_dossier.json",
+      "run_status": "AI_VALIDATION_FAILED",
+      "runtime_seconds": 330.3,
+      "validation_passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Madison High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Madison High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1
+          ]
+        },
+        "withheld": {}
+      }
+    },
+    "APP_023": {
+      "snapshot": "APP_023_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 455.8,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 83,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 68
+    },
+    "APP_024": {
+      "snapshot": "APP_024_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 450.7,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 80,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 72
+    },
+    "APP_025": {
+      "snapshot": "APP_025_dossier.json",
+      "run_status": "AI_VALIDATION_FAILED",
+      "runtime_seconds": 314.9,
+      "validation_passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Austin High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1
+          ]
+        },
+        "withheld": {}
+      }
+    },
+    "APP_026": {
+      "snapshot": "APP_026_dossier.json",
+      "run_status": "AI_VALIDATION_FAILED",
+      "runtime_seconds": 301.5,
+      "validation_passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1
+          ]
+        },
+        "withheld": {}
+      }
+    },
+    "APP_027": {
+      "snapshot": "APP_027_dossier.json",
+      "run_status": "AI_VALIDATION_FAILED",
+      "runtime_seconds": 339.0,
+      "validation_passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Columbus High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1
+          ]
+        },
+        "withheld": {}
+      }
+    },
+    "APP_028": {
+      "snapshot": "APP_028_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 385.4,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 70,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 61
+    },
+    "APP_029": {
+      "snapshot": "APP_029_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 554.4,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2,
+            3
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 96,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 82
+    },
+    "APP_030": {
+      "snapshot": "APP_030_dossier.json",
+      "run_status": "AI_VALIDATION_FAILED",
+      "runtime_seconds": 374.1,
+      "validation_passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Phoenix High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      }
+    },
+    "APP_031": {
+      "snapshot": "APP_031_dossier.json",
+      "run_status": "AI_VALIDATION_FAILED",
+      "runtime_seconds": 334.9,
+      "validation_passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Raleigh High School Academic Transcript.pdf page 1, which was not provided."
+        ]
+      },
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      }
+    },
+    "APP_032": {
+      "snapshot": "APP_032_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 427.1,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 65,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 59
+    },
+    "APP_033": {
+      "snapshot": "APP_033_dossier.json",
+      "run_status": "AI_VALIDATION_FAILED",
+      "runtime_seconds": 419.6,
+      "validation_passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: quote \"Unweighted GPA 3.76\" is not on CommonApp.pdf page 1.",
+          "output: quote \"Weighted GPA 5.01\" is not on CommonApp.pdf page 1.",
+          "output: quote \"Rank 33/336\" is not on CommonApp.pdf page 1."
+        ]
+      },
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2,
+            3
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      }
+    },
+    "APP_034": {
+      "snapshot": "APP_034_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 521.6,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 109,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 101
+    },
+    "APP_035": {
+      "snapshot": "APP_035_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 499.5,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2,
+            3
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 84,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 71
+    },
+    "APP_036": {
+      "snapshot": "APP_036_dossier.json",
+      "run_status": "AI_VALIDATION_FAILED",
+      "runtime_seconds": 271.4,
+      "validation_passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided.",
+          "output: cites Denver High School Academic Transcript.pdf page 1, which was not provided.",
+          "output: cites Common Application.pdf page 2, which was not provided."
+        ]
+      },
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1
+          ]
+        },
+        "withheld": {}
+      }
+    },
+    "APP_037": {
+      "snapshot": "APP_037_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 477.3,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2,
+            3
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 81,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 74
+    },
+    "APP_038": {
+      "snapshot": "APP_038_dossier.json",
+      "run_status": "AI_VALIDATION_FAILED",
+      "runtime_seconds": 300.3,
+      "validation_passed": false,
+      "failed_sections": {
+        "academic": [
+          "output: cites Richmond High School Academic Transcript page 1, which was not provided.",
+          "output: cites Richmond High School Academic Transcript page 1, which was not provided.",
+          "output: cites Richmond High School Academic Transcript page 1, which was not provided.",
+          "output: cites Education and enrollment page 2, which was not provided.",
+          "output: cites Richmond High School Academic Transcript page 1, which was not provided.",
+          "output: cites Richmond High School Academic Transcript page 1, which was not provided.",
+          "output: cites Education and enrollment page 2, which was not provided.",
+          "output: cites Education and enrollment page 2, which was not provided."
+        ]
+      },
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1
+          ]
+        },
+        "withheld": {}
+      }
+    },
+    "APP_039": {
+      "snapshot": "APP_039_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 453.6,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 77,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 71
+    },
+    "APP_040": {
+      "snapshot": "APP_040_dossier.json",
+      "run_status": "DOSSIER_READY",
+      "runtime_seconds": 427.7,
+      "validation_passed": true,
+      "failed_sections": {},
+      "inputs": {
+        "sent": {
+          "CommonApp.pdf": [
+            1,
+            2
+          ],
+          "letter_rec1.pdf": [
+            1
+          ],
+          "letter_rec2.pdf": [
+            1
+          ],
+          "supplement.pdf": [
+            1
+          ],
+          "transcript.pdf": [
+            1,
+            2
+          ]
+        },
+        "withheld": {}
+      },
+      "citations": 75,
+      "missing_source_pages": 0,
+      "text_verified_quotes_missing_from_original": 0,
+      "quote_matches_original": 64
+    }
+  }
+}

@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-e2e-scheduler\ingestion\event_consumer.py", line 220, in <module>
+    main()
+    ~~~~^^
+  File "D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-e2e-scheduler\ingestion\event_consumer.py", line 216, in main
+    process_event(args.event_file)
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-e2e-scheduler\ingestion\event_consumer.py", line 208, in process_event
+    process_one(state, key, app_id)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-e2e-scheduler\ingestion\event_consumer.py", line 90, in process_one
+    row = database_state(app_id)
+  File "D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-e2e-scheduler\ingestion\event_consumer.py", line 66, in database_state
+    cursor.execute(
+    ~~~~~~~~~~~~~~^
+        """
+        ^^^
+    ...<8 lines>...
+        (app_id,),
+        ^^^^^^^^^^
+    )
+    ^
+psycopg2.errors.UndefinedTable: relation "applicant_dossier" does not exist
+LINE 4:                            SELECT 1 FROM applicant_dossier d
+                                                 ^
+

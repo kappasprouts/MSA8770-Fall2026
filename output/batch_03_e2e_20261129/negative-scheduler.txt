@@ -1,0 +1,58 @@
+INFO:ingestion.scheduler:Executing scheduled overnight batch ingestion run...
+INFO:storage.storage_manager:Successfully connected to PostgreSQL at: postgresql+psycopg://postgres:***@127.0.0.1:25432/rsu_batch03_negative?connect_timeout=5
+INFO:storage.storage_manager:Successfully connected to MinIO at 127.0.0.1:29000 (bucket: admissions-batch03-negative)
+INFO:ingestion.batch_ingest:Pass 1 Complete: Staged 3 applicants from negative-fixture.csv
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_024/CommonApp.pdf (6668 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_024/letter_rec1.pdf (2895 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_024/letter_rec2.pdf (2853 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_024/supplement.pdf (2655 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_025/CommonApp.pdf (6625 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_025/letter_rec1.pdf (2857 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_025/letter_rec2.pdf (2863 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_025/supplement.pdf (2657 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_025/transcript.pdf (314540 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_026/CommonApp.pdf (6568 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_026/letter_rec1.pdf (2860 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_026/letter_rec2.pdf (2844 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_026/supplement.pdf (2634 bytes)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/APP_026/transcript.pdf (2688 bytes)
+WARNING:ingestion.batch_ingest:Case 3: Orphan document detected: transcript.pdf (detected_id: APP_098)
+INFO:storage.storage_manager:Uploaded to MinIO: s3://admissions-batch03-negative/orphans/b9597f0bcb11fa0abe7c155e75ece0dc14a7d1380fe9756ac656c5dbad913b2a/APP_098/transcript.pdf (318472 bytes)
+warning: The `fitz` API is deprecated and will be removed in future. Use `import pymupdf` instead.
+WARNING:ingestion.validation.untrusted_guard:[UntrustedContentGuard] Corrupt or unreadable PDF stream in 'transcript.pdf': Failed to open file 'D:\\Users\\miwi\\git\\MSA8770-Fall2026\\tmp\\batch03-negative-ld99y1mi\\APP_026\\transcript.pdf' as type pdf.
+INFO:ingestion.batch_ingest:Pass 2 Complete: Processed 15 documents across 3 applicants (1 orphans, 0 ready)
+
+================================================================================
+[1mRIVERVIEW ADMISSIONS: INGESTION & COMPLETENESS GATE SUMMARY[0m
+================================================================================
+Batch Directory : D:\Users\miwi\git\MSA8770-Fall2026\tmp\batch03-negative-ld99y1mi
+Timestamp       : 2026-11-30 01:12:01 UTC
+--------------------------------------------------------------------------------
+[1mTotal Processed :[0m 3
+[32m[1mValid           :[0m 0  (Application packet complete -> READY_FOR_REVIEW)
+[33m[1mAwaiting Materials:[0m 1  (Missing required documents -> Applicant Packet Update)
+[33m[1mIncomplete      :[0m 1  (Missing required fields -> Applicant Packet Update)
+[31m[1mError           :[0m 1  (Corrupted/Magic Bytes/Size -> Human Review)
+[36m[1mOrphans Recorded:[0m 1  (OrphanDocument table & MinIO 'orphans/')
+--------------------------------------------------------------------------------
+Applicant ID   | Status             | Routing Target            | Docs   | Action Details                          
+---------------+--------------------+---------------------------+--------+-----------------------------------------
+APP_024        | [33mAWAITING_MATERIALS[0m | Applicant Packet Update   | 4      | Missing: transcript                     
+APP_025        | [33mINCOMPLETE[0m         | Applicant Packet Update   | 5      | Missing: Email_Address                  
+APP_026        | [31mERROR[0m              | Human Review              | 5      | Alert: Invalid PDF magic bytes b'Synt...
+--------------------------------------------------------------------------------
+[1mAffected IDs (READY_FOR_REVIEW):[0m [36m[][0m
+[1mExported Affected IDs File     :[0m D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\affected_ids_negative_scheduler_20261130T011200950280Z_31ffa52c.json
+================================================================================
+
+Audit log successfully written to: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\negative-scheduler-report_20261130T011200950280Z_31ffa52c.txt
+
+================================================================================
+[HARD STOP] Ingestion and completeness check is complete.
+[HARD STOP] Audit report generated at: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\negative-scheduler-report_20261130T011200950280Z_31ffa52c.txt
+[HARD STOP] Affected IDs (0) exported to: D:\Users\miwi\git\MSA8770-Fall2026\output\batch_03_e2e_20261129\affected_ids_negative_scheduler_20261130T011200950280Z_31ffa52c.json
+[HARD STOP] Pipeline execution halted prior to the summarizing agent.
+================================================================================
+
+INFO:ingestion.scheduler:Overnight ingestion finished. Processed: 3 packets. Breakdown: {'READY_FOR_REVIEW': 0, 'AWAITING_MATERIALS': 1, 'INCOMPLETE': 1, 'ERROR': 1}
+INFO:ingestion.scheduler:No affected applicant IDs; skipping event consumer.

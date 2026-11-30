@@ -1,0 +1,1 @@
+Authentication is ready. Converted 0 legacy password(s) to salted hashes.

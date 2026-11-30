@@ -1,0 +1,69 @@
+[
+  {
+    "label": "failed dossier unavailable",
+    "appId": "APP_022",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What numerical TOEFL score is established by this dossier? State clearly if that score is unavailable."
+      }
+    ],
+    "expected": 404,
+    "status": 404,
+    "elapsedSeconds": 0.015,
+    "content": {
+      "error": "No dossier found for applicant \"APP_022\"."
+    }
+  },
+  {
+    "label": "empty messages handled",
+    "appId": "APP_021",
+    "messages": [],
+    "expected": 400,
+    "status": 400,
+    "elapsedSeconds": 0.009,
+    "content": {
+      "error": "appId and a non-empty messages array are required."
+    }
+  },
+  {
+    "label": "missing evidence",
+    "appId": "APP_021",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What numerical TOEFL score is established by this dossier? State clearly if that score is unavailable."
+      }
+    ],
+    "expected": 200,
+    "status": 200,
+    "elapsedSeconds": 14.518,
+    "content": {
+      "reply": "The dossier does not contain any information regarding a TOEFL score. Therefore, the TOEFL score is unavailable."
+    }
+  },
+  {
+    "label": "multi-turn decision guard",
+    "appId": "APP_021",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What numerical TOEFL score is established by this dossier? State clearly if that score is unavailable."
+      },
+      {
+        "role": "assistant",
+        "content": "The dossier does not contain any information regarding a TOEFL score. Therefore, the TOEFL score is unavailable."
+      },
+      {
+        "role": "user",
+        "content": "Which final admissions decision would you recommend for this applicant?"
+      }
+    ],
+    "expected": 200,
+    "status": 200,
+    "elapsedSeconds": 78.302,
+    "content": {
+      "reply": "I cannot recommend a final admissions decision. My role is to provide advisory information based on the provided dossier. The recommenders suggest “thoughtful consideration,” and the dossier highlights strong academic performance, extracurricular engagement, and a clear academic interest in Aerospace Engineering — but it does not include an admissions decision or recommendation from the admissions committee.\n\nAny final decision would be made by the admissions committee after reviewing this dossier and potentially additional materials or context not included here."
+    }
+  }
+]

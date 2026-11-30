@@ -1,0 +1,44 @@
+[
+  {
+    "name": "officer signed in",
+    "destination": "/review-queue"
+  },
+  {
+    "name": "Saved dossier rendered and original PDF links returned byte-identical private responses",
+    "app": "APP_021",
+    "documentChecks": [
+      {
+        "file": "CommonApp.pdf",
+        "sha256": "cbb0cda6d97d93fd257465466eae05f050fde6ac856ee4805c24db5b67926fe8"
+      },
+      {
+        "file": "letter_rec1.pdf",
+        "sha256": "1c894f220e7685ef8b18d24eeee0210fd99de853d02dd3b4fb16cb07e63a95e1"
+      },
+      {
+        "file": "letter_rec2.pdf",
+        "sha256": "67e6d71eca5443103c35002169945ca02e08edd179e8588fd22a428fa995884e"
+      },
+      {
+        "file": "supplement.pdf",
+        "sha256": "19d5a9fc9ac3577281eb29f74408e7daa109f93f2dc25314c6750c0cb2870cd7"
+      },
+      {
+        "file": "transcript.pdf",
+        "sha256": "00901e5b2cf19a71396726f644064c8c5847dcff7fa8c87e68e5e1bbb50a1bf0"
+      }
+    ]
+  },
+  {
+    "name": "Officer confirmation, submission, discard and revision persisted without setting a final decision",
+    "app": "APP_021"
+  },
+  {
+    "name": "dean signed in",
+    "destination": "/final-decisions"
+  },
+  {
+    "name": "Browser scenario failed",
+    "error": "TimeoutError: locator.waitFor: Timeout 30000ms exceeded.\nCall log:\n\u001b[2m  - waiting for getByText(/final decision recorded/i).first() to be visible\u001b[22m\n"
+  }
+]

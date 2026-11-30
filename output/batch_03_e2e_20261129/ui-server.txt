@@ -1,0 +1,8 @@
+▲ Next.js 16.4.3
+- Local:         http://127.0.0.1:3001
+- Network:       http://127.0.0.1:3001
+✓ Ready in 375ms
+✓ Running next.config.ts took 58ms
+Ollama chat result: { done_reason: 'stop', eval_count: 92, reply_length: 313 }
+Ollama chat result: { done_reason: 'stop', eval_count: 25, reply_length: 112 }
+Ollama chat result: { done_reason: 'stop', eval_count: 93, reply_length: 569 }

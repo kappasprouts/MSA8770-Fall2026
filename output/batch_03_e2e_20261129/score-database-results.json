@@ -1,0 +1,77 @@
+{
+  "before": [
+    {
+      "app_id": "APP_021",
+      "status": "READY_FOR_REVIEW",
+      "sat_math": null,
+      "sat_ebrw": null,
+      "superscored_sat_score": 1510,
+      "ap_test_scores": [
+        "AP Environmental Science",
+        "AP Human Geography",
+        "AP Art History"
+      ],
+      "act_composite": null,
+      "act_english": null,
+      "act_math": null
+    },
+    {
+      "app_id": "APP_022",
+      "status": "READY_FOR_REVIEW",
+      "sat_math": null,
+      "sat_ebrw": null,
+      "superscored_sat_score": null,
+      "ap_test_scores": [
+        "AP Art History"
+      ],
+      "act_composite": 34,
+      "act_english": null,
+      "act_math": null
+    }
+  ],
+  "after": [
+    {
+      "app_id": "APP_021",
+      "status": "READY_FOR_REVIEW",
+      "sat_math": 800,
+      "sat_ebrw": 800,
+      "superscored_sat_score": 1600,
+      "ap_test_scores": [
+        "AP Environmental Science",
+        "AP Human Geography",
+        "AP Art History",
+        {
+          "score": 5,
+          "subject": "Physics C"
+        }
+      ],
+      "act_composite": null,
+      "act_english": null,
+      "act_math": null
+    },
+    {
+      "app_id": "APP_022",
+      "status": "READY_FOR_REVIEW",
+      "sat_math": null,
+      "sat_ebrw": null,
+      "superscored_sat_score": null,
+      "ap_test_scores": [
+        "AP Art History"
+      ],
+      "act_composite": 36,
+      "act_english": 36,
+      "act_math": 36
+    }
+  ],
+  "orphans": [
+    {
+      "count": 1
+    }
+  ],
+  "fixture": {
+    "SAT math": 800,
+    "SAT EBRW": 800,
+    "ACT composite": 36,
+    "unmatched ACT rows": 1
+  }
+}

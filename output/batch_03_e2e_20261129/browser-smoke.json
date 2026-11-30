@@ -1,0 +1,18 @@
+[
+  {
+    "name": "officer signed in",
+    "destination": "/review-queue"
+  },
+  {
+    "name": "Processing Dashboard search, status filter, refresh and applicant count"
+  },
+  {
+    "name": "Statistics rendered with 20 records, decision filter, reset, geography toggle and print callback"
+  },
+  {
+    "name": "Officer denied Dean workspace; sign-out revoked the session"
+  },
+  {
+    "name": "Browser scenario completed"
+  }
+]
