@@ -174,6 +174,18 @@ class ManifestValidationGate:
                 errors.append(err)
                 seen_errors.add(err)
 
+        # 1b. Control 1: Scan for untrusted content & corrupt PDF streams before handoff
+        try:
+            from ingestion.validation.untrusted_guard import UntrustedContentGuard
+            is_safe, guard_findings = UntrustedContentGuard.scan_applicant(app)
+            if not is_safe:
+                for gf in guard_findings:
+                    if gf not in seen_errors:
+                        errors.append(gf)
+                        seen_errors.add(gf)
+        except Exception as exc:
+            pass
+
         for doc in app.documents:
             if not doc.exists:
                 e = f"Document missing from disk: {doc.filename}"
@@ -196,9 +208,10 @@ class ManifestValidationGate:
         if max_packet_bytes is not None:
             packet_bytes = sum(int(doc.file_size_bytes or 0) for doc in app.documents)
             if packet_bytes > max_packet_bytes:
-                errors.append(
-                    f"Packet size {packet_bytes} bytes exceeds maximum {max_packet_bytes} bytes"
-                )
+                e = f"Packet size {packet_bytes} bytes exceeds maximum {max_packet_bytes} bytes"
+                if e not in seen_errors:
+                    errors.append(e)
+                    seen_errors.add(e)
 
         # 2. Check Required Applicant Metadata Fields
         for req_field in self.required_fields:
@@ -228,15 +241,19 @@ class ManifestValidationGate:
                     not minimum <= score <= maximum
                     or score % increment != 0
                     ):
-                    errors.append(
+                    e = (
                         f"Invalid {field_name}: {raw_value}. "
                         f"Expected {minimum}-{maximum}"
                     )
+                    if e not in seen_errors:
+                        errors.append(e)
+                        seen_errors.add(e)
 
             except (ValueError, TypeError):
-                errors.append(
-                    f"Invalid {field_name}: {raw_value}. Expected numeric score."
-                )
+                e = f"Invalid {field_name}: {raw_value}. Expected numeric score."
+                if e not in seen_errors:
+                    errors.append(e)
+                    seen_errors.add(e)
 
         # 3. Check Required Document Checklist Items (only from valid/existing documents)
         present_types: Set[str] = set()
@@ -301,6 +318,14 @@ class ManifestValidationGate:
             is_valid = True
         routing = derive_routing_destination(status.value, self.routing_rules)
 
+        details: Dict[str, Any] = {
+            "metadata_fields_count": len(app.metadata),
+            "subfolder": str(app.subfolder_path) if app.subfolder_path else None,
+            "routing_destination": routing,
+        }
+        if status == GateStatus.ERROR:
+            details["quarantined_for"] = "IT_REVIEW"
+
         return RoutedApplicant(
             applicant_id=app.applicant_id,
             status=status,
@@ -311,10 +336,7 @@ class ManifestValidationGate:
             errors=errors,
             documents_present=[d.filename for d in app.documents],
             total_documents=len(app.documents),
-            details={
-                "metadata_fields_count": len(app.metadata),
-                "subfolder": str(app.subfolder_path) if app.subfolder_path else None,
-            },
+            details=details,
         )
 
     def evaluate_batch(self, applications: List[IngestedApplication]) -> ManifestGateResult:

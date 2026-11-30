@@ -28,6 +28,7 @@ from unittest.mock import patch
 # Ensure project root is in sys.path
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
+import fitz
 import pytest
 
 from ingestion.batch_ingest import (
@@ -58,8 +59,23 @@ def config_file():
     return Path("policy/ingestion_rules.yaml")
 
 
+def _create_valid_pdf_bytes(label: str) -> bytes:
+    """Create minimal structurally valid PDF bytes exceeding the 1 KB minimum size."""
+    doc = fitz.open()
+    page = doc.new_page()
+    page.insert_text((50, 72), f"Admissions Document: {label}")
+    for i in range(15):
+        page.insert_text(
+            (50, 110 + i * 18),
+            f"Curricular verification record {i}: {label}",
+        )
+    pdf_bytes = doc.tobytes(deflate=False)
+    doc.close()
+    return pdf_bytes
+
+
 def _write_regression_batch(batch_path, app_id, first_name, document_names=()):
-    """Create a small first-year batch with only perimeter-valid PDFs."""
+    """Create a small first-year batch with structurally valid PDFs."""
     batch_path.mkdir()
     (batch_path / "applicant_data.csv").write_text(
         "App_ID,First_Name,Last_Name,Date_Of_Birth,Email_Address,Name_of_HS,"
@@ -73,7 +89,7 @@ def _write_regression_batch(batch_path, app_id, first_name, document_names=()):
         app_dir.mkdir()
         for index, filename in enumerate(document_names):
             (app_dir / filename).write_bytes(
-                PDF_MAGIC_BYTES + b"1.4\n" + bytes([65 + index]) * 2048
+                _create_valid_pdf_bytes(f"{app_id} {filename} {index}")
             )
 
 
@@ -231,7 +247,7 @@ def test_trust_boundary_1_perimeter_hygiene(tmp_path, config_file):
 
     # 5. Valid PDF file (passes perimeter hygiene)
     valid_file = tmp_path / "valid.pdf"
-    valid_file.write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + b"X" * 2048)
+    valid_file.write_bytes(_create_valid_pdf_bytes("valid perimeter test"))
     exists, readable, mime, err = ingestor.verify_file_trust_boundary(valid_file, "APP_TEST")
     assert exists is True
     assert readable is True
@@ -270,11 +286,11 @@ def test_two_pass_orphan_document_handling(tmp_path, config_file):
     # 2. Valid matched document for APP_001
     app_001_dir = batch_dir / "APP_001"
     app_001_dir.mkdir()
-    (app_001_dir / "transcript.pdf").write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + b"X" * 2000)
+    (app_001_dir / "transcript.pdf").write_bytes(_create_valid_pdf_bytes("APP_001 transcript"))
 
     # 3. Unmatched orphan document at root level (e.g. late LOR for non-existent APP_999)
     orphan_file = batch_dir / "APP_999_recommendation_letter.pdf"
-    orphan_file.write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + b"Y" * 2000)
+    orphan_file.write_bytes(_create_valid_pdf_bytes("APP_999 orphan recommendation letter"))
 
     storage = StorageManager(
         database_url=f"sqlite:///{tmp_path / 'orphan_test_store.db'}",
@@ -608,15 +624,15 @@ def test_case_2_db_lookup_late_arriving_document(tmp_path, config_file):
     # APP_001 docs
     app_001_dir = batch_dir / "APP_001"
     app_001_dir.mkdir()
-    (app_001_dir / "transcript.pdf").write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + b"A" * 2000)
+    (app_001_dir / "transcript.pdf").write_bytes(_create_valid_pdf_bytes("APP_001 transcript"))
 
     # Late-arriving transcript for APP_042 (existing in DB only)
     late_doc = batch_dir / "APP_042_transcript.pdf"
-    late_doc.write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + b"T" * 2000)
+    late_doc.write_bytes(_create_valid_pdf_bytes("APP_042 late transcript"))
 
     # Truly unmapped document for APP_999 (not in CSV, not in DB -> Case 3)
     orphan_doc = batch_dir / "APP_999_portfolio.pdf"
-    orphan_doc.write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + b"O" * 2000)
+    orphan_doc.write_bytes(_create_valid_pdf_bytes("APP_999 orphan portfolio"))
 
     # 3. Run two-pass batch ingestion
     ingestor = BatchIngestor(config_path=config_file, storage_manager=storage)
@@ -647,7 +663,7 @@ def test_case_2_db_lookup_late_arriving_document(tmp_path, config_file):
     assert "APP_042" not in orphan_app_ids
 
 
-def test_persistent_dry_run_multi_batch_late_arrival(tmp_path, config_file, batch_dir):
+def test_persistent_dry_run_multi_batch_late_arrival(tmp_path, config_file, batch_dir, monkeypatch):
     """Verify persistent local dry-run state across multi-batch CLI runs:
     1. Run Batch 1 on batch_01 (ingesting APP_001..APP_010) using persistent SQLite store.
        APP_010 is missing its transcript and ends with status AWAITING_MATERIALS.
@@ -657,6 +673,9 @@ def test_persistent_dry_run_multi_batch_late_arrival(tmp_path, config_file, batc
        added to affected_ids.json, and NOT marked as an orphan.
     4. Verify an unmatched document (APP_999) is correctly routed to orphans.
     """
+    monkeypatch.setenv("DATABASE_URL", "postgresql+psycopg://localhost/pytest")
+    monkeypatch.setattr(StorageManager, "_is_reachable", lambda *args, **kwargs: False)
+        
     store_file = tmp_path / ".test_persistent_store.db"
     report1 = tmp_path / "batch1_report.txt"
     affected1 = tmp_path / "batch1_affected.json"
@@ -687,10 +706,10 @@ def test_persistent_dry_run_multi_batch_late_arrival(tmp_path, config_file, batc
     delta_dir = tmp_path / "delta_batch_late"
     delta_dir.mkdir()
     late_transcript = delta_dir / "APP010_transcript.pdf"
-    late_transcript.write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + b"LATE_TRANSCRIPT" * 100)
+    late_transcript.write_bytes(_create_valid_pdf_bytes("APP_010 late transcript"))
 
     unmatched_doc = delta_dir / "APP_999_unmatched.pdf"
-    unmatched_doc.write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + b"ORPHAN_CONTENT" * 100)
+    unmatched_doc.write_bytes(_create_valid_pdf_bytes("APP_999 unmatched orphan"))
 
     # Separate Run 2: Completely fresh StorageManager instance simulating subsequent CLI run
     report2 = tmp_path / "batch2_report.txt"
@@ -836,7 +855,7 @@ def test_repeated_csv_id_and_late_document_promote_without_duplicates(tmp_path, 
     late_batch = tmp_path / "late_with_repeated_csv"
     _write_regression_batch(late_batch, "app42", "Ellie")
     (late_batch / "APP042_transcript.pdf").write_bytes(
-        PDF_MAGIC_BYTES + b"1.4\n" + b"LATE" * 512
+        _create_valid_pdf_bytes("APP_042 late transcript")
     )
 
     for run_name in ("late_first", "late_repeat"):
@@ -880,12 +899,12 @@ def test_filename_id_conflict_does_not_link_to_another_applicant(tmp_path, confi
             "recommendation_letter_1.pdf",
             "recommendation_letter_2.pdf",
         ):
-            (folder / filename).write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + b"X" * 2048)
+            (folder / filename).write_bytes(_create_valid_pdf_bytes(f"{app_id} {filename}"))
 
     # The folder and explicit filename IDs conflict. Neither applicant supplied
     # an ordinary transcript in this batch.
     (batch / "APP_042" / "APP_043_transcript.pdf").write_bytes(
-        PDF_MAGIC_BYTES + b"1.4\n" + b"T" * 2048
+        _create_valid_pdf_bytes("APP_043 transcript")
     )
     storage = StorageManager(
         database_url=f"sqlite:///{tmp_path / 'mismatch.db'}", minio_endpoint="127.0.0.1:1"
@@ -907,12 +926,12 @@ def test_duplicate_recommendation_content_cannot_satisfy_two_letter_rule(tmp_pat
     folder = batch / "APP_042"
     folder.mkdir()
     for filename, marker in (
-        ("application_form.pdf", b"A"),
-        ("transcript.pdf", b"T"),
-        ("personal_statement.pdf", b"P"),
+        ("application_form.pdf", "A"),
+        ("transcript.pdf", "T"),
+        ("personal_statement.pdf", "P"),
     ):
-        (folder / filename).write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + marker * 2048)
-    repeated_letter = PDF_MAGIC_BYTES + b"1.4\n" + b"L" * 2048
+        (folder / filename).write_bytes(_create_valid_pdf_bytes(f"APP_042 {filename} {marker}"))
+    repeated_letter = _create_valid_pdf_bytes("Duplicate recommendation letter content")
     (folder / "recommendation_letter_1.pdf").write_bytes(repeated_letter)
     (folder / "recommendation_letter_2.pdf").write_bytes(repeated_letter)
 
@@ -952,7 +971,7 @@ def test_document_only_subfolder_batch_never_uses_workspace_csv(tmp_path, config
     delta.mkdir()
     folder = delta / "APP_042"
     folder.mkdir()
-    (folder / "transcript.pdf").write_bytes(PDF_MAGIC_BYTES + b"1.4\n" + b"T" * 2048)
+    (folder / "transcript.pdf").write_bytes(_create_valid_pdf_bytes("APP_042 delta transcript"))
     result = ingestor.ingest_batch(delta)
 
     assert result.csv_path is None
@@ -1173,11 +1192,12 @@ def test_extract_and_normalize_app_id_robustness():
     assert extract_and_normalize_app_id("") is None
     assert extract_and_normalize_app_id(None) is None
 
-
-def test_storage_manager_format_tolerance_and_clear(tmp_path):
-    """Verify StorageManager get_applicant format tolerance and clear_local_store."""
+def test_storage_manager_format_tolerance_and_clear(tmp_path, monkeypatch):
+    """Verify StorageManager ID lookup and local cleanup."""
+    monkeypatch.setattr(StorageManager, "_is_reachable", lambda *args, **kwargs: False)
     db_file = tmp_path / "format_test.db"
-    storage = StorageManager(sqlite_store_path=str(db_file))
+    storage = StorageManager(database_url=f"sqlite:///{db_file}")
+
     storage.stage_applicant({
         "app_id": "APP_005",
         "first_name": "Taylor",

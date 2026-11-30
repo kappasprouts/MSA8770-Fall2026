@@ -215,6 +215,7 @@ class IngestedApplication:
     trust_boundary_errors: List[str] = field(default_factory=list)
     status: str = "PENDING"
     ingested_at: datetime = field(default_factory=lambda: datetime.now(timezone.utc))
+    _untrusted_scan_cache: Optional[Any] = field(default=None, init=False, repr=False, compare=False)
 
     @property
     def routing_destination(self) -> str:
@@ -428,6 +429,7 @@ class BatchIngestor:
     @staticmethod
     def _attach_document(app: IngestedApplication, document: IngestedDocument) -> None:
         """Replace a previously ingested object at the same storage key."""
+        app._untrusted_scan_cache = None
         for index, existing in enumerate(app.documents):
             if existing.minio_key == document.minio_key:
                 app.documents[index] = document
@@ -872,26 +874,63 @@ class BatchIngestor:
 
         # Evaluate the complete merged packet once, after every late document is
         # attached. This also updates repeated CSV applicants without new PDFs.
+        from ingestion.validation.manifest_gate import GateStatus
+        from ingestion.validation.untrusted_guard import UntrustedContentGuard
+
+        blocked_audited_ids: Set[str] = set()
+
         for app in staged_applicants.values():
+            # Control 1: Scan for untrusted content & corrupt PDF streams before handoff
+            is_safe, guard_findings = UntrustedContentGuard.scan_applicant(app)
+
             routed = self.gate.evaluate_applicant(app)
-            app.status = routed.status.value
-            if not self.storage.update_applicant_status(
-                app_id=app.applicant_id,
-                status=routed.status.value,
-                documents=[d.to_metadata_dict() for d in app.documents],
-                audit_action="MANIFEST_EVALUATED",
-                audit_details={
-                    "run_id": audit_run_id,
-                    "missing_fields": list(routed.missing_fields),
-                    "missing_documents": list(routed.missing_documents),
-                    "error_count": len(routed.errors),
-                    "errors": list(routed.errors),
-                    "total_documents": routed.total_documents,
-                    "ready_for_review": routed.is_valid,
-                },
-            ):
-                raise RuntimeError(f"Could not persist ingestion outcome for {app.applicant_id}")
-            if routed.is_valid:
+            if not is_safe:
+                routed.status = GateStatus.ERROR
+                routed.is_valid = False
+                routed.errors = list(dict.fromkeys([*routed.errors, *guard_findings]))
+                app.status = GateStatus.ERROR.value
+                audit_action = (
+                    None
+                    if app.applicant_id in blocked_audited_ids
+                    else "BLOCKED_UNTRUSTED_CONTENT"
+                )
+                if not self.storage.update_applicant_status(
+                    app_id=app.applicant_id,
+                    status=GateStatus.ERROR.value,
+                    documents=[d.to_metadata_dict() for d in app.documents],
+                    audit_action=audit_action,
+                    audit_actor="UntrustedContentGuard",
+                    audit_details={
+                        "run_id": audit_run_id,
+                        "findings": guard_findings,
+                        "errors": list(routed.errors),
+                        "quarantined_for": "IT_REVIEW",
+                        "routing_destination": routed.routing_destination,
+                        "total_documents": routed.total_documents,
+                        "ready_for_review": False,
+                    },
+                ):
+                    raise RuntimeError(f"Could not persist quarantine outcome for {app.applicant_id}")
+                blocked_audited_ids.add(app.applicant_id)
+            else:
+                app.status = routed.status.value
+                if not self.storage.update_applicant_status(
+                    app_id=app.applicant_id,
+                    status=routed.status.value,
+                    documents=[d.to_metadata_dict() for d in app.documents],
+                    audit_action="MANIFEST_EVALUATED",
+                    audit_details={
+                        "run_id": audit_run_id,
+                        "missing_fields": list(routed.missing_fields),
+                        "missing_documents": list(routed.missing_documents),
+                        "error_count": len(routed.errors),
+                        "errors": list(routed.errors),
+                        "total_documents": routed.total_documents,
+                        "ready_for_review": routed.is_valid,
+                    },
+                ):
+                    raise RuntimeError(f"Could not persist ingestion outcome for {app.applicant_id}")
+            if routed.is_valid and is_safe:
                 affected_ids.append(app.applicant_id)
 
         self.affected_ids = affected_ids

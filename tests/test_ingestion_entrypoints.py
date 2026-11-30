@@ -4,6 +4,7 @@ import importlib
 import json
 from pathlib import Path
 
+import fitz
 import pytest
 from sqlalchemy import select
 
@@ -24,6 +25,21 @@ REQUIRED_DOCUMENTS = (
 CONFIG_PATH = Path(__file__).resolve().parent.parent / "policy/ingestion_rules.yaml"
 
 
+def _create_valid_pdf_bytes(label: str) -> bytes:
+    """Create minimal structurally valid PDF bytes exceeding the 1 KB minimum size."""
+    doc = fitz.open()
+    page = doc.new_page()
+    page.insert_text((50, 72), f"Admissions Document: {label}")
+    for i in range(15):
+        page.insert_text(
+            (50, 110 + i * 18),
+            f"Curricular verification record {i}: {label}",
+        )
+    pdf_bytes = doc.tobytes(deflate=False)
+    doc.close()
+    return pdf_bytes
+
+
 def _write_batch(batch_dir: Path, missing_transcript_for_first: bool = False) -> None:
     batch_dir.mkdir()
     (batch_dir / "applicant_data.csv").write_text(
@@ -40,7 +56,7 @@ def _write_batch(batch_dir: Path, missing_transcript_for_first: bool = False) ->
             if missing_transcript_for_first and applicant_id == "APP_101" and filename == "transcript.pdf":
                 continue
             (packet_dir / filename).write_bytes(
-                b"%PDF-1.4\n" + bytes([65 + index]) * 2048
+                _create_valid_pdf_bytes(f"{applicant_id} {filename} {index}")
             )
 
 
@@ -155,7 +171,9 @@ def test_manifest_audit_logs_each_run_and_late_document_transition(tmp_path):
     pipeline = _pipeline(tmp_path, source_dir, storage)
 
     first_summary = pipeline.run_batch()
-    (source_dir / "APP_101" / "transcript.pdf").write_bytes(b"%PDF-1.4\n" + b"T" * 2048)
+    (source_dir / "APP_101" / "transcript.pdf").write_bytes(
+        _create_valid_pdf_bytes("APP_101 late transcript")
+    )
     second_summary = pipeline.run_batch()
 
     with storage.SessionLocal() as session:
@@ -269,7 +287,9 @@ def test_single_packet_scope_links_late_transcript_without_updating_sibling(tmp_
 
     assert first["affected_ids"] == ["APP_102"]
     assert storage.update_applicant_status("APP_102", "HOLD", "Manual Hold")
-    (source_dir / "APP_101" / "transcript.pdf").write_bytes(b"%PDF-1.4\n" + b"T" * 2048)
+    (source_dir / "APP_101" / "transcript.pdf").write_bytes(
+        _create_valid_pdf_bytes("APP_101 late transcript")
+    )
     result = pipeline.process_packet("app101")
 
     assert result is not None

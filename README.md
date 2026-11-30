@@ -5,6 +5,7 @@
 <p align="center">
   <a href="#what-it-does">Overview</a> ·
   <a href="#system-architecture">Architecture</a> ·
+  <a href="#milestone-4-ingestion">Milestone 4 ingestion</a> ·
   <a href="#admissions-workspace">Workspace</a> ·
   <a href="#run-the-sample-workflow">Run the demo</a> ·
   <a href="#test-the-system">Testing</a> ·
@@ -19,20 +20,20 @@ The system accepts applicant CSV records and PDFs, checks packet completeness, a
 
 | 1 · Intake | 2 · Dossier | 3 · Human review |
 | --- | --- | --- |
-| Link applicant records and PDFs, check required materials, and record status and audit events. | Use permitted pages and retrieved policy text to draft sections with supporting evidence. | Inspect evidence, submit an advisory recommendation, and record an authorized final decision. |
+| Link applicant records and PDFs, apply the manifest and Milestone 4 content checks, and record status and audit events. | Use permitted pages and retrieved policy text to draft sections with supporting evidence. | Inspect evidence, submit an advisory recommendation, and record an authorized final decision. |
 
 > [!NOTE]
-> The included applicants and documents are synthetic. The AI **never makes an admissions decision**. The prototype stores recommendations and final decisions only when explicitly submitted by an authenticated human reviewer with the required role.
+> The included applicants and documents are synthetic. The AI **never makes decision**. The prototype stores recommendations and final decisions only when explicitly submitted by an authenticated human reviewer with the required role.
 
-**New here?** Follow the [sample workflow](#run-the-sample-workflow) to ingest `batch_02`, generate a dossier for `APP_012`, and open the review UI. The eight steps cover every required service and dependency.
+**New here?** Follow the [sample workflow](#run-the-sample-workflow) to ingest `batch_03`, generate a dossier for `APP_22`, and open the review UI. The eight steps cover every required service and dependency.
 
 ## System architecture
 
 ```mermaid
 flowchart LR
-    B["Application CSV and PDFs<br/>batch_01 / batch_02"] --> I["Ingestion CLI or FastAPI + scheduler<br/>CSV and document linking"]
+    B["Application CSV and PDFs<br/>batch_01 / batch_02 / batch_03"] --> I["Ingestion CLI or FastAPI + scheduler<br/>CSV and document linking"]
     S["College Board / ACT CSV<br/>optional score updates"] --> SI["Score delta ingestor"] --> G
-    I --> G["Deterministic manifest gate<br/>policy/ingestion_rules.yaml"]
+    I --> Q["Milestone 4 untrusted-content guard"] --> G["Deterministic manifest gate<br/>policy/ingestion_rules.yaml"]
     G -->|applicant data, status, audit| DB[(PostgreSQL)]
     I -->|original PDFs| M[(MinIO)]
     G -->|ready-ID event file| E["Durable event consumer<br/>checkpoint + retry limit"]
@@ -52,8 +53,8 @@ flowchart LR
     H -->|authorized action + audit event| DB
 ```
 
-1. **Ingestion** reads the batch CSV, upserts applicant fields, links PDFs by applicant ID, and archives raw files in MinIO. It checks size, PDF signature, and the required document manifest without extracting PDF content. Unmatched documents are recorded as orphans.
-2. **The manifest gate** applies [`policy/ingestion_rules.yaml`](policy/ingestion_rules.yaml). It routes complete packets to `READY_FOR_REVIEW`, missing documents to `AWAITING_MATERIALS`, missing required fields to `INCOMPLETE`, and integrity failures to `ERROR`. It writes an audit report and a JSON file of ready IDs. An optional score-feed CLI updates SAT/ACT/AP fields and re-runs the gate.
+1. **Ingestion** reads the batch CSV, upserts applicant fields, links PDFs by applicant ID, and archives raw files in MinIO. Baseline validation checks file size, PDF signatures, and required documents. The Milestone 4 build also inspects extractable PDF text and CSV fields before handoff. Unmatched documents are recorded as orphans.
+2. **The manifest gate** applies [`policy/ingestion_rules.yaml`](policy/ingestion_rules.yaml). It routes complete packets to `READY_FOR_REVIEW`, missing documents to `AWAITING_MATERIALS`, missing required fields to `INCOMPLETE`, and validation errors to `ERROR`. The batch CLI writes an audit report and a JSON array of ready IDs. An optional score-feed CLI processes College Board and ACT updates and re-runs the gate.
 3. **The event consumer** accepts an `affected_ids_<runid>.json` handoff, records durable per-applicant checkpoints in `output/ingestion/event_state.json`, skips completed work, limits automatic attempts to two, and reconciles checkpoint state with PostgreSQL before invoking the model.
 4. **Dossier generation** downloads permitted PDFs, renders pages with PyMuPDF, retrieves policy chunks from PostgreSQL/pgvector, and asks Ollama's `qwen3-vl:8b-instruct` model for academic, engagement, recommendation, supplement, policy, and holistic sections. It records evidence and validation results, then stores successful dossiers and run history in PostgreSQL. Personal statements are withheld from model input for human review.
 5. **The admissions workspace** provides a processing dashboard, applicant review with original PDFs and grounded Q&A, reviewer recommendations, Dean final decisions, summary statistics, and a read-only IT Error Queue. User ID/password sign-in uses PostgreSQL accounts, hashed passwords, and expiring sessions. Pages and APIs enforce Officer, Dean, and IT Support permissions; review audit events identify the signed-in user. See [authentication setup and permissions](ui/docs/authentication.md).
@@ -81,11 +82,20 @@ The separate [`ingestion/parsing/`](ingestion/parsing/) and [`ai_agent/gateway/`
 | Policy retrieval and dossier agent | Index policy text, render permitted PDF pages, retrieve relevant policy chunks, generate and validate advisory sections | [`ai_agent/`](ai_agent/), Ollama, pgvector |
 | Event consumer | Process ready-ID handoffs with checkpoints, duplicate protection, retries, and escalation | [`ingestion/event_consumer.py`](ingestion/event_consumer.py) |
 | Admissions workspace | Show processing status, dossiers, PDFs, recommendations, decisions, statistics, grounded Q&A, and IT errors | [`ui/`](ui/) |
-| Data | Synthetic batches, applicant records, and school profiles | [`data/`](data/), including [`batch_01/`](data/batches/batch_01/) and [`batch_02/`](data/batches/batch_02/) |
+| Data | Synthetic batches, applicant records, and school profiles | [`data/`](data/), including [`batch_01/`](data/batches/batch_01/), [`batch_02/`](data/batches/batch_02/), and [`batch_03/`](data/batches/batch_03/) |
 | Policy | Hold the agent policy text and the ingestion checklist, file limits, and routing rules | [`policy/`](policy/) |
 | Tests | Keep automated tests and review reproduction scripts | [`tests/`](tests/) |
 | Documentation | Explain the API, architecture, agent, and review UI | [`docs/`](docs/) |
 | Run output | Keep ingestion reports, ready-ID files, dossier snapshots, and test evidence | [`output/`](output/) |
+
+## Milestone 4 ingestion
+
+The verified build combines GitHub `main` at [`4e9df2f`](https://github.com/kappasprouts/MSA8770-Fall2026/commit/4e9df2f21c6151b07ea65c97c5ff45bb0f5a7c84), which includes the Batch 03 GPA fix, with Danny McIntosh’s [`danny/m4-untrusted-ingestion` commit `e1937b5`](https://github.com/kappasprouts/MSA8770-Fall2026/tree/e1937b5f19458d889811f078c41d8c01aa080921). At those revisions, Danny’s branch is still pending integration into GitHub `main`. The checkout instructions build the verified combination on a local branch.
+
+- The [batch ingestor](ingestion/batch_ingest.py) stages CSV fields, links and archives raw PDFs, then evaluates the assembled packet. The [manifest gate](ingestion/validation/manifest_gate.py) uses the same [untrusted-content guard](https://github.com/kappasprouts/MSA8770-Fall2026/blob/e1937b5f19458d889811f078c41d8c01aa080921/ingestion/validation/untrusted_guard.py).
+- The guard checks applicant metadata, extractable PDF page text, and UTF-8-decoded raw PDF bytes for targeted prompt-injection signatures and hidden formatting characters. PyMuPDF also checks whether PDF pages and their text can be read. Image-only content falls outside the text scan’s coverage. Ingestion makes no model calls.
+- The batch runner sets a flagged applicant’s status to `ERROR`, routes the packet to `Human Review`, and excludes the ID from the ready-ID JSON. Original files already archived in MinIO remain available in storage. The audit action is `BLOCKED_UNTRUSTED_CONTENT`, with actor `UntrustedContentGuard` and details including the run ID, findings, routing destination, and `quarantined_for: IT_REVIEW`. Successful guard checks proceed through ordinary manifest routing.
+- Danny’s branch also adds [Python storage authorization helpers](https://github.com/kappasprouts/MSA8770-Fall2026/blob/e1937b5f19458d889811f078c41d8c01aa080921/storage/rbac.py). The Next.js workspace enforces its own session-based permissions on pages and API endpoints.
 
 ## Admissions workspace
 
@@ -94,14 +104,15 @@ The browser separates admissions work from technical exception handling. All act
 | Screen | Route | Purpose |
 | --- | --- | --- |
 | Home | `/` | Navigate to the available workspaces. |
+| Sign in | `/login` | Authenticate and continue to the requested workspace. |
 | Processing Dashboard | `/review-queue` | Track application status, dossier availability, recommendations, and final decisions. |
 | Applicant Review | `/applicant-review?appId=APP_012` | Compare the saved dossier with source PDFs, ask grounded questions, and submit an advisory recommendation. |
 | Final Decisions | `/final-decisions` | Record the Dean of Admissions' authorized final decision after review. |
 | Summary Statistics | `/statistics` | Explore applicant-pool, completeness, decision, academic, program, and representation summaries. |
 | IT Error Queue | `/error-queue` | Show technical ingestion, processing, AI, and orphan-document incidents. Student-correctable missing-material cases remain in normal application processing. |
-| Error Details | `/error-queue/[id]` | Inspect one technical incident and open the related applicant dossier when available. |
+| Error Details | `/error-queue/[id]` | Inspect one technical incident. Access to a related dossier requires an admissions role. |
 
-The Applicant Review screen places a saved dossier beside the original PDFs and provides a question-and-answer area below them. The bundled preview uses synthetic data; the walkthrough below uses `APP_012`.
+The Applicant Review screen places a saved dossier beside the original PDFs and provides a question-and-answer area below them. The bundled preview uses synthetic data; the walkthrough below uses `APP_022`.
 
 <img width="1140" height="622" alt="Applicant Review screen with a saved dossier and original documents" src="https://github.com/user-attachments/assets/34aa6c42-0bb2-4d0e-b484-1cf9a2eee18d" />
 
@@ -119,12 +130,16 @@ The Applicant Review screen places a saved dossier beside the original PDFs and 
 
 These instructions start from a repository checkout on macOS or Linux and use only the synthetic sample data. Run commands from the repository root unless a step says otherwise. Windows users can follow the same stages with the [PowerShell equivalents below](#windows-powershell) and consult the [recorded Windows live test](output/live_test_setup/README.md) for additional verification; that older record contains machine-specific paths.
 
-To get a local checkout:
+Create a local branch from the verified revisions. Git may prompt for a commit identity when creating the local merge commit.
 
 ```bash
 git clone https://github.com/kappasprouts/MSA8770-Fall2026.git
 cd MSA8770-Fall2026
+git switch -c local/m4-demo 4e9df2f21c6151b07ea65c97c5ff45bb0f5a7c84
+git merge --no-ff --no-edit e1937b5f19458d889811f078c41d8c01aa080921
 ```
+
+For an existing clone, run `git fetch origin` before creating the local branch.
 
 ### 1. Install prerequisites
 
@@ -214,9 +229,20 @@ python -m ingestion.run_ingestion_check --input-dir data/batches/batch_02 \
 cat output/local_demo/affected_ids_local_demo.json
 ```
 
-The strict flags require real PostgreSQL and MinIO. Expect 10 applicants processed: 7 `READY_FOR_REVIEW`, 1 `AWAITING_MATERIALS`, and 2 `INCOMPLETE` for the supplied fixture. Confirm `APP_012` is in the affected-ID JSON file. The report explains each packet's routing. This file is the event handoff to the consumer; ingestion makes no model calls. Rerunning the command replaces these two local demo artifacts.
+The strict flags require real PostgreSQL and MinIO.
 
 For a lightweight gate check without services, `./ingestion/run_check.sh data/batches/batch_01` or `make check` can use SQLite and simulated object storage. That mode **cannot feed a live dossier/UI run**.
+
+To check the corrected Batch 03 fixture, use the same exported environment and services:
+
+```bash
+python -m ingestion.run_ingestion_check --input-dir data/batches/batch_03 \
+  --require-postgresql --require-object-storage \
+  --output output/local_demo/batch_03_report.txt \
+  --affected-ids output/local_demo/affected_ids_batch_03_demo.json
+```
+
+Expect 20 `READY_FOR_REVIEW` applicants (`APP_021` through `APP_040`), five documents per applicant, and zero errors or orphans. Step 7 uses the Batch 02 handoff. Passing the Batch 03 handoff to the consumer schedules 20 applicants.
 
 ### 7. Process the ready-ID event
 
@@ -230,7 +256,7 @@ The event consumer is the recommended end-to-end handoff. It deduplicates IDs wi
 For isolated troubleshooting only, run one known eligible applicant directly:
 
 ```bash
-python ai_agent/summarizing_agent.py APP_012
+python ai_agent/summarizing_agent.py APP_023
 ```
 
 Do not run the consumer and direct agent concurrently for the same applicant. `--force` deliberately regenerates an existing dossier and should be used only for controlled testing.
@@ -239,25 +265,24 @@ A successful run prints `DOSSIER_READY`, stores a row in `applicant_dossier`, re
 
 ```bash
 docker compose exec -T postgres psql -U postgres -d riverview_admissions \
-  -c "SELECT app_id, status FROM applicants WHERE app_id = 'APP_012';"
+  -c "SELECT app_id, status FROM applicants WHERE app_id = 'APP_023';"
 docker compose exec -T postgres psql -U postgres -d riverview_admissions \
-  -c "SELECT app_id, run_status, validation->>'passed' AS passed, created_at FROM dossier_generation_runs WHERE app_id = 'APP_012' ORDER BY created_at DESC LIMIT 1;"
+  -c "SELECT app_id, run_status, validation->>'passed' AS passed, created_at FROM dossier_generation_runs WHERE app_id = 'APP_023' ORDER BY created_at DESC LIMIT 1;"
 ```
 
 Expect `DOSSIER_READY` for the applicant and newest generation run, with validation passed. Compare citations with original PDFs; validation does not prove every model-written claim correct.
 
 ### 8. Open the admissions workspace
 
-Initialize login accounts from `ui` before the first run: `npm run auth:setup -- --seed-demo`. This adds the authentication tables and hashes any legacy account passwords. Omit `--seed-demo` to migrate existing accounts without creating the synthetic demo users. See [demo logins and permissions](ui/docs/authentication.md).
-
-In a second terminal, from the repository root:
+In a second terminal, from the repository root, initialize the login tables and synthetic accounts and start the UI. Omit `--seed-demo` when migrating existing accounts. The setup command hashes any legacy account passwords.
 
 ```bash
 cd ui
+npm run auth:setup -- --seed-demo
 npm run dev
 ```
 
-Open <http://localhost:3000>. Use the Processing Dashboard to open `APP_012`, inspect its dossier, use **View Full** on a PDF, and ask: “What is this applicant's unweighted GPA, and which evidence supports it?” Verify the answer against the dossier and original PDF. Submit a reviewer recommendation only as a human action, then confirm it appears in the Processing Dashboard and Final Decisions queue. The applicant selector lists only applicants with saved dossiers. Keep `.env` and `.env.local` out of Git.
+Open <http://localhost:3000>. Sign in with the Admissions Officer demo account `USR001` and password `OfficerDemo2026!`. Use the Processing Dashboard to open `APP_023`, inspect its dossier, use **View Full** on a PDF, and ask: “What is this applicant's unweighted GPA, and which evidence supports it?” Verify the answer against the dossier and original PDF. Submit a reviewer recommendation only as a human action, then confirm it in the Processing Dashboard. Use the Dean demo account to view the Final Decisions queue and the IT Support demo account to view technical incidents. See [demo credentials and permissions](ui/docs/authentication.md). The applicant selector lists only applicants with saved dossiers. Keep `.env` and `.env.local` out of Git.
 
 Stop the UI with **Ctrl+C**. Stop the two data services with `docker compose stop`; their named volumes retain the demo database and PDFs. Use `docker compose up -d` to resume.
 
@@ -277,3 +302,34 @@ New-Item -ItemType Directory -Force output/local_demo | Out-Null
 ```
 
 Run the Python commands from steps 5–7 with `.\.venv\Scripts\python.exe` in place of `python`, and use a single line or PowerShell backticks in place of Bash `\` continuations. Use `Get-Content output/local_demo/affected_ids_local_demo.json` in place of `cat`. In `ui`, `npm ci` and `npm run dev` work as written; copy `.env.local.example` to `.env.local` with `Copy-Item`.
+
+
+## Test the system
+
+From the repository root with the Python environment active:
+
+```bash
+python -m pytest
+python -m pytest tests/test_m4_controls.py
+```
+
+The Milestone 4 suite checks that flagged packets are excluded from handoff, that status and audit details are persisted, that clean packets advance, and that the Python storage authorization helpers enforce role permissions.
+
+From `ui` after `npm ci`:
+
+```bash
+npm test
+```
+
+On the verified combined checkout, 92 Python tests and 27 UI tests passed. Two UI tests that require a configured database were skipped. Batch 02 and Batch 03 routing were checked independently with fresh SQLite stores and simulated object storage. A separate live Batch 03 run on Danny’s branch used PostgreSQL and MinIO with the corrected fixture and recorded all 20 applicants as ready under run ID `20261129T224718407663Z_280bbf6f`. The live dossier and browser walkthrough was outside this verification pass.
+
+## Detailed documentation
+
+| Topic | Reference |
+| --- | --- |
+| Architecture | [System overview](docs/architecture/system_overview.md) |
+| Ingestion services | [Ingestion API](docs/api/ingestion_api.md) and [manifest rules](policy/ingestion_rules.yaml) |
+| Milestone 4 | [Danny’s implementation and historical test evidence](https://github.com/kappasprouts/MSA8770-Fall2026/blob/e1937b5f19458d889811f078c41d8c01aa080921/M4_IMPLEMENTATION_EVIDENCE.md) |
+| Dossier agent | [Agent overview](docs/ai_agent/SYSTEM_OVERVIEW.md) and [testing guide](docs/ai_agent/TESTING_GUIDE.md) |
+| Storage | [PostgreSQL schema](docs/data_dictionary/database_schemas.md) and [MinIO layout](docs/data_dictionary/object_storage_minio.md) |
+| Review UI | [Review workflow](ui/README-review-workflow.md) and [sign-in and role permissions](ui/docs/authentication.md) |
