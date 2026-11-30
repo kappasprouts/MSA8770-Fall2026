@@ -4,7 +4,7 @@
 
 ### Academic Rigor & Contextual GPA Evaluation
 * **Curriculum Rigor Evaluation:** Evaluation requires selecting the most challenging coursework available within the applicant's secondary school environment, specifically Advanced Placement (AP), International Baccalaureate (IB) Diploma Programme, or dual-enrollment institutional tracks.
-* **Grade Point Average (GPA) Standard:** Maintenance of an unweighted GPA between 3.8 and 4.0 on a 4.0 scale is established as the baseline threshold. GPA is analyzed contextually via the High School Profile to gauge relative class rank performance.
+* **Grade Point Average (GPA) Standard:** Maintenance of a weighted GPA between 3.8 and 4.0 on a 4.0 scale is established as the baseline threshold.
 * **Weighted vs. Unweighted Divergence:** The academic screening layer prioritizes internal school rankings and absolute course rigor over inflated weighted GPAs to normalize variations across global grading systems.
 
 ### Standardized Testing Distributions

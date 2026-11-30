@@ -686,7 +686,11 @@ def render_pdf(pdf_bytes, zoom=RENDER_ZOOM, document_type=None):
             if is_essay_page(original_text):
                 continue
 
-            if "Applicant information" in original_text:
+            normalized_text = original_text.casefold()
+            if any(
+                heading in normalized_text
+                for heading in ("applicant information", "personal information")
+            ):
                 redact_commonapp_page(page)
 
             if "Hooks" in original_text.splitlines():
@@ -1362,7 +1366,7 @@ def validate_policy_evidence_match(entry, evidence_registry):
     evidence_ids = entry.get("evidence_ids", [])
 
     required_terms = {
-        "POL-002": ("unweighted", "gpa")
+        "POL-002": ("weighted", "gpa")
     }
 
     if policy_id not in required_terms:
@@ -1489,57 +1493,96 @@ def validate_section(section, output, pages_by_location, policy_ids, guards):
 # [5] + [6] RUN ONE SECTION (call → validate → retry once)
 # ============================================================
 
-def run_section(section, prompt, images, pages_by_location, policy_ids, guards, log, evidence_registry=None):
-
+def run_section(
+    section, prompt, images, pages_by_location, policy_ids, guards, log,
+    evidence_registry=None,
+):
     errors, output, attempts = [], None, 0
 
     for attempts in range(1, MAX_ATTEMPTS + 1):
-
         attempt_prompt = prompt
+
         if errors:
+            if section == "policy":
+                retry_instructions = (
+                    "Use only evidence IDs from the provided registry. "
+                    "If no evidence supports a finding, use evidence_ids: [] "
+                    "and set alignment to unclear."
+                )
+            elif images:
+                retry_instructions = (
+                    "For each citation, copy the exact filename into document "
+                    "and the PDF page_number into page from the DOCUMENT IMAGE MAP. "
+                    "Copy a short quote directly from that page, preserving numbers "
+                    "and decimals. Omit claims you cannot verify on a supplied page."
+                )
+            else:
+                retry_instructions = (
+                    "Use only claims supported by the validated sections. "
+                    "Omit claims you cannot support."
+                )
+
             attempt_prompt += (
                 "\n\nYOUR PREVIOUS ANSWER WAS REJECTED FOR THESE REASONS:\n- "
                 + "\n- ".join(errors)
                 + "\n\nCorrect these errors without inventing evidence. "
-                    "Use only evidence IDs from the provided registry. "
-
-                    "If no evidence supports a finding, use evidence_ids: [] "
-                    "and set alignment to unclear. Do not mark unsupported "
-                    "findings as aligned or not_aligned."
+                + retry_instructions
             )
 
-        label = f"{section} ({len(images)} page image(s))" if images else f"{section} (text only)"
+        label = (
+            f"{section} ({len(images)} page image(s))"
+            if images
+            else f"{section} (text only)"
+        )
         print(f"    [{attempts}/{MAX_ATTEMPTS}] {label} ", end="", flush=True)
 
         try:
-            raw, usage = call_model(attempt_prompt, SCHEMAS[section], NUM_PREDICT[section], images)
+            raw, usage = call_model(
+                attempt_prompt, SCHEMAS[section], NUM_PREDICT[section], images
+            )
             print(f" {usage['seconds']}s, {usage['output_tokens']} tokens", end="")
             output = parse_json(raw)
-            errors = validate_section(section, output, pages_by_location, policy_ids, guards)
+            errors = validate_section(
+                section, output, pages_by_location, policy_ids, guards
+            )
 
             if section == "policy" and not errors:
                 if evidence_registry is None:
                     errors.append("Policy evidence registry is missing.")
                 else:
                     for entry in output.get("policy_assessment", []):
-                        for evidence_id in entry.get("evidence_ids", []):
+                        evidence_ids = entry.get("evidence_ids", [])
+                        for evidence_id in evidence_ids:
                             if evidence_id not in evidence_registry:
                                 errors.append(
                                     f"Unknown evidence ID '{evidence_id}' "
                                     f"for policy {entry.get('policy_id')}."
                                 )
-                        if all(eid in evidence_registry for eid in entry.get("evidence_ids", [])):
-                            errors.extend(validate_policy_evidence_match(entry, evidence_registry))
+
+                        if all(eid in evidence_registry for eid in evidence_ids):
+                            errors.extend(
+                                validate_policy_evidence_match(entry, evidence_registry)
+                            )
 
         except json.JSONDecodeError as error:
-            usage, output, errors = {}, {"raw_output": raw}, [f"Output is not valid JSON: {error}"]
+            usage = {}
+            output = {"raw_output": raw}
+            errors = [f"Output is not valid JSON: {error}"]
 
         except requests.exceptions.RequestException:
             raise
-        except Exception as error:
-            usage, output, errors = {}, None, [f"Model call failed: {error}"]
 
-        log.append({"section": section, "attempt": attempts, "usage": usage, "errors": errors})
+        except Exception as error:
+            usage = {}
+            output = None
+            errors = [f"Model call failed: {error}"]
+
+        log.append({
+            "section": section,
+            "attempt": attempts,
+            "usage": usage,
+            "errors": errors,
+        })
 
         if not errors:
             print("  ✓")
@@ -1550,7 +1593,6 @@ def run_section(section, prompt, images, pages_by_location, policy_ids, guards, 
             print(f"          - {problem}")
 
     return output, errors, attempts
-
 
 # ============================================================
 # [7] ASSEMBLE THE DOSSIER (team schema)
