@@ -663,7 +663,7 @@ def test_case_2_db_lookup_late_arriving_document(tmp_path, config_file):
     assert "APP_042" not in orphan_app_ids
 
 
-def test_persistent_dry_run_multi_batch_late_arrival(tmp_path, config_file, batch_dir):
+def test_persistent_dry_run_multi_batch_late_arrival(tmp_path, config_file, batch_dir, monkeypatch):
     """Verify persistent local dry-run state across multi-batch CLI runs:
     1. Run Batch 1 on batch_01 (ingesting APP_001..APP_010) using persistent SQLite store.
        APP_010 is missing its transcript and ends with status AWAITING_MATERIALS.
@@ -673,6 +673,9 @@ def test_persistent_dry_run_multi_batch_late_arrival(tmp_path, config_file, batc
        added to affected_ids.json, and NOT marked as an orphan.
     4. Verify an unmatched document (APP_999) is correctly routed to orphans.
     """
+    monkeypatch.setenv("DATABASE_URL", "postgresql+psycopg://localhost/pytest")
+    monkeypatch.setattr(StorageManager, "_is_reachable", lambda *args, **kwargs: False)
+        
     store_file = tmp_path / ".test_persistent_store.db"
     report1 = tmp_path / "batch1_report.txt"
     affected1 = tmp_path / "batch1_affected.json"
@@ -1189,11 +1192,12 @@ def test_extract_and_normalize_app_id_robustness():
     assert extract_and_normalize_app_id("") is None
     assert extract_and_normalize_app_id(None) is None
 
-
-def test_storage_manager_format_tolerance_and_clear(tmp_path):
-    """Verify StorageManager get_applicant format tolerance and clear_local_store."""
+def test_storage_manager_format_tolerance_and_clear(tmp_path, monkeypatch):
+    """Verify StorageManager ID lookup and local cleanup."""
+    monkeypatch.setattr(StorageManager, "_is_reachable", lambda *args, **kwargs: False)
     db_file = tmp_path / "format_test.db"
-    storage = StorageManager(sqlite_store_path=str(db_file))
+    storage = StorageManager(database_url=f"sqlite:///{db_file}")
+
     storage.stage_applicant({
         "app_id": "APP_005",
         "first_name": "Taylor",
